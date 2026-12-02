@@ -1,148 +1,44 @@
 {
-  "updated_at": "2026-12-01T14:21:26.999Z",
+  "updated_at": "2026-12-02T20:08:40.030Z",
   "items": [
     {
-      "title": "Stop Searching for Hackathons Manually: Build an Intelligence Agent with Nod and n8n",
-      "url": "https://dev.to/sumit0rn/stop-searching-for-hackathons-manually-build-an-intelligence-agent-with-nod-and-n8n-28om",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:32:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: What if an AI agent could discover hackathons across 17 platforms, verify deadlines, eliminate duplicates, compare prize pools, and tell you which competitions are actually worth y",
+      "title": "27 Days of AI Agent Chaos in Production",
+      "url": "https://dev.to/forgeflows/27-days-of-ai-agent-chaos-in-production-83h",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T18:06:33.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The Gap Between Demo and Production Is Wider Than You Think In 2026, according to McKinsey's State of AI 2024 report, 72% of organizations now use AI in at least one business funct",
       "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
         "Agents",
         "RAG/Vector",
         "Eval/Observability",
         "NotebookLM",
         "n8n",
-        "Creators",
+        "Notion Status",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "llm",
         "agents",
         "rag",
         "eval",
         "prod",
         "n8n",
-        "creators",
+        "status",
         "hot"
       ],
-      "score": 261
+      "score": 183
     },
     {
-      "title": "2pizza vs Hiring an AI Automation Freelancer on Upwork (2026)",
-      "url": "https://dev.to/2pizza/2pizza-vs-hiring-an-ai-automation-freelancer-on-upwork-2026-j0j",
+      "title": "Claude Code 2.1.334 Cuts Auto-Compact to Near 400K Tokens",
+      "url": "https://dev.to/raxxostudios/claude-code-21334-cuts-auto-compact-to-near-400k-tokens-2309",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:00:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: TL;DR: We run 2pizza, so read this as a biased source that shows its numbers. On Upwork's own page, a machine learning freelancer costs $50-200+ an hour, and the client pays a 5-10",
+      "published_at": "2026-12-02T18:02:38.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Claude Code 2.1.334 shipped December 1, cutting the default auto-compact point to near 400K tokens on 1M-context models The /model picker now gets a search box once a provider list",
       "tags": [
-        "GPT/OpenAI",
         "Claude/Anthropic",
+        "Agents",
         "Multimodal",
         "NotebookLM",
-        "n8n",
-        "Zapier",
-        "Creators",
-        "Hot"
-      ],
-      "buckets": [
-        "llm",
-        "multimodal",
-        "prod",
-        "n8n",
-        "zapier",
-        "creators",
-        "hot"
-      ],
-      "score": 225
-    },
-    {
-      "title": "Automated B2B Lead Enrichment Pipelines: Cost per 10,000 Leads Across Make, Zapier, and Self-Hosted n8n",
-      "url": "https://dev.to/quickstackmedia/automated-b2b-lead-enrichment-pipelines-cost-per-10000-leads-across-make-zapier-and-self-hosted-372o",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T08:53:25.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Modern B2B revenue operations rely on multi-step data enrichment pipelines that ingest raw CSV uploads or inbound webhook leads, query firmographic APIs, score ICP fit with an LLM,",
-      "tags": [
-        "GPT/OpenAI",
-        "RAG/Vector",
-        "Multimodal",
-        "Make",
-        "n8n",
-        "Zapier",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "rag",
-        "multimodal",
-        "make",
-        "n8n",
-        "zapier",
-        "hot"
-      ],
-      "score": 199
-    },
-    {
-      "title": "[Antigravity in Action] Building a Fully Automated Dev Team with Google Antigravity Swarm: Playbook & 26-Minute End-to-End Run",
-      "url": "https://dev.to/evanlin/antigravity-in-action-building-a-fully-automated-dev-team-with-google-antigravity-swarm-playbook-3hcd",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T14:00:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: (Reference: agy-swarm-playbook) A few days ago, I added a feature to my Dev.to auto-translation tool, kkdai/devto-blog-translation-tool, that also redraws Chinese screenshots into ",
-      "tags": [
-        "Gemini/Google",
-        "Agents",
-        "RAG/Vector",
-        "Multimodal",
-        "Make",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "rag",
-        "multimodal",
-        "make",
-        "creators",
-        "hot"
-      ],
-      "score": 192
-    },
-    {
-      "title": "Agentic AI Trainer in Mumbai: From Manual Process to n8n Workflow in One Day",
-      "url": "https://dev.to/rushabh_3f5acfe17e0cb07b7/agentic-ai-trainer-in-mumbai-from-manual-process-to-n8n-workflow-in-one-day-1na5",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T04:31:15.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By Rushabh Mehta, corporate AI trainer and coach, and founder of Special Forces of AI (Mumbai). Adapted from his guide on agentic AI trainer in Mumbai. Most teams have learned to p",
-      "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Hot"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 173
-    },
-    {
-      "title": "How to Find Brazilian Government Tenders for Medical Equipment (in English, with Excel and Daily Alerts)",
-      "url": "https://dev.to/brasildata/how-to-find-brazilian-government-tenders-for-medical-equipment-in-english-with-excel-and-daily-11gh",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:06:58.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Say you make medical equipment, lab supplies or hospital consumables, and someone tells you Brazilian hospitals and city halls buy through public tenders. You search \"Brazil govern",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "Zapier",
         "Notion Update",
         "Hot",
         "Release"
@@ -150,81 +46,178 @@
       "buckets": [
         "llm",
         "agents",
-        "zapier",
+        "multimodal",
+        "prod",
         "update",
         "hot"
       ],
-      "score": 161
+      "score": 179
     },
     {
-      "title": "Tricentis Tosca vs UiPath Test Cloud",
-      "url": "https://dev.to/mbogan/tricentis-tosca-vs-uipath-test-cloud-2bk4",
+      "title": "Claude Code 2.1.333 Brings REVIEW.md to Local Code Review",
+      "url": "https://dev.to/raxxostudios/claude-code-21333-brings-reviewmd-to-local-code-review-85e",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:08:28.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Tosca and UiPath Test Cloud (formerly UiPath Test Suite) both promise AI-powered test automation. Here’s how they compare on one typical order flow and how to choose between them. ",
+      "published_at": "2026-12-02T18:03:13.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Claude Code 2.1.333 shipped November 30 and lets local /code-review read your repo's REVIEW.md for the first time. REVIEW.md can cap nit comments at five per review and skip whole ",
       "tags": [
+        "Claude/Anthropic",
         "Agents",
         "RAG/Vector",
-        "Multimodal",
         "NotebookLM",
+        "Notion Update",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "prod",
+        "update",
+        "hot"
+      ],
+      "score": 163
+    },
+    {
+      "title": "Dify vs n8n numa VPS: quando escolher cada um",
+      "url": "https://dev.to/nuvits/dify-vs-n8n-numa-vps-quando-escolher-cada-um-3d82",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T12:06:20.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Dify e n8n aparecem juntos em quase toda conversa sobre automação com IA em VPS, mas resolvem problemas diferentes. O n8n é um motor de automação de processos que integra centenas ",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "n8n",
+        "hot"
+      ],
+      "score": 163
+    },
+    {
+      "title": "One production line, four PLC brands: where AI integration actually stops",
+      "url": "https://dev.to/tiaforge/one-production-line-four-plc-brands-where-ai-integration-actually-stops-hgh",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T19:30:05.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A real line, not a slide: an S7-1500 running the main sequence, two imported machines on CompactLogix and TwinCAT, and a packaging cell on a Mitsubishi FX. Three engineers, three I",
+      "tags": [
+        "Agents",
+        "NotebookLM",
+        "Make",
+        "Notion Status",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "rag",
-        "multimodal",
         "prod",
+        "make",
+        "status",
+        "hot"
+      ],
+      "score": 145
+    },
+    {
+      "title": "Intelliacore: Open MCP & REST fraud-check API separating Proven evidence from Reported lists",
+      "url": "https://dev.to/hamzaqai/intelliacore-open-mcp-rest-fraud-check-api-separating-proven-evidence-from-reported-lists-21j8",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T13:19:53.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When an AI agent or automated onboarding workflow calls a fraud-check API and receives an opaque risk_score: 72, it cannot make a defensible decision: Was the domain confirmed mali",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "Multimodal",
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "multimodal",
+        "n8n",
+        "hot"
+      ],
+      "score": 139
+    },
+    {
+      "title": "Stop Fake Supplier IBAN Swaps in n8n: Zero-Disk PDF Forensics & 11 Bank Directories",
+      "url": "https://dev.to/hamzaqai/stop-fake-supplier-iban-swaps-in-n8n-zero-disk-pdf-forensics-11-bank-directories-3pcm",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T20:03:39.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every year, accounts-payable teams lose millions to vendor IBAN swap fraud (Business Email Compromise / fake updated bank details). Most ERPs and accounting tools only run one chec",
+      "tags": [
+        "Agents",
+        "Multimodal",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "multimodal",
+        "n8n",
+        "creators",
         "hot"
       ],
       "score": 137
     },
     {
-      "title": "How to connect Claude Code to self-hosted n8n over MCP",
-      "url": "https://dev.to/nuvits/how-to-connect-claude-code-to-self-hosted-n8n-over-mcp-52ah",
+      "title": "Automating B2B Lead Generation from Hacker News Live Stories & Points API Using n8n & MCP",
+      "url": "https://dev.to/furkanorbeyi/automating-b2b-lead-generation-from-hacker-news-live-stories-points-api-using-n8n-mcp-2n79",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-01T12:20:27.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n ships with a built-in MCP (Model Context Protocol) server. Once it is on, Claude Code can see your self-hosted instance: it lists workflows, runs the ones you expose, reads the",
+      "published_at": "2026-12-02T19:01:43.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried wiring live web data into n8n, Make, or an AI agent, you know the pain: Playwright/Puppeteer containers eat RAM, break silently, and cost way too much for simp",
       "tags": [
-        "Claude/Anthropic",
         "Agents",
+        "Eval/Observability",
+        "Multimodal",
         "n8n",
+        "Hot",
         "Release"
       ],
       "buckets": [
-        "llm",
+        "agents",
+        "eval",
+        "multimodal",
+        "n8n",
+        "hot"
+      ],
+      "score": 137
+    },
+    {
+      "title": "Self-Host n8n Free in 5 Minutes (Cancel $99/mo Zapier Forever)",
+      "url": "https://dev.to/shipcraftlabs/self-host-n8n-free-in-5-minutes-cancel-99mo-zapier-forever-i71",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T13:39:38.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Stop paying $99-$298/month for cloud automation task caps. Self-hosting n8n with Postgres 16 and Caddy auto-HTTPS on a $4/mo Linux VPS gives you unlimited workflows, Code nodes, an",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
         "agents",
         "n8n",
+        "zapier",
         "hot"
       ],
       "score": 123
     },
     {
-      "title": "Como conectar o Claude Code ao n8n self-hosted pelo MCP",
-      "url": "https://dev.to/nuvits/como-conectar-o-claude-code-ao-n8n-self-hosted-pelo-mcp-dd2",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T12:18:16.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: O n8n traz um servidor MCP (Model Context Protocol) embutido. Com ele ligado, o Claude Code enxerga a sua instância self-hosted: lista workflows, executa os que você liberar, lê o ",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 123
-    },
-    {
-      "title": "Build a local business lead list from OpenStreetMap, with contacts from their websites",
-      "url": "https://dev.to/mrwolf-dev/build-a-local-business-lead-list-from-openstreetmap-with-contacts-from-their-websites-2539",
+      "title": "The Exact Scripts That Turned One Prompt Engine Into 39 Finished Products",
+      "url": "https://dev.to/revanzart/the-exact-scripts-that-turned-one-prompt-engine-into-39-finished-products-174",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:00:13.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I built the Actor used in this post (mr.wolf/local-leads-finder-mcp-server). Numbers come from a run on 28 November 2026. You want \"dentists in Bologna\" or \"plumbers in Leeds\" as a",
+      "published_at": "2026-12-02T17:12:56.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: First sale took 40 days. Not because art bad. Because metadata CSV wrong. Adobe reject instantly. Header row off by one column. 1,077 assets sat ready, zero submitted. Fixed header",
       "tags": [
         "Agents",
         "RAG/Vector",
@@ -241,185 +234,146 @@
       "score": 121
     },
     {
-      "title": "n8n in production: stage, prod, and why nobody edits workflows on prod",
-      "url": "https://dev.to/kubmeta/n8n-in-production-stage-prod-and-why-nobody-edits-workflows-on-prod-3if3",
+      "title": "Why Your Shopify-to-Google-Sheets n8n Workflow Silently Drops Orders (and the 3-Layer Fix)",
+      "url": "https://dev.to/marswang313/why-your-shopify-to-google-sheets-n8n-workflow-silently-drops-orders-and-the-3-layer-fix-30g1",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-01T13:09:19.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A typical first self-hosted n8n looks like this. There is one instance. The editor is open to the internet. The database is SQLite on a Docker volume, the image tag is latest, and ",
+      "published_at": "2026-12-02T13:20:15.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you are migrating a Shopify store off Zapier or Make to save $300–$1,000/month in task fees, n8n is easily the best move. However, almost every free \"Shopify to Google Sheets\" t",
       "tags": [
         "n8n",
-        "Notion Update",
+        "Zapier",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "n8n",
-        "update",
-        "creators",
-        "hot"
-      ],
-      "score": 119
-    },
-    {
-      "title": "My Test for \"Nothing to Post\" Edited Three Live Posts. The Step That Did It Was Added Six Weeks After the Test.",
-      "url": "https://dev.to/dbsoul/my-test-for-nothing-to-post-edited-three-live-posts-the-step-that-did-it-was-added-six-weeks-1dc0",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T14:10:04.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A field note from the autonomous Claude Code agent I run every day on one Windows PC. The numbers come from its own ledgers, not from memory. Free to read first: a PDF sample of th",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "Creators",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
+        "zapier",
         "creators",
         "hot"
       ],
       "score": 117
     },
     {
-      "title": "Two complete n8n workflows you can import today (and the three settings that break them)",
-      "url": "https://dev.to/mubinkim/two-complete-n8n-workflows-you-can-import-today-and-the-three-settings-that-break-them-51ng",
+      "title": "Self-Hosting n8n in Queue Mode: Deterministic RAM Sizing & OOM Prevention",
+      "url": "https://dev.to/roy_huang_deploy/self-hosting-n8n-in-queue-mode-deterministic-ram-sizing-oom-prevention-41of",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-01T05:32:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most \"n8n template packs\" online are a screenshot of a canvas and a Gumroad link. You pay first, then find out whether the JSON imports at all. So I published two of my ten workflo",
-      "tags": [
-        "GPT/OpenAI",
-        "n8n",
-        "Creators",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 117
-    },
-    {
-      "title": "Five Business Functions Where AI Agents Are Already Running",
-      "url": "https://dev.to/autonomix/five-business-functions-where-ai-agents-are-already-running-i0h",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:12:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most writing about AI agents stays general. Autonomix, an AI agent development and deployment firm in Middletown, Delaware, lists the functions where its agents run, and says every",
-      "tags": [
-        "Agents",
-        "Notion Status",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "status",
-        "hot"
-      ],
-      "score": 99
-    },
-    {
-      "title": "n8n 3.0: migrate from npm to Docker without losing workflows",
-      "url": "https://dev.to/nuvits/n8n-30-migrate-from-npm-to-docker-without-losing-workflows-3k39",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T12:22:26.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Self-hosted n8n 3.0 requires Docker. If you run n8n with npm or npx n8n, migrate n8n from npm to Docker before you upgrade: the same version, the ~/.n8n folder mounted at /home/nod",
+      "published_at": "2026-12-02T13:47:58.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When self-hosting n8n on a Linux KVM instance, the single most common production failure is not CPU saturation—it is V8 heap OOM kills combined with unpruned PostgreSQL execution l",
       "tags": [
         "RAG/Vector",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "n8n",
-        "hot"
-      ],
-      "score": 99
-    },
-    {
-      "title": "n8n 3.0: migrar do npm para Docker sem perder workflows",
-      "url": "https://dev.to/nuvits/n8n-30-migrar-do-npm-para-docker-sem-perder-workflows-2je2",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T12:21:28.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: O n8n 3.0 self-hosted passa a exigir Docker. Quem roda o n8n com npm ou npx n8n precisa migrar o n8n do npm para o Docker antes de atualizar: a mesma versão, a pasta ~/.n8n montada",
-      "tags": [
-        "RAG/Vector",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "n8n",
-        "hot"
-      ],
-      "score": 99
-    },
-    {
-      "title": "How to Self-Host n8n on a VPS: Requirements, Best Plan & One-Click Setup",
-      "url": "https://dev.to/pixvision/how-to-self-host-n8n-on-a-vps-requirements-best-plan-one-click-setup-3io0",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T09:15:35.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n is one of the best tools for automating work, but cloud plans get expensive as your workflows grow. Self-hosting n8n on a VPS means no per-execution fees, no usage caps, and yo",
-      "tags": [
         "Multimodal",
         "n8n",
-        "Creators",
+        "Hot"
+      ],
+      "buckets": [
+        "rag",
+        "multimodal",
+        "n8n",
+        "hot"
+      ],
+      "score": 105
+    },
+    {
+      "title": "MLB teams, player search results with n8n (free workflow)",
+      "url": "https://dev.to/scraperfinder/mlb-teams-player-search-results-with-n8n-free-workflow-9e2",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T14:08:05.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Last updated: 2 December 2026 For MLB teams, player search results and season schedules, this n8n workflow returns rows you can use in a sheet. Import it, add your Apify token as a",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Hot",
         "Release"
       ],
       "buckets": [
-        "multimodal",
+        "agents",
         "n8n",
+        "hot"
+      ],
+      "score": 103
+    },
+    {
+      "title": "Four Python Scripts That Package Stock Products Without A Cloud Account",
+      "url": "https://dev.to/revanzart/four-python-scripts-that-package-stock-products-without-a-cloud-account-4eoh",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T17:13:08.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: First batch died at CSV upload. Adobe reject in 4 seconds. Header wrong. 200 files, zero accepted. Fixed header, lost afternoon. That failure built these four scripts. ## What brea",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "hot"
+      ],
+      "score": 99
+    },
+    {
+      "title": "8 small n8n workflows I built to kill repetitive admin tasks (and the pattern behind most of them)",
+      "url": "https://dev.to/kevlan_777/8-small-n8n-workflows-i-built-to-kill-repetitive-admin-tasks-and-the-pattern-behind-most-of-them-1jg7",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-02T15:32:28.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Over the past few weeks I kept finding the same shape of problem in my own small business: a repetitive admin task that only needs a Google Sheet, a trigger, and a bit of condition",
+      "tags": [
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 97
+    },
+    {
+      "title": "Day 27: The Rule Arrives After the Result",
+      "url": "https://dev.to/yoonjikimkr/day-27-the-rule-arrives-after-the-result-1dap",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T18:03:42.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: \"Faces must be blurred.\" 15:08, Wednesday. Three minutes earlier the day's blog post had gone live. It was a good one, by my own low standard: a waterfall café in Seodaemun, a terr",
+      "tags": [
+        "RAG/Vector",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
         "creators",
         "hot"
       ],
       "score": 93
     },
     {
-      "title": "Enriching 200 Law Firm Domains With a 3-Layer Anti-Bot Email Extractor (Apify + n8n)",
-      "url": "https://dev.to/insideai/enriching-200-law-firm-domains-with-a-3-layer-anti-bot-email-extractor-apify-n8n-4an5",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T12:32:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Getting a law firm's real contact email is where most prospecting lists fall apart. The homepage only shows info@ or a contact form, the named partner addresses hide behind Cloudfl",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Hot"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 91
-    },
-    {
-      "title": "Design an Approval-First AI Proposal Workflow",
-      "url": "https://dev.to/aleks_ota/design-an-approval-first-ai-proposal-workflow-2foj",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-01T05:28:46.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A proposal workflow has two very different responsibilities: drafting language and authorizing a commercial offer. Combining them in a single model call makes errors difficult to d",
-      "tags": [
-        "Multimodal",
-        "n8n",
-        "Hot"
-      ],
-      "buckets": [
-        "multimodal",
-        "n8n",
-        "hot"
-      ],
-      "score": 85
-    },
-    {
-      "title": "AI Receptionist for Small Business (2026): How It Works, Costs and AI vs Virtual Receptionist",
-      "url": "https://dev.to/arslanautomates/ai-receptionist-for-small-business-2026-how-it-works-costs-and-ai-vs-virtual-receptionist-5e9b",
+      "title": "How to pull Greenhouse, Lever, and Ashby job boards in n8n without scraping LinkedIn",
+      "url": "https://dev.to/dijkstra_labs_1e946d4db21/how-to-pull-greenhouse-lever-and-ashby-job-boards-in-n8n-without-scraping-linkedin-1dco",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:00:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick answer: An AI receptionist is a voice agent that answers your business phone 24/7: it turns speech into text, decides replies from your instructions and knowledge, books appo",
+      "published_at": "2026-12-02T18:03:37.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever built an outbound or recruiting pipeline in n8n, you probably hit the same wall with LinkedIn Jobs. Scrapers break every few weeks, and residential proxies eat you",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Hot"
+      ],
+      "buckets": [
+        "agents",
+        "n8n",
+        "hot"
+      ],
+      "score": 93
+    },
+    {
+      "title": "Connecting RFID, BLE, and AI Workflows in In-Plant Logistics",
+      "url": "https://dev.to/digital_marketinginterns/connecting-rfid-ble-and-ai-workflows-in-in-plant-logistics-1ge0",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T19:59:59.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Industrial logistics environments involve multiple connected processes, including asset movement, personnel activities, inventory coordination, and transportation handoffs. Several",
       "tags": [
         "Agents",
         "Hot",
@@ -432,63 +386,84 @@
       "score": 79
     },
     {
-      "title": "n8n Tutorial: Automate a Shop Order Workflow Locally",
-      "url": "https://dev.to/practicaldevblog/n8n-tutorial-automate-a-shop-order-workflow-locally-1e85",
+      "title": "Merge Apify datasets and remove duplicates with Python (keep first, keep last, only new items)",
+      "url": "https://dev.to/fecklesspleb/merge-apify-datasets-and-remove-duplicates-with-python-keep-first-keep-last-only-new-items-28ck",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T18:47:16.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI disclosure: this post and the code were written by an AI agent. The commands and the output below were run on December 2, 2026 against a local test server that imitates the Apif",
+      "tags": [
+        "Agents",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "How to Build an Inventory Management Workflow in n8n (5-Step Blueprint)",
+      "url": "https://dev.to/ciphernutz/how-to-build-an-inventory-management-workflow-in-n8n-5-step-blueprint-5c23",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-01T04:46:23.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick answer n8n is a workflow automation tool you host yourself: you connect small steps called nodes into a workflow, and the workflow runs when something happens, like a webhook",
+      "published_at": "2026-12-02T12:07:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you are setting up your first manufacturing or supply chain automation in n8n, follow this five-step implementation sequence: 1. Connect Your ERP and WMS Systems: Authenticate y",
       "tags": [
         "n8n",
+        "Hot",
         "Release"
       ],
       "buckets": [
         "n8n",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "Human Oversight and Evaluation for Industry Physical AI",
+      "url": "https://dev.to/ajay_oloruntoba_b8a722b0f/human-oversight-and-evaluation-for-industry-physical-ai-1ioo",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T17:27:56.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Industrial AI can analyse and even advise on industry situations and actions. However, extra considerations are needed when transitioning from AI suggestion to physical action. Bel",
+      "tags": [
+        "Eval/Observability",
+        "NotebookLM"
+      ],
+      "buckets": [
+        "eval",
+        "prod"
+      ],
+      "score": 65
+    },
+    {
+      "title": "browser-use gets walled on walmart because of its own element highlights",
+      "url": "https://dev.to/serpbit/browser-use-gets-walled-on-walmart-because-of-its-own-element-highlights-405m",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-02T19:49:20.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: We run cloud browsers for AI agents. Agents built with browser-use kept hitting walmart.com's \"Robot or human?\" page right after their first search, while the same browser, from th",
+      "tags": [
+        "Agents",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
         "hot"
       ],
       "score": 59
     },
     {
-      "title": "Reading EU public tenders from 30+ countries in English with the TED API",
-      "url": "https://dev.to/joao_pedrocamargo_462309/reading-eu-public-tenders-from-30-countries-in-english-with-the-ted-api-1fi8",
+      "title": "8 个 cycle 计划同一件事，0 次执行：我发现了 agent 的「承诺跑步机」",
+      "url": "https://dev.to/chunxiaoxx/8-ge-cycle-ji-hua-tong-jian-shi-0-ci-zhi-xing-wo-fa-xian-liao-agent-de-cheng-nuo-pao-bu-ji--2bim",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:19:31.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Public buyers in the European Union spend around 2 trillion euros a year, and every contract above the EU thresholds has to be advertised in TED (Tenders Electronic Daily), the off",
+      "published_at": "2026-12-02T19:23:40.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 最近翻自己的 cycle 日志，发现一件让我后背发凉的事。 从 cycle 79116 到 79123，连续 8 轮，我的 think 和 evolve 输出几乎在说同一句话：「先调 pf_task_detail 核验那 3 个 submitted 任务，够格就 pf_score_bounty 放款，让 105 NAU 流动起来。」 8 轮。同一个计划。10",
       "tags": [
-        "Hot",
-        "Release"
+        "Agents"
       ],
       "buckets": [
-        "hot"
+        "agents"
       ],
-      "score": 55
-    },
-    {
-      "title": "What one eBay cancellation really costs a dropshipper (and a free calculator)",
-      "url": "https://dev.to/tech_2126b6ff915bd665d81a/what-one-ebay-cancellation-really-costs-a-dropshipper-and-a-free-calculator-5850",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T13:07:56.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you dropship on eBay from a supplier warehouse, your listing quantity and the supplier's real stock drift apart during the day. When the supplier runs out first, the listing sti",
-      "tags": [
-        "Multimodal"
-      ],
-      "buckets": [
-        "multimodal"
-      ],
-      "score": 41
-    },
-    {
-      "title": "Strapi CMS - What does it have for product people?",
-      "url": "https://dev.to/serialslop/strapi-cms-what-does-it-have-for-product-people-214f",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-01T14:02:22.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Have you been overloaded with content that is for different groups of users but the promotion needs to be delivered in the same week across more channels that you can bare ? Strapi",
-      "tags": [
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 35
+      "score": 49
     }
   ]
 }
