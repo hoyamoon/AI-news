@@ -1,248 +1,382 @@
 {
-  "updated_at": "2026-12-06T05:53:05.158Z",
+  "updated_at": "2026-12-07T06:18:34.893Z",
   "items": [
     {
-      "title": "How to Self-Host n8n and AI Agents on a $4.99/mo NVMe VPS (2026 Cost Breakdown)",
-      "url": "https://dev.to/bunyamin_oztoprak_78600a4/how-to-self-host-n8n-and-ai-agents-on-a-499mo-nvme-vps-2026-cost-breakdown-3ba4",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-05T13:16:10.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run automated workflows for client lead routing, Slack alerts, or AI agents on Zapier or Make.com, task-based billing escalates fast — often crossing $120–$250/month once we",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "Make",
-        "n8n",
-        "Zapier",
-        "Creators"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "make",
-        "n8n",
-        "zapier",
-        "creators"
-      ],
-      "score": 155
-    },
-    {
-      "title": "Ribbon Protocol: Spec-driven development for a multi-LLM",
-      "url": "https://dev.to/hai_lollie/ribbon-protocol-spec-driven-development-for-a-multi-llm-1gdo",
+      "title": "AI Vendor Lock-In: Strategies for Practical Agent Portability",
+      "url": "https://dev.to/imversion_tech/ai-vendor-lock-in-strategies-for-practical-agent-portability-337j",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-06T05:21:53.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Six weeks refining Ribbon Protocol: guardrails for automated development with Claude, GPT, Kimi and GLM in herdr and opencode. One model writes the Architecture Decision Record; a ",
+      "published_at": "2026-12-07T05:47:17.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI Vendor Lock-In in Agent Systems: What It Really Means Most teams discover AI vendor lock-in at the worst possible moment: after a pricing change, a policy shift, or a rushed mod",
       "tags": [
         "GPT/OpenAI",
         "Claude/Anthropic",
+        "Gemini/Google",
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
+        "Multimodal",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
+        "agents",
+        "rag",
+        "eval",
+        "multimodal",
         "creators",
         "hot"
       ],
-      "score": 153
+      "score": 266
     },
     {
-      "title": "Generate 1080p AI videos with sound in n8n for €0.16",
-      "url": "https://dev.to/getplantain/generate-1080p-ai-videos-with-sound-in-n8n-for-eu016-2a2m",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-05T13:54:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you automate short-form video in n8n — product teasers, faceless 9:16 Reels/Shorts, or social clips — generating video usually means chaining HTTP Request nodes, hand-rolling a ",
+      "title": "The 250,000-Page Problem: What a Math Proof Teaches You About AI Output",
+      "url": "https://dev.to/tm_gunderson_9cff63a7ba/the-250000-page-problem-what-a-math-proof-teaches-you-about-ai-output-beh",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T05:07:38.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: \" 17 million lines of code written in the formal language Lean, spread across 175,187 files, totaling roughly 982 megabytes of raw proof [1][2]. A prose version drafted with Claude",
       "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Gemini/Google",
+        "NotebookLM",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "prod",
+        "hot"
+      ],
+      "score": 192
+    },
+    {
+      "title": "Call overflow: admission limits, queues and fallback ownership",
+      "url": "https://dev.to/umashree_ha/call-overflow-admission-limits-queues-and-fallback-ownership-1h3b",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T05:46:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When human and AI routes are both busy, another transfer is not a capacity plan. We define admission decisions and callback limits before peak traffic arrives. This AI-assisted pra",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
+        "NotebookLM",
+        "Make",
+        "Notion Status",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "eval",
+        "prod",
+        "make",
+        "status",
+        "hot"
+      ],
+      "score": 183
+    },
+    {
+      "title": "Why Monitoring Just One Startup Directory Misses 75% of New AI & SaaS Launches (and How to Automate Daily Clay/n8n Monitoring)",
+      "url": "https://dev.to/meridiandata/why-monitoring-just-one-startup-directory-misses-75-of-new-ai-saas-launches-and-how-to-automate-2c12",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T03:54:31.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B outbound teams and startup scouts point their Clay tables or scrapers at Product Hunt — where every launch already receives dozens of automated cold emails before lunch. M",
+      "tags": [
+        "GPT/OpenAI",
         "Claude/Anthropic",
         "Agents",
         "n8n",
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 181
+    },
+    {
+      "title": "10 n8n Automations for Content Creators: Ideas to Posting, DMs and Brand Deals",
+      "url": "https://dev.to/jitendrakavire/10-n8n-automations-for-content-creators-ideas-to-posting-dms-and-brand-deals-4ig3",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T05:30:03.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: This article was first published on n8nebooks.com. Creators spend most of their week on work that isn't creating: planning, captioning, uploading, replying and chasing sponsors. Th",
+      "tags": [
+        "GPT/OpenAI",
+        "Agents",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 163
+    },
+    {
+      "title": "n8n Queue Mode: Worker Scaling, Concurrency Controls, and Test Setup",
+      "url": "https://dev.to/jangwook_kim_e31e7291ad98/n8n-queue-mode-worker-scaling-concurrency-controls-and-test-setup-d33",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T00:45:43.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Why We Brought This Tool Into Our Lab We brought n8n into this review because visual workflow automation eventually becomes an infrastructure question: can we increase execution ca",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Multimodal",
+        "n8n",
+        "Notion Status",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "multimodal",
+        "n8n",
+        "status",
+        "hot"
+      ],
+      "score": 159
+    },
+    {
+      "title": "RAG in Production: Chunking Strategies, Evaluation Metrics, and Avoiding Hallucinations",
+      "url": "https://dev.to/sarasvi/rag-in-production-chunking-strategies-evaluation-metrics-and-avoiding-hallucinations-4ek",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T05:37:03.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Building a prototype Retrieval-Augmented Generation (RAG) application is deceptively easy. You load some PDF manuals, split them into 500-character chunks, embed them with OpenAI, ",
+      "tags": [
+        "GPT/OpenAI",
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
         "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
         "agents",
+        "rag",
+        "eval",
+        "hot"
+      ],
+      "score": 157
+    },
+    {
+      "title": "Accounts Receivable Automation: A 2026 Collections Playbook",
+      "url": "https://dev.to/abhijeet_singh_4577af3ef9/accounts-receivable-automation-a-2026-collections-playbook-1g3",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T04:30:59.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most small businesses do not have a collections problem. They have a follow-up problem. The invoice went out, nobody chased it, and ninety days later a founder opens a spreadsheet ",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Multimodal",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "multimodal",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 157
+    },
+    {
+      "title": "How to migrate Zapier, Make, and Power Automate automations to n8n",
+      "url": "https://dev.to/qbitslabs/how-to-migrate-zapier-make-and-power-automate-automations-to-n8n-nja",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-06T23:01:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A few automations you can migrate carefully in a short stretch; a whole account is a rebuild. There is no \"import Zaps\" button. You choose an n8n node for every step, rewrite expre",
+      "tags": [
+        "Agents",
+        "Make",
+        "n8n",
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "make",
+        "n8n",
+        "zapier",
+        "hot"
+      ],
+      "score": 147
+    },
+    {
+      "title": "Make.com Webhook Not Working? Fix 410, 400 Queue & Timeout Errors",
+      "url": "https://dev.to/so_mo_912916eaad5389ead0a/makecom-webhook-not-working-fix-410-400-queue-timeout-errors-5gda",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T01:03:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick Takeaway: When a Make.com webhook stops working, check five official platform limits first: confirm the scenario toggle is ON (webhooks disconnected for more than 5 days deac",
+      "tags": [
+        "GPT/OpenAI",
+        "Make",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "make",
         "n8n",
         "hot"
       ],
       "score": 143
     },
     {
-      "title": "5 Hidden Bugs That Break n8n & MCP AI Workflows in Production (+ Free Browser Auditor)",
-      "url": "https://dev.to/titusvu/5-hidden-bugs-that-break-n8n-mcp-ai-workflows-in-production-free-browser-auditor-2l7k",
+      "title": "Self-hosted Zapier alternatives: which automation tools you can actually self-host (Dec 2026)",
+      "url": "https://dev.to/stackpricedev/self-hosted-zapier-alternatives-which-automation-tools-you-can-actually-self-host-dec-2026-177f",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-05T17:25:43.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most n8n + AI Agent workflows work fine on the happy path—and then fail silently in production. After reviewing dozens of shared .json templates, here are the 5 most common failure",
+      "published_at": "2026-12-06T20:29:45.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: \"Is there a self-hosted Zapier alternative?\" comes up a lot, so I checked the pricing pages of the 11 automation and AI-agent tools StackPrice tracks. Prices are list prices in USD",
       "tags": [
         "Agents",
         "RAG/Vector",
+        "n8n",
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "n8n",
+        "zapier",
+        "hot"
+      ],
+      "score": 143
+    },
+    {
+      "title": "Monitoring UK & EU Public IT Tenders Daily via Official OCDS and TED v3 APIs (No Scraping)",
+      "url": "https://dev.to/tomphere/monitoring-uk-eu-public-it-tenders-daily-via-official-ocds-and-ted-v3-apis-no-scraping-h1d",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T00:50:02.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Public-sector IT and software contracts across the UK and EU are published in official open-data feeds every morning—with buyer emails, CPV sector codes, estimated/awarded contract",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
         "n8n",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "agents",
         "rag",
+        "prod",
         "n8n",
         "creators",
-        "hot"
-      ],
-      "score": 141
-    },
-    {
-      "title": "Tests first, PASS last: how my tech lead agent runs a ticket",
-      "url": "https://dev.to/shubham399/tests-first-pass-last-how-my-tech-lead-agent-runs-a-ticket-b90",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T05:20:26.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Summary The tech lead is the main session and the only agent that talks to me. It reviews the ticket, writes failing tests, runs the developer and QA until a PASS it can trust, sav",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "Notion Status",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "status",
         "hot"
       ],
       "score": 139
     },
     {
-      "title": "Motion: The Genesis of Algorithmic Scheduling and the Hands-on Guide to Task Automation in 2026",
-      "url": "https://dev.to/heliatech/motion-the-genesis-of-algorithmic-scheduling-and-the-hands-on-guide-to-task-automation-in-2026-4l83",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:59:32.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Replacing manual calendar planning with dynamic time-blocking saves an estimated 2.4 operational hours per executive weekly, yet 68% of enterprise teams abandon static task manager",
+      "title": "Turn New Google Sheets Leads into Automatic WhatsApp Follow-Ups with n8n (No Code)",
+      "url": "https://dev.to/caelum7/turn-new-google-sheets-leads-into-automatic-whatsapp-follow-ups-with-n8n-no-code-1c57",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-07T02:14:37.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Turn New Google Sheets Leads into Automatic WhatsApp Follow-Ups with n8n (No Code) A lead that waits three days for a reply is a lead you've already lost. Most small businesses cap",
       "tags": [
-        "RAG/Vector",
-        "Eval/Observability",
-        "NotebookLM",
-        "Notion Update",
+        "GPT/OpenAI",
+        "n8n",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
-        "eval",
-        "prod",
-        "update",
+        "llm",
+        "n8n",
+        "creators",
         "hot"
       ],
       "score": 137
     },
     {
-      "title": "Stop Re-Transcribing Podcast Feeds in n8n: Pre-Baked Whisper INT8, Silero VAD, and Token-Bounded RAG Chunks",
-      "url": "https://dev.to/structmint/stop-re-transcribing-podcast-feeds-in-n8n-pre-baked-whisper-int8-silero-vad-and-token-bounded-53oc",
+      "title": "Monitoring US FDA 510(k) Medical Device Clearances and Recalls in JSON, n8n, and MCP",
+      "url": "https://dev.to/julian_roberts_8662f0519e/monitoring-us-fda-510k-medical-device-clearances-and-recalls-in-json-n8n-and-mcp-56i",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-06T03:26:03.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever wired a Podcast RSS feed or voice-note inbox into an n8n or Make automation pipeline, you have probably hit the same three production headaches: Duplicate transcri",
+      "published_at": "2026-12-06T22:29:55.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every newly cleared FDA 510(k) medical device kicks off an immediate commercial buying cycle. Within weeks of clearance, MedTech and biotech companies procure clinical research org",
       "tags": [
+        "Claude/Anthropic",
         "Agents",
-        "RAG/Vector",
-        "Eval/Observability",
         "n8n",
-        "Hot"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "eval",
-        "n8n",
-        "hot"
-      ],
-      "score": 131
-    },
-    {
-      "title": "Get a message on your phone when an n8n workflow fails",
-      "url": "https://dev.to/agentyak/get-a-message-on-your-phone-when-an-n8n-workflow-fails-51i0",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-06T02:00:44.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n has no built-in \"ping my phone\" node. The usual answers are a Telegram bot, a Slack channel or an email you ignore. Here's a setup where a failed workflow lands on your phone a",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "n8n",
-        "Hot",
         "Release"
       ],
       "buckets": [
+        "llm",
         "agents",
-        "rag",
         "n8n",
         "hot"
       ],
       "score": 123
     },
     {
-      "title": "A WhatsApp Complaint Is Not Resolved When the Bot Says Sorry",
-      "url": "https://dev.to/isabelle_dubuis_d858453d7/a-whatsapp-complaint-is-not-resolved-when-the-bot-says-sorry-2nd3",
+      "title": "Send Apify scraper results to Google Sheets without an OAuth app",
+      "url": "https://dev.to/tatsuyawwp/send-apify-scraper-results-to-google-sheets-without-an-oauth-app-25h0",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:54:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A WhatsApp Complaint Is Not Resolved When the Bot Says Sorry Decision: treat a complaint received through WhatsApp as a case with a lifecycle, an accountable owner and evidence of ",
+      "published_at": "2026-12-07T05:04:27.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: You have a scraper running on Apify every morning. You want the results in a Google Sheet that your team already uses. Most ways to do this need a Google login that expires, a Goog",
       "tags": [
         "Agents",
-        "Eval/Observability",
-        "Make",
+        "Zapier",
+        "Notion Update",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "eval",
-        "make",
+        "zapier",
+        "update",
         "hot"
       ],
       "score": 121
     },
     {
-      "title": "What three remote job feeds actually disclose about pay and location",
-      "url": "https://dev.to/structmint/what-three-remote-job-feeds-actually-disclose-about-pay-and-location-4ho9",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-06T01:52:45.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: One snapshot, three sets of fields I took a live sample from Jobicy, Remote OK, and We Work Remotely at 2026-12-05T05:02:09Z. The run returned 299 unique normalized rows in 1,493 m",
+      "title": "Bitrix24 business processes vs custom code: where to draw the line",
+      "url": "https://dev.to/zoomapps/bitrix24-business-processes-vs-custom-code-where-to-draw-the-line-5530",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T06:01:22.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every Bitrix24 project reaches the same argument sooner or later. Someone on the business side has built a robot that almost does what they need, and asks a developer to \"just add ",
       "tags": [
         "RAG/Vector",
-        "NotebookLM",
-        "n8n",
+        "Make",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "rag",
-        "prod",
-        "n8n",
+        "make",
+        "creators",
         "hot"
       ],
-      "score": 121
+      "score": 117
     },
     {
-      "title": "Salesforce adds voice CRM and proactive agents to ChatGPT",
-      "url": "https://dev.to/mikefluff/salesforce-adds-voice-crm-and-proactive-agents-to-chatgpt-25bj",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T05:07:37.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Salesforce and OpenAI announced ChatGPTforce on December 2, 2026. It is an expanded partnership that puts Salesforce data and workflows inside ChatGPT, with Salesforce permissions ",
-      "tags": [
-        "GPT/OpenAI",
-        "Agents",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "hot"
-      ],
-      "score": 119
-    },
-    {
-      "title": "Prompt Injection in Approval Requests: Guarding n8n Agent Tool Calls",
-      "url": "https://dev.to/carlos_eduardoagentgate_/prompt-injection-in-approval-requests-guarding-n8n-agent-tool-calls-32ej",
+      "title": "Automating live web data workflows in n8n, Raycast, and x402 agent commerce",
+      "url": "https://dev.to/specstream/automating-live-web-data-workflows-in-n8n-raycast-and-x402-agent-commerce-175k",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-05T17:51:19.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A human approval step can stop an AI agent from sending an email or changing a record without oversight. But the approval request itself is an attack surface. If an agent includes ",
+      "published_at": "2026-12-07T01:31:28.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Workflow engineers and desktop power users often need live web search and structured CSV datasets without importing heavyweight SDK dependency trees. We released @specstream/n8n-no",
       "tags": [
         "Agents",
         "n8n",
@@ -257,162 +391,116 @@
       "score": 103
     },
     {
-      "title": "Shipping a 512 MB text-first PDF table extractor & report-change watcher for n8n/Make",
-      "url": "https://dev.to/structmint/shipping-a-512-mb-text-first-pdf-table-extractor-report-change-watcher-for-n8nmake-927",
+      "title": "Playwright Email Tests: Keep Retries Honest",
+      "url": "https://dev.to/silviutech/playwright-email-tests-keep-retries-honest-3mnh",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:33:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Yesterday I posted an open question asking how n8n and Make builders handle multi-page PDF tables and edition-to-edition report changes without flattening tables into broken text l",
+      "published_at": "2026-12-07T05:23:54.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Email verification tests are easy to make green and surprisingly hard to make trustworthy. A Playwright test can retry an inbox check until a message appears, but that retry may hi",
       "tags": [
-        "RAG/Vector",
-        "n8n",
+        "Make",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
-        "n8n",
+        "make",
+        "creators",
         "hot"
       ],
-      "score": 99
+      "score": 97
     },
     {
-      "title": "How we give a fixed price for automation work before writing any code",
-      "url": "https://dev.to/kubmeta/how-we-give-a-fixed-price-for-automation-work-before-writing-any-code-526g",
+      "title": "Keeping conflicting supplier MOQs out of an RFQ draft",
+      "url": "https://dev.to/mubinkim/keeping-conflicting-supplier-moqs-out-of-an-rfq-draft-2kni",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T05:54:10.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I wanted a supplier shortlist to keep conflicting data visible instead of quietly picking the lowest MOQ. When two listings for the same product disagree, an RFQ draft built on the",
+      "tags": [
+        "n8n",
+        "Notion Update",
+        "Hot"
+      ],
+      "buckets": [
+        "n8n",
+        "update",
+        "hot"
+      ],
+      "score": 91
+    },
+    {
+      "title": "The Garment Factory Floor Is Getting AI Eyes",
+      "url": "https://dev.to/faraz_farhan_83ed23a154a2/the-garment-factory-floor-is-getting-ai-eyes-4ek8",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T05:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Walk onto a garment factory floor in Gazipur at 2 PM. The sewing lines are running, the fans are pushing hot air around, and at the end of each line sits a quality inspector, check",
+      "tags": [
+        "Multimodal",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "multimodal",
+        "creators",
+        "hot"
+      ],
+      "score": 89
+    },
+    {
+      "title": "Dates, Time Zones and Wait Steps: Getting Scheduling Logic Right in GoHighLevel Workflows",
+      "url": "https://dev.to/faizansadaqat/dates-time-zones-and-wait-steps-getting-scheduling-logic-right-in-gohighlevel-workflows-3727",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-07T04:52:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Anyone who has shipped scheduled messages knows the particular horror of a customer receiving a \"see you tomorrow\" reminder at 3 am. Time handling is a classic source of bugs in an",
+      "tags": [
+        "Eval/Observability",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "eval",
+        "hot"
+      ],
+      "score": 73
+    },
+    {
+      "title": "Designing test fixtures for a business automation workflow",
+      "url": "https://dev.to/aleks_ota/designing-test-fixtures-for-a-business-automation-workflow-14fg",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-05T13:09:19.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Automation projects have a reputation for budgets that drift. A workflow that looked like \"connect the form to the CRM\" turns into three weeks of edge cases and an hourly invoice n",
+      "published_at": "2026-12-07T03:26:28.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A useful fixture describes both the input and the expected outcome. Without the latter, a successful execution tells you very little about whether the business rule worked. For an ",
       "tags": [
         "n8n",
-        "Notion Status",
-        "Hot",
-        "Release"
+        "Hot"
       ],
       "buckets": [
         "n8n",
-        "status",
         "hot"
       ],
-      "score": 99
+      "score": 69
     },
     {
-      "title": "Price Monitoring with Residential Proxies: A Setup That Survives Rate Limits",
-      "url": "https://dev.to/galihpratama7112/price-monitoring-with-residential-proxies-a-setup-that-survives-rate-limits-3a6b",
+      "title": "Test Rigs: Improving Product Quality Through Automated Testing",
+      "url": "https://dev.to/abdulazees_adfactors_3836/test-rigs-improving-product-quality-through-automated-testing-18d3",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:32:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Price monitoring sounds simple until your crawler hits its first wall of 403s. Datacenter IPs get flagged fast, and rotating user agents alone does not fix an IP reputation problem",
+      "published_at": "2026-12-07T05:22:10.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quality testing is an important part of modern manufacturing. Before products reach the market, manufacturers need to verify their performance, functionality, and reliability under",
       "tags": [
-        "Agents",
-        "Hot",
+        "Eval/Observability",
         "Release"
       ],
       "buckets": [
-        "agents",
+        "eval",
         "hot"
       ],
-      "score": 79
+      "score": 53
     },
     {
-      "title": "Why PDF-to-Markdown breaks recurring tables in n8n/Make — looking for 5 public sample PDFs before building anything",
-      "url": "https://dev.to/structmint/why-pdf-to-markdown-breaks-recurring-tables-in-n8nmake-looking-for-5-public-sample-pdfs-before-26hk",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-06T01:53:15.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you’ve ever wired a recurring PDF report (fee schedule, tariff update, public catalog, regulatory bulletin) into n8n or Make, you’ve probably seen the same failure mode: Plain t",
-      "tags": [
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "n8n",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "Never send twice: an idempotency pattern for workflows that touch the outside world",
-      "url": "https://dev.to/aldahhasglobalboop/never-send-twice-an-idempotency-pattern-for-workflows-that-touch-the-outside-world-18cf",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-06T00:23:22.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Problem. A workflow that sends an email, posts a message, creates an invoice or books a slot can run twice for the same item: a webhook is retried, an execution is resumed after a ",
-      "tags": [
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "n8n",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "Why I Built My Own Linux Distro (And What I Learned)",
-      "url": "https://dev.to/vishal_arya_80559e55e9144/why-i-built-my-own-linux-distro-and-what-i-learned-8h1",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-05T13:23:57.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Everyone wants to build a spaceship, but nobody wants to figure out how to screw in the cupholders. When you get into tech, you usually start at the top floor. You click \"download,",
-      "tags": [
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "n8n",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "Price your hour first. Then pick your tools.",
-      "url": "https://dev.to/aisolodesk/price-your-hour-first-then-pick-your-tools-1n85",
+      "title": "You've Been Building Workflows the Hard Way. That's About to Change.",
+      "url": "https://dev.to/unmeshed/youve-been-building-workflows-the-hard-way-thats-about-to-change-1cd",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-06T05:42:51.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Solo founders compare tools the wrong way. They line up monthly prices — $12 versus $29 versus free — and pick the cheapest one that looks like it does the job. That's the wrong un",
-      "tags": [
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 55
-    },
-    {
-      "title": "A checklist for automating a recurring live show",
-      "url": "https://dev.to/multistreamplatform/a-checklist-for-automating-a-recurring-live-show-4eb0",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:40:54.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run the same live show every week, most of the work around it is repetitive: going live on time, typing the same title into every platform, saving the recording and watching",
-      "tags": [
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 55
-    },
-    {
-      "title": "How to Automate Follow-Ups with AI (and Turn More Leads into Customers)",
-      "url": "https://dev.to/sohel_ahmed_43118ea146970/how-to-automate-follow-ups-with-ai-and-turn-more-leads-into-customers-3j1l",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:21:50.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI follow-up automation sends the right message to the right lead at the right time — automatically. A customer asks about your service on Monday and goes quiet; instead of that le",
-      "tags": [
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 55
-    },
-    {
-      "title": "Playwright: Debug Email Tests With Event Evidence",
-      "url": "https://dev.to/silviutech/playwright-debug-email-tests-with-event-evidence-5789",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T05:23:27.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Email verification tests often fail in a confusing way. The browser submits the form, the UI shows a spinner, and the test waits for a message that may already have arrived, may ha",
+      "published_at": "2026-12-07T05:44:59.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever built a workflow, you know how it goes. You set up each step, connect it to the next one, add the retries, wire in the alerts, test it, find what you missed, and do ",
       "tags": [
         "Release"
       ],
@@ -420,16 +508,6 @@
         "hot"
       ],
       "score": 35
-    },
-    {
-      "title": "Stop Typing Long Terminal Commands: A Beginner’s Guide to Makefiles on macOS",
-      "url": "https://dev.to/raajupahlowan/stop-typing-long-terminal-commands-abeginners-guide-to-makefiles-on-macos-60",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-06T04:46:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you spend any time coding in the macOS Terminal, you know how exhausting it gets to type out the exact same multi-flag commands over and over. Whether you are compiling a C++ pr",
-      "tags": [],
-      "buckets": [],
-      "score": 25
     }
   ]
 }
