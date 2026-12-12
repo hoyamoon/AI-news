@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-11T13:45:33.895Z",
+  "updated_at": "2026-12-12T13:44:28.849Z",
   "items": [
     {
-      "title": "Notion Custom Blocks Are in Beta: Your Coding Agent Can Now Build Interfaces on Live Workspace Data",
-      "url": "https://dev.to/paullovelace/notion-custom-blocks-are-in-beta-your-coding-agent-can-now-build-interfaces-on-live-workspace-data-816",
+      "title": "How to Migrate from Notion to Self-Hosted Outline with Docker: Import Fidelity, Attachments, Permissions and Rollback",
+      "url": "https://dev.to/john_182319291/how-to-migrate-from-notion-to-self-hosted-outline-with-docker-import-fidelity-attachments-laf",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-09T02:34:11.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Notion pages have always been built from blocks you pick from a menu. Text, a table, a database view, an embed. If the block you needed did not exist, you worked around it: an embe",
+      "published_at": "2026-12-12T08:05:31.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Moving from Notion to self-hosted Outline works well if your team uses Notion mainly as a document wiki, and it hurts if your team runs on Notion databases. Pages, headings, lists,",
       "tags": [
-        "Agents",
         "RAG/Vector",
-        "NotebookLM",
+        "Multimodal",
+        "Make",
         "Notion Update",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "agents",
         "rag",
-        "prod",
+        "multimodal",
+        "make",
         "update",
         "creators",
         "hot"
       ],
-      "score": 148
+      "score": 155
     },
     {
       "title": "Notion vs Obsidian vs ClickUp in 2026: What the Free Plans Actually Give You",
@@ -47,7 +47,7 @@
         "creators",
         "hot"
       ],
-      "score": 135
+      "score": 122
     },
     {
       "title": "Why Notion habit trackers die on day 3 — and the RPG structure that survives it",
@@ -73,23 +73,61 @@
       "score": 120
     },
     {
-      "title": "How to back up Notion automatically (2026 guide)",
-      "url": "https://dev.to/saekoto/how-to-back-up-notion-automatically-2026-guide-4a92",
+      "title": "Back up Notion from your terminal, restore it with one command",
+      "url": "https://dev.to/plakar/back-up-notion-from-your-terminal-restore-it-with-one-command-1d3l",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-10T15:56:35.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Notion is reliable, but it isn't a backup. If a page is deleted, overwritten by a teammate or emptied by a bad import, you can only go back as far as your plan's page history allow",
+      "published_at": "2026-12-11T18:57:18.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: In July 2025 Gilles published \"Back up Notion? Yes, you can.\" with the first Notion backup integration for Plakar. As mentioned back then, backing up Notion is painful: clunky expo",
       "tags": [
-        "RAG/Vector",
+        "NotebookLM",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
+        "prod",
         "creators",
         "hot"
       ],
-      "score": 93
+      "score": 95
+    },
+    {
+      "title": "Freelancers: every client message needs a dated next step",
+      "url": "https://dev.to/bzucker4/freelancers-every-client-message-needs-a-dated-next-step-3ikb",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-11T14:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you freelance on the side (dev work, design, writing, consulting), you probably don't lose clients because your work is bad. You lose them in the gaps: an inquiry that sat in yo",
+      "tags": [
+        "NotebookLM",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "creators",
+        "hot"
+      ],
+      "score": 95
+    },
+    {
+      "title": "8 things that broke when I backed up Notion through its API",
+      "url": "https://dev.to/saekoto/8-things-that-broke-when-i-backed-up-notion-through-its-api-3n2b",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-11T19:15:13.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I wanted a copy of my Notion workspace on my own disk, plus a way to put back pages after someone deletes them. Notion's own export is a zip that gets emailed to you, and the link ",
+      "tags": [
+        "RAG/Vector",
+        "Multimodal",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "multimodal",
+        "hot"
+      ],
+      "score": 91
     },
     {
       "title": "Before you clear out Notion guest seats: what a client loses, and how to hand them a copy that still links",
@@ -111,23 +149,23 @@
       "score": 84
     },
     {
-      "title": "How to Fix Notion Load Limits & Speed Up Slow Databases (10,000+ Rows)",
-      "url": "https://dev.to/_8997375d75758b36a5cd/how-to-fix-notion-load-limits-speed-up-slow-databases-10000-rows-528g",
+      "title": "How to back up Notion automatically (2026 guide)",
+      "url": "https://dev.to/saekoto/how-to-back-up-notion-automatically-2026-guide-4a92",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-09T02:41:39.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Once a team's Notion workspace passes 2,000–10,000 rows, everyday views start lagging, filters stall for seconds, and dashboards freeze before becoming interactive. In almost every",
+      "published_at": "2026-12-10T15:56:35.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Notion is reliable, but it isn't a backup. If a page is deleted, overwritten by a teammate or emptied by a bad import, you can only go back as far as your plan's page history allow",
       "tags": [
-        "Zapier",
-        "Notion Update",
+        "RAG/Vector",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "zapier",
-        "update",
+        "rag",
+        "creators",
         "hot"
       ],
-      "score": 84
+      "score": 80
     },
     {
       "title": "Stop giving your AI agent every job. Hire it for one.",
@@ -148,40 +186,23 @@
       "score": 74
     },
     {
-      "title": "How to Use Notion Notetaker AI for Beginners (Free Guide 2026)",
-      "url": "https://dev.to/aitoolsteps/how-to-use-notion-notetaker-ai-for-beginners-free-guide-2026-454n",
+      "title": "How to Fix Notion Load Limits & Speed Up Slow Databases (10,000+ Rows)",
+      "url": "https://dev.to/_8997375d75758b36a5cd/how-to-fix-notion-load-limits-speed-up-slow-databases-10000-rows-528g",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-06T18:23:38.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: How to Use Notion Notetaker AI for Beginners (Free Guide 2026) You finish a meeting, close the laptop, and ten minutes later you cannot remember who promised what. The decision is ",
+      "published_at": "2026-12-09T02:41:39.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Once a team's Notion workspace passes 2,000–10,000 rows, everyday views start lagging, filters stall for seconds, and dashboards freeze before becoming interactive. In almost every",
       "tags": [
-        "Agents",
-        "RAG/Vector",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "hot"
-      ],
-      "score": 74
-    },
-    {
-      "title": "Notion relations become titles on export — a relink procedure with stable IDs",
-      "url": "https://dev.to/linkguardtools/notion-relations-become-titles-on-export-a-relink-procedure-with-stable-ids-4k02",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-07T12:38:02.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: An export is usually described as \"getting your data out\". A Notion \"Markdown & CSV\" export gets your text out. It does not get your database out. The properties travel as columns,",
-      "tags": [
+        "Zapier",
         "Notion Update",
         "Hot",
         "Release"
       ],
       "buckets": [
+        "zapier",
         "update",
         "hot"
       ],
-      "score": 52
+      "score": 72
     },
     {
       "title": "GPT-5.4 is now in Notion",
@@ -232,24 +253,6 @@
       "score": 50
     },
     {
-      "title": "Free 2026–2027 Digital Creator & Business Planner (19-Page Hyperlinked PDF + Notion CSV)",
-      "url": "https://dev.to/sarvan_sharma_54db86bc328/free-2026-2027-digital-creator-business-planner-19-page-hyperlinked-pdf-notion-csv-37m0",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-06T13:58:25.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: As 2027 approaches, most digital planners are bloated 400-page templates nobody opens after January. Creators and solo founders need one lightweight dashboard that bridges monthly ",
-      "tags": [
-        "NotebookLM",
-        "Creators",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "creators",
-        "hot"
-      ],
-      "score": 50
-    },
-    {
       "title": "Gemini 3 Pro is live",
       "url": "https://www.notion.com/releases/2025-11-19",
       "source": "Notion Releases",
@@ -261,20 +264,6 @@
       ],
       "buckets": [
         "llm",
-        "hot"
-      ],
-      "score": 45
-    },
-    {
-      "title": "Building a Zero-Cookie, Frosted-Glass Pomodoro & Exam Countdown Widget for Notion",
-      "url": "https://dev.to/alex_xu_cd10b395bc062a5b5/building-a-zero-cookie-frosted-glass-pomodoro-exam-countdown-widget-for-notion-369n",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-11T06:30:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most embeddable Notion timers look like sterile digital clocks—or load third-party analytics inside the iframe that get blocked by browser privacy guards. When I built the embeddab",
-      "tags": [
-        "Hot"
-      ],
-      "buckets": [
         "hot"
       ],
       "score": 45
@@ -584,6 +573,20 @@
       "score": 34
     },
     {
+      "title": "Building a Zero-Cookie, Frosted-Glass Pomodoro & Exam Countdown Widget for Notion",
+      "url": "https://dev.to/alex_xu_cd10b395bc062a5b5/building-a-zero-cookie-frosted-glass-pomodoro-exam-countdown-widget-for-notion-369n",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-11T06:30:33.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most embeddable Notion timers look like sterile digital clocks—or load third-party analytics inside the iframe that get blocked by browser privacy guards. When I built the embeddab",
+      "tags": [
+        "Hot"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 32
+    },
+    {
       "title": "Rollups now as currency, percent, and more",
       "url": "https://www.notion.com/releases/2026-04-27",
       "source": "Notion Releases",
@@ -628,16 +631,6 @@
         "hot"
       ],
       "score": 28
-    },
-    {
-      "title": "The quote you sent last week should not need a search to find",
-      "url": "https://dev.to/ashleybuilds/the-quote-you-sent-last-week-should-not-need-a-search-to-find-57ff",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-09T03:12:52.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: You sent a quote last Tuesday. A client asks about it today. You open your sent folder and start scrolling. That is the job eating your morning. The quote, the client, the next ste",
-      "tags": [],
-      "buckets": [],
-      "score": 12
     },
     {
       "title": "Introducing: Notion Notetaker",
@@ -938,6 +931,20 @@
       "url": "https://www.notion.com/releases/2026-03-26",
       "source": "Notion Releases",
       "published_at": "2026-03-26T00:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨.",
+      "tags": [
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Custom skills for Notion AI",
+      "url": "https://www.notion.com/releases/2026-03-20",
+      "source": "Notion Releases",
+      "published_at": "2026-03-20T00:00:00.000Z",
       "summary_ko": "ìì½ ìì± ì¤í¨.",
       "tags": [
         "Release"

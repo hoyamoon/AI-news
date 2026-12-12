@@ -1,346 +1,63 @@
 {
-  "updated_at": "2026-12-11T13:45:15.422Z",
+  "updated_at": "2026-12-12T13:44:10.255Z",
   "items": [
     {
-      "title": "How We Built a 512MB Browser-Free SEO & /llms.txt AI-Search Auditor (MCP + n8n Templates Included)",
-      "url": "https://dev.to/gravitymonet/how-we-built-a-512mb-browser-free-seo-llmstxt-ai-search-auditor-mcp-n8n-templates-included-3444",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:22:02.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most SEO and site-audit scrapers default to launching headless Chromium for every URL. For JavaScript-heavy SPAs that makes sense—but for technical SEO, Schema.org JSON-LD validati",
+      "title": "AI Integration for Small Business: Add AI to Your Tools (2026)",
+      "url": "https://dev.to/2pizza/ai-integration-for-small-business-add-ai-to-your-tools-2026-26h9",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:00:12.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: TL;DR for small business owners and ops leads: AI integration means a model doing one step inside the tools you already have, not new software. Pick a task where someone reads befo",
       "tags": [
         "GPT/OpenAI",
         "Claude/Anthropic",
         "Agents",
-        "RAG/Vector",
-        "Eval/Observability",
         "n8n",
-        "Notion Update",
-        "Creators",
+        "Zapier",
         "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
         "agents",
-        "rag",
-        "eval",
         "n8n",
-        "update",
-        "creators",
+        "zapier",
         "hot"
       ],
-      "score": 261
+      "score": 203
     },
     {
-      "title": "Scraping 6,400+ ATS Jobs (Greenhouse, Lever, Ashby) & iOS App Store Reviews Without Browsers or Proxies",
-      "url": "https://dev.to/sviatboilo/scraping-6400-ats-jobs-greenhouse-lever-ashby-ios-app-store-reviews-without-browsers-or-4m2b",
+      "title": "Self-Host n8n & AI Agent on VPS: Zero SaaS Limits",
+      "url": "https://dev.to/bijaktechnology/self-host-n8n-ai-agent-on-vps-zero-saas-limits-gf5",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-11T11:14:39.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most scrapers for career pages and app stores spin up headless Chromium, burn 1–2 GB of RAM per worker, and pay $5–$15/GB for residential proxies — even when the underlying platfor",
+      "published_at": "2026-12-12T07:00:18.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Originally published at Bijak Technology. Business process automation is the foundation of modern operational efficiency. Many cloud-based automation platforms offer initial ease o",
       "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
         "Agents",
-        "RAG/Vector",
-        "n8n",
-        "Creators",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "rag",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 201
-    },
-    {
-      "title": "How to Automate Hugging Face Top Datasets Intelligence API in n8n & Claude MCP (Without Headless Browsers)",
-      "url": "https://dev.to/furkanorbeyi/how-to-automate-hugging-face-top-datasets-intelligence-api-in-n8n-claude-mcp-without-headless-42ac",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:01:05.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried wiring live web data into n8n, Make, or an AI agent, you know the pain: Playwright/Puppeteer containers eat RAM, break silently, and cost way too much for simp",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "RAG/Vector",
+        "Eval/Observability",
+        "NotebookLM",
         "Make",
         "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "llm",
         "agents",
-        "rag",
+        "eval",
+        "prod",
         "make",
         "n8n",
         "hot"
       ],
-      "score": 187
+      "score": 167
     },
     {
-      "title": "Replace $200/mo B2B Signal Trackers with a 256 MB Remote MCP Server (Claude, Cursor & n8n)",
-      "url": "https://dev.to/swiftforged/replace-200mo-b2b-signal-trackers-with-a-256-mb-remote-mcp-server-claude-cursor-n8n-1hff",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T11:52:04.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most outbound teams and indie agencies pay $150–$300/month across fragmented intent-monitoring tools—or burn 90 minutes every morning manually checking Hacker News, Reddit, Product",
+      "title": "Gate B2B Agent Actions with X402 Reputation Scoring",
+      "url": "https://dev.to/gaussien/gate-b2b-agent-actions-with-x402-reputation-scoring-1g41",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:32:36.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B teams are wiring agents into real pipelines: enrichment, lead routing, invoice checks, support triage. The hard part is not the model call. It is trust. A pipeline can loo",
       "tags": [
         "Claude/Anthropic",
-        "Agents",
-        "RAG/Vector",
-        "NotebookLM",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "rag",
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 185
-    },
-    {
-      "title": "Building an Automated Remote Tech Jobs Pipeline with n8n, Apify & Claude MCP",
-      "url": "https://dev.to/furkanorbeyi/building-an-automated-remote-tech-jobs-pipeline-with-n8n-apify-claude-mcp-331f",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:01:02.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried wiring live web data into n8n, Make, or an AI agent, you know the pain: Playwright/Puppeteer containers eat RAM, break silently, and cost way too much for simp",
-      "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 183
-    },
-    {
-      "title": "I asked GPT what my best LinkedIn posts share. It couldn't count, so I let code do the math",
-      "url": "https://dev.to/eugeniya_ivanova_4a58eadc/i-asked-gpt-what-my-best-linkedin-posts-share-it-couldnt-count-so-i-let-code-do-the-math-1ll0",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T13:36:19.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I wanted to know what my best LinkedIn posts had in common. I handed a model the texts and asked it to find patterns. The answer came back confident: \"1 of 6 best posts open with a",
-      "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 177
-    },
-    {
-      "title": "Your Webhook Returned 200 OK—So Why Is the Database Row Missing?",
-      "url": "https://dev.to/gautam_govind_e996faf2549/your-webhook-returned-200-ok-so-why-is-the-database-row-missing-28ai",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:15:32.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Everyone who has wired Stripe, Razorpay, Shopify, or GitHub webhooks into a backend or workflow engine eventually hits the same maddening bug: The provider dashboard says 200 OK. Y",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "Eval/Observability",
-        "Multimodal",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "eval",
-        "multimodal",
-        "n8n",
-        "hot"
-      ],
-      "score": 157
-    },
-    {
-      "title": "Building Adobe, Vecteezy And Dreamstime Metadata CSVs From One Asset Folder",
-      "url": "https://dev.to/revanzart/building-adobe-vecteezy-and-dreamstime-metadata-csvs-from-one-asset-folder-3f3j",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T12:43:41.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: First rejection stung. Adobe bounced my CSV. \"Invalid header.\" No clue why. Opened file. Header looked fine to me. Compared against their template. Wrong column count. Off by one. ",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "Multimodal",
-        "NotebookLM",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "multimodal",
-        "prod",
-        "creators",
-        "hot"
-      ],
-      "score": 155
-    },
-    {
-      "title": "Marketplace analytics on n8n: Wildberries and Ozon into PostgreSQL",
-      "url": "https://dev.to/kubmeta/marketplace-analytics-on-n8n-wildberries-and-ozon-into-postgresql-134f",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T13:09:20.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A seller on Wildberries and Ozon has two seller cabinets, each with its own reports, its own definitions and its own limits on history. The Wildberries statistics API keeps orders ",
-      "tags": [
-        "RAG/Vector",
-        "Multimodal",
-        "NotebookLM",
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "multimodal",
-        "prod",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 155
-    },
-    {
-      "title": "n8n Guide for Beginners: Build Your First Workflow",
-      "url": "https://dev.to/evans_ademilua/n8n-guide-for-beginners-build-your-first-workflow-c9l",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:06:48.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n is a workflow automation tool that connects your apps so that when something happens in one (a form is filled, an email arrives, a payment lands), a chain of steps runs automat",
-      "tags": [
-        "Agents",
-        "n8n",
-        "Zapier",
-        "Notion Update",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "n8n",
-        "zapier",
-        "update",
-        "hot"
-      ],
-      "score": 145
-    },
-    {
-      "title": "How to Automate Global KYB (GLEIF LEI + SEC EDGAR) and Universal E-Commerce Price Extraction with MCP & Python",
-      "url": "https://dev.to/stdelprato/how-to-automate-global-kyb-gleif-lei-sec-edgar-and-universal-e-commerce-price-extraction-with-14ap",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T12:58:07.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When building B2B onboarding pipelines, fintech compliance checks, or AI shopping/pricing agents, two data problems keep coming back: Verifying a company's legal identity (KYB) wit",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 143
-    },
-    {
-      "title": "From Prompt To 39 Products: Where Vector Traceability Fits In My Stock Asset Pipeline",
-      "url": "https://dev.to/revanzart/from-prompt-to-39-products-where-vector-traceability-fits-in-my-stock-asset-pipeline-606",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T12:43:59.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Prompt engine spit 300 PNGs. I made 39 products. First one sold. $2.80. Not big number. But sale prove pipeline work on 1 vCPU, 2 GB RAM, no GPU. Vector traceability not the thing ",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "Multimodal",
-        "NotebookLM",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "multimodal",
-        "prod",
-        "hot"
-      ],
-      "score": 137
-    },
-    {
-      "title": "Sizing Self-Hosted n8n Queue Mode (Postgres 17 + Redis 7): Exact vCPU, RAM, Worker & Disk Math",
-      "url": "https://dev.to/oriancy/sizing-self-hosted-n8n-queue-mode-postgres-17-redis-7-exact-vcpu-ram-worker-disk-math-25ea",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:15:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Self-hosted n8n looks effortless on a $6 VPS until a real webhook burst hits. Suddenly containers restart with Exit 137, Stripe or CRM webhooks return 502/504, or PostgreSQL stalls",
-      "tags": [
-        "RAG/Vector",
-        "NotebookLM",
-        "n8n",
-        "Notion Update",
-        "Hot"
-      ],
-      "buckets": [
-        "rag",
-        "prod",
-        "n8n",
-        "update",
-        "hot"
-      ],
-      "score": 133
-    },
-    {
-      "title": "From x402 Micro-Payments to CFO Signals: A Wallet-Level Dashboard for Agent Operators",
-      "url": "https://dev.to/gaussien/from-x402-micro-payments-to-cfo-signals-a-wallet-level-dashboard-for-agent-operators-22ak",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T13:33:14.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Agent operators often treat x402 revenue like a side effect: small USDC settlements, frequent wallets, and no single place to answer basic CFO questions. How much did we earn in th",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "n8n",
-        "hot"
-      ],
-      "score": 123
-    },
-    {
-      "title": "Fail-Closed Approval Gates for n8n Agent Tool Calls",
-      "url": "https://dev.to/carlos_eduardoagentgate_/fail-closed-approval-gates-for-n8n-agent-tool-calls-39g4",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-11T13:01:30.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: An AI agent does not need shell access to cause damage. A legitimate tool call can send a customer email, change a production record, or issue a refund with the wrong arguments. Hu",
-      "tags": [
         "Agents",
         "n8n",
         "Notion Status",
@@ -348,19 +65,242 @@
         "Release"
       ],
       "buckets": [
+        "llm",
         "agents",
         "n8n",
         "status",
         "hot"
       ],
+      "score": 163
+    },
+    {
+      "title": "How I build AI workflows that a team can run",
+      "url": "https://dev.to/gregory_edwards_5fdc5252c/how-i-build-ai-workflows-that-a-team-can-run-5ca3",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:11:35.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I make apps, and I use AI coding agents to help me build them. This article shows how I set up this work so that it runs on its own. On scheduled mornings, my Mac checks bug report",
+      "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Agents",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "hot"
+      ],
+      "score": 159
+    },
+    {
+      "title": "Build a TikTok Shop UGC Product Feed with n8n, Apify, and OpenAI",
+      "url": "https://dev.to/yeongjunyoo/build-a-tiktok-shop-ugc-product-feed-with-n8n-apify-and-openai-b50",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T01:31:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Build a TikTok Shop UGC Product Feed with n8n, Apify, and OpenAI Manual product research breaks down quickly when every candidate needs a sales check, a storefront check, a complia",
+      "tags": [
+        "GPT/OpenAI",
+        "Multimodal",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "multimodal",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 155
+    },
+    {
+      "title": "Building a Zero-Egress EU E-Invoice Validator (XRechnung, Factur-X, KSeF) & MCP-Ready Apify Actors",
+      "url": "https://dev.to/_0b0737eafd527ea61a128/building-a-zero-egress-eu-e-invoice-validator-xrechnung-factur-x-ksef-mcp-ready-apify-actors-3hi6",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:24:55.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Small businesses and freelancers across Europe are heading into mandatory B2B e-invoicing: Germany's XRechnung / ZUGFeRD rollout, France's Factur-X 2026–2027 transition, and Poland",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Notion Update",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "n8n",
+        "update",
+        "creators",
+        "hot"
+      ],
+      "score": 143
+    },
+    {
+      "title": "Pipedream Workflows Sunset & Zapier's 3x AI Task Tax: Real 2027 Cost Math Across 12 Automation Stacks (+ Free n8n Docker Generator)",
+      "url": "https://dev.to/addictor_dev/pipedream-workflows-sunset-zapiers-3x-ai-task-tax-real-2027-cost-math-across-12-automation-1mpo",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T11:59:45.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most workflow automation pricing comparisons just screenshot the marketing pricing page ($19.99/mo vs $9/mo vs $20/mo) and call it a day. In production, nobody gets burned by the b",
+      "tags": [
+        "RAG/Vector",
+        "Make",
+        "n8n",
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "make",
+        "n8n",
+        "zapier",
+        "hot"
+      ],
+      "score": 143
+    },
+    {
+      "title": "Trigger.dev V2: How a Temporal-Style Execution Engine Replaces Cron Jobs for Agent Background Tasks",
+      "url": "https://dev.to/mech_app_ai/triggerdev-v2-how-a-temporal-style-execution-engine-replaces-cron-jobs-for-agent-background-tasks-1eh5",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:15:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: --- title: \"Trigger.dev V2: How a Temporal-Style Execution Engine Replaces Cron Jobs for Agent Background Tasks\" description: \"How Trigger.dev V2 borrows durable execution from Tem",
+      "tags": [
+        "Agents",
+        "Eval/Observability",
+        "Make",
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "eval",
+        "make",
+        "zapier",
+        "hot"
+      ],
+      "score": 141
+    },
+    {
+      "title": "Weekly US Official Data Radar (2026-12-12): Top CISA KEV Zero-Days, FDA Recalls & SEC Signals",
+      "url": "https://dev.to/liux1663/weekly-us-official-data-radar-2026-12-12-top-cisa-kev-zero-days-fda-recalls-sec-signals-df5",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T02:56:13.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Keeping compliance, AppSec, and quant pipelines synced against official federal feeds shouldn't mean maintaining brittle HTML scrapers. Here is this week's live engineering snapsho",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 141
+    },
+    {
+      "title": "Name the device, get the paper trail: 510(k), MAUDE and recalls in one API call",
+      "url": "https://dev.to/inventorintp/name-the-device-get-the-paper-trail-510k-maude-and-recalls-in-one-api-call-aek",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T11:35:41.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The question every clinic asks before a treatment day is short: has the FDA said anything about the machines we use? The data is public. openFDA publishes device recalls, 510(k) cl",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 139
+    },
+    {
+      "title": "Keep Sensitive Data Out of AI Agent Approval Notifications",
+      "url": "https://dev.to/carlos_eduardoagentgate_/keep-sensitive-data-out-of-ai-agent-approval-notifications-150b",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T13:01:36.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: An approval gate can stop an AI agent from sending a sensitive email. It can also leak the email before anyone approves it: the notification itself might contain the full message, ",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "n8n",
+        "hot"
+      ],
       "score": 123
     },
     {
-      "title": "The 5 Anti-Ban Pitfalls That Broke My TikTok & Instagram Scrapers (And the Zero-Login Fix)",
-      "url": "https://dev.to/insideai/the-5-anti-ban-pitfalls-that-broke-my-tiktok-instagram-scrapers-and-the-zero-login-fix-382d",
+      "title": "Your AI agent says the refund went out. Did it? Five short films of a Stripe verification gate",
+      "url": "https://dev.to/reseeko/your-ai-agent-says-the-refund-went-out-did-it-five-short-films-of-a-stripe-verification-gate-57b2",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-11T12:32:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever tried to collect trending TikTok videos or Instagram creator data at scale, you know the pain: it works for ten minutes, then a CAPTCHA, then a login wall, then yo",
+      "published_at": "2026-12-12T02:25:17.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most automation and agent stacks share a blind spot: a step reports that it did something to money (\"refund sent\", \"payment received\") and the rest of the workflow believes it. Not",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "n8n",
+        "zapier",
+        "hot"
+      ],
+      "score": 123
+    },
+    {
+      "title": "How to Self-Host n8n Without a Developer (And When You Shouldn't)",
+      "url": "https://dev.to/ahmedashrafmemon/how-to-self-host-n8n-without-a-developer-and-when-you-shouldnt-4md0",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T03:17:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n Cloud charges a monthly fee to run your automations for you. Self-hosting is the free alternative: you run the same software on your own server. The software costs nothing; eve",
+      "tags": [
+        "NotebookLM",
+        "n8n",
+        "Notion Status",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "n8n",
+        "status",
+        "hot"
+      ],
+      "score": 121
+    },
+    {
+      "title": "752 templates, 30 niches: what shipping website templates for every industry taught me",
+      "url": "https://dev.to/caligexmomentumlab/752-templates-30-niches-what-shipping-website-templates-for-every-industry-taught-me-4362",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-11T23:18:07.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: We sell website templates. Not a website builder, not a design service — templates. Individual HTML files and Next.js apps and n8n automations, each priced $10, $15, or $20, one SK",
       "tags": [
         "Agents",
         "n8n",
@@ -377,120 +317,147 @@
       "score": 121
     },
     {
-      "title": "Marketing Automation for Small Business: What to Automate First, Tools and Cost (2026)",
-      "url": "https://dev.to/2pizza/marketing-automation-for-small-business-what-to-automate-first-tools-and-cost-2026-2ami",
+      "title": "Automating EU GPSR (2023/988) Compliance for Shopify & Etsy Catalogs: Generating 5-Language Safety Labels and Article 9 Risk PDFs in Python",
+      "url": "https://dev.to/mingyang_chen_0896a931a2c/automating-eu-gpsr-2023988-compliance-for-shopify-etsy-catalogs-generating-5-language-safety-5gm5",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-11T13:00:10.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: TL;DR: Set up three automations first: a welcome message, a follow-up after purchase or booking, and a win-back for people who went quiet. An email tool covers them for $0-20 a mon",
+      "published_at": "2026-12-12T13:15:39.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you maintain tooling for Shopify, Etsy, or Amazon EU merchants based outside the European Union, EU Regulation 2023/988 (General Product Safety Regulation — GPSR) turned a simpl",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "prod",
+        "creators",
+        "hot"
+      ],
+      "score": 115
+    },
+    {
+      "title": "How to Build a Workflow Automation Strategy",
+      "url": "https://dev.to/only_airdrop_418497e9c0b8/how-to-build-a-workflow-automation-strategy-3k0b",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:10:25.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A durable workflow automation strategy starts with the work, not the software. Audit how a process runs today, remove unnecessary steps, choose tools against clear requirements, in",
+      "tags": [
+        "RAG/Vector",
+        "Eval/Observability",
+        "Notion Update",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "eval",
+        "update",
+        "hot"
+      ],
+      "score": 115
+    },
+    {
+      "title": "How I build missed-call text-back with n8n and Twilio (2 workflows, 1 number)",
+      "url": "https://dev.to/asadghaffar/how-i-build-missed-call-text-back-with-n8n-and-twilio-2-workflows-1-number-4h13",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T01:11:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When a contractor misses a call, the caller usually rings the next company on the list. Missed-call text-back fixes that: the caller gets a text within seconds, replies, and the le",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Creators",
+        "Hot"
+      ],
+      "buckets": [
+        "agents",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 111
+    },
+    {
+      "title": "Self-Hosted n8n and the Patches Nobody Applies",
+      "url": "https://dev.to/ahmedashrafmemon/self-hosted-n8n-and-the-patches-nobody-applies-4nop",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T03:33:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Self-hosting software for free doesn't remove the vulnerabilities in it; it just moves who has to fix them from the vendor to you. CVE-2026-21858 (GHSA-v4pr-fm98-w9pg): unauthentic",
+      "tags": [
+        "NotebookLM",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "n8n",
+        "hot"
+      ],
+      "score": 101
+    },
+    {
+      "title": "How A Run Ledger Stopped Double-Posting And Account Flags Across Three Stock Platforms",
+      "url": "https://dev.to/revanzart/how-a-run-ledger-stopped-double-posting-and-account-flags-across-three-stock-platforms-47dk",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T12:42:31.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: First sale almost killed my Adobe account. I ran upload script twice. Same batch. Adobe flagged 14 files as duplicate submissions before I noticed. Account survived, but warning em",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "prod",
+        "hot"
+      ],
+      "score": 97
+    },
+    {
+      "title": "n8n lead capture workflows for local service businesses: what actually gets automated",
+      "url": "https://dev.to/caligexmomentumlab/n8n-lead-capture-workflows-for-local-service-businesses-what-actually-gets-automated-2hl0",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-12T01:26:23.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Local service businesses—plumbers, electricians, cleaners, HVAC crews, and landscapers—live or die by how fast they answer a new lead. A contact form that arrives at 8 p.m., or a F",
       "tags": [
         "n8n",
-        "Zapier",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "n8n",
-        "zapier",
         "creators",
         "hot"
       ],
-      "score": 117
+      "score": 97
     },
     {
-      "title": "GoHighLevel for Roofers: Storm Leads, Insurance Claims and Follow-Up",
-      "url": "https://dev.to/arslanautomates/gohighlevel-for-roofers-storm-leads-insurance-claims-and-follow-up-4nfn",
+      "title": "Keyword matching is a safety feature: how 'LINK' triggers a DM without mass-messaging your comments",
+      "url": "https://dev.to/parvez1521/keyword-matching-is-a-safety-feature-how-link-triggers-a-dm-without-mass-messaging-your-comments-4plo",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-11T13:00:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick answer: For roofing companies, GoHighLevel works best on what's specific to roofing: storm response campaigns to past customers and opted-in contacts, instant replies and ins",
+      "published_at": "2026-12-12T13:06:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: In my first post about OpenDM's open-source engine, I ended with a throwaway line: read keywordMatch.ts first, it is the smallest file with the most opinions in it. This post is wh",
       "tags": [
-        "n8n",
-        "Zapier",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "n8n",
-        "zapier",
+        "creators",
         "hot"
       ],
-      "score": 99
+      "score": 73
     },
     {
-      "title": "Buying an AI Tool Is Easy. Making It Work for Your Business Is the Real Challenge.",
-      "url": "https://dev.to/dharmesh_bizz/buying-an-ai-tool-is-easy-making-it-work-for-your-business-is-the-real-challenge-1nb3",
+      "title": "Parsing Bank Statement PDFs into Valid QuickBooks (.QBO) & Xero Files in Python — Without LLM Hallucinations",
+      "url": "https://dev.to/mingyang_chen_0896a931a2c/parsing-bank-statement-pdfs-into-valid-quickbooks-qbo-xero-files-in-python-without-llm-292f",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-11T13:09:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI tools are becoming common in the workplace. Businesses use them to write emails, summarise documents, analyse information, and handle routine tasks. Getting started is easy. Cho",
-      "tags": [
-        "NotebookLM",
-        "Zapier",
-        "Hot"
-      ],
-      "buckets": [
-        "prod",
-        "zapier",
-        "hot"
-      ],
-      "score": 87
-    },
-    {
-      "title": "One deduplicated remote jobs feed from RemoteOK, We Work Remotely and Jobicy",
-      "url": "https://dev.to/mrwolf-dev/one-deduplicated-remote-jobs-feed-from-remoteok-we-work-remotely-and-jobicy-307c",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T13:00:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I built the Actor used in this post (mr.wolf/remote-jobs-aggregator). The numbers come from runs on the Apify platform on 4 December 2026. Remote job boards publish their listings ",
-      "tags": [
-        "NotebookLM",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "hot"
-      ],
-      "score": 77
-    },
-    {
-      "title": "Understanding automation versioning",
-      "url": "https://dev.to/abmlib/understanding-automation-versioning-348",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T12:48:46.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Version control is already part of most developers' daily routines. We track changes to our code, review previous implementations and document important updates. However, when it c",
-      "tags": [
-        "Eval/Observability",
-        "Make",
-        "Release"
-      ],
-      "buckets": [
-        "eval",
-        "make",
-        "hot"
-      ],
-      "score": 77
-    },
-    {
-      "title": "How to Build AI-Powered Workflows Using AI Agents, APIs & Business Automation",
-      "url": "https://dev.to/zeeyes/how-to-build-ai-powered-workflows-using-ai-agents-apis-business-automation-2gim",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T12:57:15.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI workflow automation connects a trigger, your app APIs and an AI step that reads or decides, then writes the result back to your systems, with a person checking the unusual cases",
-      "tags": [
-        "Agents",
-        "Hot"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 69
-    },
-    {
-      "title": "I said a scheduled PHP image rebuild was next on my list. Here's what it took",
-      "url": "https://dev.to/yakoveka/i-said-a-scheduled-php-image-rebuild-was-next-on-my-list-heres-what-it-took-1958",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-11T12:42:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: In November I wrote that I had no scheduled rebuild for my PHP containers. PHP-FPM on my two sites runs from the floating php:8.3-fpm tag, so PHP only moves when the image is rebui",
+      "published_at": "2026-12-12T13:13:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever tried to automate bookkeeping by feeding a monthly Chase, Bank of America, Mercury, or HSBC PDF statement into an LLM or a naive pdftotext script, you already know",
       "tags": [
         "Hot",
         "Release"
@@ -499,6 +466,35 @@
         "hot"
       ],
       "score": 55
+    },
+    {
+      "title": "Building Exact Upload CSVs For Adobe Vecteezy And Dreamstime With One Python Script",
+      "url": "https://dev.to/revanzart/building-exact-upload-csvs-for-adobe-vecteezy-and-dreamstime-with-one-python-script-257h",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T12:42:47.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: First rejection came from Adobe. Reason: invalid CSV header. I had 200 files ready to upload. Adobe wanted 5 columns in exact order. I had 6, in wrong order. Vecteezy wanted 4 colu",
+      "tags": [
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 55
+    },
+    {
+      "title": "Design the exception queue before you automate the happy path",
+      "url": "https://dev.to/devstation026/design-the-exception-queue-before-you-automate-the-happy-path-35kd",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-12T13:37:07.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Your pilot ran on clean files. Production will not. Our full guide to AI business process automation covers how to pick the process. This note is about the part engineers inherit: ",
+      "tags": [
+        "Hot"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 45
     }
   ]
 }
