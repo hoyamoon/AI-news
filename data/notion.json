@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-14T12:30:43.017Z",
+  "updated_at": "2026-12-15T18:23:40.966Z",
   "items": [
+    {
+      "title": "Notion CRM template that finds its own leads, with Claude Code",
+      "url": "https://dev.to/kevinhall/notion-crm-template-that-finds-its-own-leads-with-claude-code-1jgm",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-14T15:16:30.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most Notion CRM templates arrive empty, and filling them is the actual work. This one brings the people with it. You describe who you sell to, and Claude Code or a small script add",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 190
+    },
     {
       "title": "How to Migrate from Notion to Self-Hosted Outline with Docker: Import Fidelity, Attachments, Permissions and Rollback",
       "url": "https://dev.to/john_182319291/how-to-migrate-from-notion-to-self-hosted-outline-with-docker-import-fidelity-attachments-laf",
@@ -24,7 +51,7 @@
         "creators",
         "hot"
       ],
-      "score": 142
+      "score": 130
     },
     {
       "title": "I replaced Notion templates and ChatGPT with 5 spreadsheets that open in two seconds",
@@ -46,7 +73,7 @@
         "creators",
         "hot"
       ],
-      "score": 135
+      "score": 122
     },
     {
       "title": "Notion vs Obsidian vs ClickUp in 2026: What the Free Plans Actually Give You",
@@ -69,45 +96,26 @@
         "creators",
         "hot"
       ],
-      "score": 122
+      "score": 110
     },
     {
-      "title": "Back up Notion from your terminal, restore it with one command",
-      "url": "https://dev.to/plakar/back-up-notion-from-your-terminal-restore-it-with-one-command-1d3l",
+      "title": "6 Notion formulas for freelancers: overdue invoices, what each client owes, and your real hourly rate",
+      "url": "https://dev.to/yeogreenji/6-notion-formulas-for-freelancers-overdue-invoices-what-each-client-owes-and-your-real-hourly-3idn",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-11T18:57:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: In July 2025 Gilles published \"Back up Notion? Yes, you can.\" with the first Notion backup integration for Plakar. As mentioned back then, backing up Notion is painful: clunky expo",
+      "published_at": "2026-12-14T12:31:47.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run your freelance work in Notion, the databases are the easy part. The formulas that turn them into answers (\"who owes me money?\", \"what did that project actually pay per h",
       "tags": [
-        "NotebookLM",
-        "Creators",
+        "Multimodal",
+        "Notion Update",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "prod",
-        "creators",
+        "multimodal",
+        "update",
         "hot"
       ],
-      "score": 82
-    },
-    {
-      "title": "Freelancers: every client message needs a dated next step",
-      "url": "https://dev.to/bzucker4/freelancers-every-client-message-needs-a-dated-next-step-3ikb",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-11T14:00:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you freelance on the side (dev work, design, writing, consulting), you probably don't lose clients because your work is bad. You lose them in the gaps: an inquiry that sat in yo",
-      "tags": [
-        "NotebookLM",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "creators",
-        "hot"
-      ],
-      "score": 82
+      "score": 80
     },
     {
       "title": "How to Run a Job Search Like a Project: A Notion Tracker Setup",
@@ -129,6 +137,44 @@
       "score": 80
     },
     {
+      "title": "Back up Notion from your terminal, restore it with one command",
+      "url": "https://dev.to/plakar/back-up-notion-from-your-terminal-restore-it-with-one-command-1d3l",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-11T18:57:18.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: In July 2025 Gilles published \"Back up Notion? Yes, you can.\" with the first Notion backup integration for Plakar. As mentioned back then, backing up Notion is painful: clunky expo",
+      "tags": [
+        "NotebookLM",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "creators",
+        "hot"
+      ],
+      "score": 70
+    },
+    {
+      "title": "Freelancers: every client message needs a dated next step",
+      "url": "https://dev.to/bzucker4/freelancers-every-client-message-needs-a-dated-next-step-3ikb",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-11T14:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you freelance on the side (dev work, design, writing, consulting), you probably don't lose clients because your work is bad. You lose them in the gaps: an inquiry that sat in yo",
+      "tags": [
+        "NotebookLM",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "creators",
+        "hot"
+      ],
+      "score": 70
+    },
+    {
       "title": "8 things that broke when I backed up Notion through its API",
       "url": "https://dev.to/saekoto/8-things-that-broke-when-i-backed-up-notion-through-its-api-3n2b",
       "source": "Dev.to Notion",
@@ -145,45 +191,7 @@
         "multimodal",
         "hot"
       ],
-      "score": 78
-    },
-    {
-      "title": "Before you clear out Notion guest seats: what a client loses, and how to hand them a copy that still links",
-      "url": "https://dev.to/linkguardtools/before-you-clear-out-notion-guest-seats-what-a-client-loses-and-how-to-hand-them-a-copy-that-1080",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-10T12:57:32.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: On 10 December, a thread in r/Notion described an email from Notion: guests using the company's own email domain would lose access in January unless they were upgraded. I cannot fi",
-      "tags": [
-        "RAG/Vector",
-        "Notion Update",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "update",
-        "hot"
-      ],
-      "score": 72
-    },
-    {
-      "title": "How to back up Notion automatically (2026 guide)",
-      "url": "https://dev.to/saekoto/how-to-back-up-notion-automatically-2026-guide-4a92",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-10T15:56:35.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Notion is reliable, but it isn't a backup. If a page is deleted, overwritten by a teammate or emptied by a bad import, you can only go back as far as your plan's page history allow",
-      "tags": [
-        "RAG/Vector",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "creators",
-        "hot"
-      ],
-      "score": 68
+      "score": 66
     },
     {
       "title": "GPT-5.4 is now in Notion",
@@ -263,20 +271,6 @@
         "hot"
       ],
       "score": 42
-    },
-    {
-      "title": "4 messages for chasing an unpaid invoice (day 1, 7, 14 and 21)",
-      "url": "https://dev.to/yeogreenji/4-messages-for-chasing-an-unpaid-invoice-day-1-7-14-and-21-4i2p",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-14T07:30:13.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Late payments are the part of freelancing nobody puts in the portfolio. The work is done, the invoice is out, and then the client goes quiet. The awkward part usually isn't asking.",
-      "tags": [
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 35
     },
     {
       "title": "Agents, rebuilt to do more for less",
@@ -627,6 +621,20 @@
         "hot"
       ],
       "score": 28
+    },
+    {
+      "title": "4 messages for chasing an unpaid invoice (day 1, 7, 14 and 21)",
+      "url": "https://dev.to/yeogreenji/4-messages-for-chasing-an-unpaid-invoice-day-1-7-14-and-21-4i2p",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-14T07:30:13.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Late payments are the part of freelancing nobody puts in the portfolio. The work is done, the invoice is out, and then the client goes quiet. The awkward part usually isn't asking.",
+      "tags": [
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 22
     },
     {
       "title": "Building a Zero-Cookie, Frosted-Glass Pomodoro & Exam Countdown Widget for Notion",
