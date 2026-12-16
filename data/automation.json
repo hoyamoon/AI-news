@@ -1,366 +1,392 @@
 {
-  "updated_at": "2026-12-15T18:23:22.231Z",
+  "updated_at": "2026-12-16T11:01:41.359Z",
   "items": [
     {
-      "title": "How to Build a Fault-Tolerant TRIAGEOPS — AI Ticket Triage n8n Pack Pipeline Without Brittle Glue Code",
-      "url": "https://dev.to/gussform/how-to-build-a-fault-tolerant-triageops-ai-ticket-triage-n8n-pack-pipeline-without-brittle-glue-28af",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T15:39:20.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most automation workflows fail in production for predictable reasons: unvalidated webhook payloads burn LLM tokens on junk inputs, upstream HTTP calls hang without timeouts, and fr",
+      "title": "Top CSM Courses for Engineering Managers: Class Format, Exam Body and Trainer Access",
+      "url": "https://dev.to/samparkerzz/top-csm-courses-for-engineering-managers-class-format-exam-body-and-trainer-access-218c",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-16T10:48:01.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The top CSM courses for engineering managers include KnowledgeHut, StarAgile, Simplilearn, Agilemania, and Invensis Learning. These training providers offer Certified ScrumMaster (",
       "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
-        "Gemini/Google",
-        "Agents",
-        "n8n",
+        "RAG/Vector",
+        "Eval/Observability",
+        "NotebookLM",
+        "Make",
         "Notion Status",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "llm",
-        "agents",
-        "n8n",
+        "rag",
+        "eval",
+        "prod",
+        "make",
         "status",
-        "hot"
-      ],
-      "score": 238
-    },
-    {
-      "title": "AI agents: automating repetitive work to free up expertise",
-      "url": "https://dev.to/surmoncloud/ai-agents-automating-repetitive-work-to-free-up-expertise-491i",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T13:00:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Originally published in French on surmon.cloud. Specialized AI agents turn the execution of repetitive tasks into smooth, optimized processes. By delegating mechanical actions to d",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "Multimodal",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "multimodal",
-        "n8n",
         "hot"
       ],
       "score": 159
     },
     {
-      "title": "Build a Daily Crunchbase Alternative in n8n: SEC Form D Filings, OpenAI ICP Scoring, Google Sheets, and Slack",
-      "url": "https://dev.to/oktayudha05/build-a-daily-crunchbase-alternative-in-n8n-sec-form-d-filings-openai-icp-scoring-google-sheets-leg",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:35:57.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B sales and VC teams pay $5,000+ a year for Crunchbase Pro or PitchBook just to answer one daily question: which US operating startups closed a fresh round this week, and wh",
+      "title": "Why n8n Error Triggers Miss Silent HTTP 200 AI Agent Failures (and How to Catch Them)",
+      "url": "https://dev.to/alopezari/why-n8n-error-triggers-miss-silent-http-200-ai-agent-failures-and-how-to-catch-them-22gf",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T10:40:50.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n's Error Trigger only fires on an unhandled execution error. If an AI Agent node catches a failed tool call, returns an empty {} under \"Continue on Error,\" or replies \"Booking c",
       "tags": [
         "GPT/OpenAI",
-        "RAG/Vector",
+        "Agents",
+        "Eval/Observability",
         "n8n",
-        "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
-        "rag",
+        "agents",
+        "eval",
         "n8n",
         "hot"
       ],
-      "score": 139
+      "score": 141
     },
     {
-      "title": "CVE Remediation Workflow Automation: From Scanner Output to Verified Closure",
-      "url": "https://dev.to/botslavehq/cve-remediation-workflow-automation-from-scanner-output-to-verified-closure-5g6d",
+      "title": "Workflow automatisering tools voor kleine bedrijven — vergelijking 2026",
+      "url": "https://dev.to/appnificant/workflow-automatisering-tools-voor-kleine-bedrijven-vergelijking-2026-3e2",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:43:25.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: CVE Remediation Workflow Automation: From Scanner Output to Verified Closure A scanner reports the same library flaw on the same host under two different identifiers. A third tool ",
+      "published_at": "2026-12-16T10:38:22.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Workflow automatisering tools voor kleine bedrijven zijn er in overvloed — Zapier, Make, n8n, Power Automate en de nieuwe generatie AI-agents. Welke past bij welk type MKB-bedrijf?",
       "tags": [
         "Agents",
         "RAG/Vector",
+        "n8n",
+        "Zapier",
+        "Hot"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "n8n",
+        "zapier",
+        "hot"
+      ],
+      "score": 133
+    },
+    {
+      "title": "n8n AI Agent Workflows",
+      "url": "https://dev.to/ezhilarasi_lokesh/n8n-ai-agent-workflows-3ln3",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T06:28:16.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n – Visual Workflow Automation Tool. RAGFlow - is an open-source Retrieval-Augmented Generation (RAG) engine and AI agent platform built around deep document understanding and gr",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
+        "n8n",
+        "Hot"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "eval",
+        "n8n",
+        "hot"
+      ],
+      "score": 131
+    },
+    {
+      "title": "How to Enrich 10,000 Domains with Website Traffic, RDAP Age, and DNS Posture in Python, TypeScript, and n8n",
+      "url": "https://dev.to/jqzdev/how-to-enrich-10000-domains-with-website-traffic-rdap-age-and-dns-posture-in-python-typescript-4706",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T08:51:52.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When qualifying B2B signups, screening acquisition targets, or monitoring competitors, teams usually glue together three separate tools: one endpoint for whole-site traffic, anothe",
+      "tags": [
+        "Agents",
         "NotebookLM",
+        "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "rag",
         "prod",
+        "n8n",
         "hot"
       ],
-      "score": 121
+      "score": 125
     },
     {
-      "title": "WhatsApp API Automation for Indian Businesses: Where Chatbots Break in Production",
-      "url": "https://dev.to/vaqasai/whatsapp-api-automation-for-indian-businesses-where-chatbots-break-in-production-3aal",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-15T18:04:49.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most WhatsApp automation projects for Indian businesses do not fail at the demo stage. They fail in production — usually in week two, when real customers, real templates, and real ",
+      "title": "A Missed Call Is Not a Dead Call",
+      "url": "https://dev.to/bishal_paul_ai/a-missed-call-is-not-a-dead-call-3ih4",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T05:30:31.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The plumber is under a sink. The salon is mid-cut. The clinic receptionist is on another line. After hours, nobody is there at all. The caller hears ringing, or voicemail, and most",
       "tags": [
         "Agents",
-        "NotebookLM",
+        "n8n",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 121
+    },
+    {
+      "title": "HubSpot duplicate contacts: find them in Claude Code before you enrich",
+      "url": "https://dev.to/kevinhall/hubspot-duplicate-contacts-find-them-in-claude-code-before-you-enrich-2l93",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-16T10:56:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: HubSpot stops two contacts from sharing one email address. It cannot know that dana@examplefreight.example and dana.example@gmail.com are the same Dana. So she gets two welcome ema",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "hot"
+      ],
+      "score": 119
+    },
+    {
+      "title": "Fixing \"Candy-Wrapper\" Shoulder Twists & 180 Wrist Flips in Unity Humanoid / VRM / Blender 5.2 (Exact Swing-Twist Quaternion Math)",
+      "url": "https://dev.to/jaewan_kang_b33719ea5de6a/fixing-candy-wrapper-shoulder-twists-180deg-wrist-flips-in-unity-humanoid-vrm-blender-52-hn3",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T07:58:40.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever retargeted a Mixamo, Blender, or K-Pop dance animation onto a Unity Humanoid, VRM 0.x/1.0, or VRChat avatar, you already know the three most painful rigging bugs i",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
         "prod",
+        "n8n",
         "creators",
         "hot"
       ],
       "score": 119
     },
     {
-      "title": "5 Quirks I Hit Pulling US Clinic Leads From the CMS NPI Registry API (And How ZIP Sharding Beats the 1,200-Row Cap)",
-      "url": "https://dev.to/oktayudha05/5-quirks-i-hit-pulling-us-clinic-leads-from-the-cms-npi-registry-api-and-how-zip-sharding-beats-1gfc",
+      "title": "Where do you put the human review step in your AI automations?",
+      "url": "https://dev.to/jamshaidamjad/where-do-you-put-the-human-review-step-in-your-ai-automations-3n4d",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-15T17:36:11.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Commercial healthcare provider databases like Definitive Healthcare and IQVIA routinely run $5,000 to $25,000+ per year. Yet the core directory behind almost every US clinic and do",
+      "published_at": "2026-12-15T23:19:03.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I build AI automations for small service businesses, and the pattern I keep seeing is this: the automation part works, and the project still fails. It usually fails at the parts no",
       "tags": [
-        "Multimodal",
-        "NotebookLM",
+        "Claude/Anthropic",
         "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "multimodal",
-        "prod",
+        "llm",
         "n8n",
         "hot"
       ],
-      "score": 117
+      "score": 119
     },
     {
-      "title": "Building Automated Flight Fare Alerts & Calendar Price Monitors with Skyscanner JSON API",
-      "url": "https://dev.to/jistudiodev/building-automated-flight-fare-alerts-calendar-price-monitors-with-skyscanner-json-api-1jlk",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T15:00:52.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Querying multi-airline live itineraries, monthly calendar lowest fares, and direct-flight filters via a lightweight 256 MB cloud actor and Python SDK. Traditional headless-browser ",
+      "title": "Top 10 Automated Security Platforms for Indian Enterprises in 2027",
+      "url": "https://dev.to/hacksgr/top-10-automated-security-platforms-for-indian-enterprises-in-2027-3dd0",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-16T10:32:27.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Automated incident response (SOAR) platforms are crucial for modern security teams facing strict reporting deadlines and regulatory requirements like the DPDP Act. This overview ex",
       "tags": [
-        "Agents",
+        "Eval/Observability",
         "NotebookLM",
-        "n8n",
-        "Hot"
+        "Notion Status",
+        "Hot",
+        "Release"
       ],
       "buckets": [
-        "agents",
+        "eval",
         "prod",
-        "n8n",
+        "status",
         "hot"
       ],
       "score": 115
     },
     {
-      "title": "Automazioni con n8n e un modello AI: come le costruiamo per le aziende",
-      "url": "https://dev.to/vincenzopetrone/automazioni-con-n8n-e-un-modello-ai-come-le-costruiamo-per-le-aziende-3al7",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T14:35:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Questa serie parla di flussi n8n che girano davvero dentro aziende piccole e medie, con un modello AI in mezzo quando serve e senza quando non serve. È scritta per chi n8n lo apre ",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 101
-    },
-    {
-      "title": "My Zero-Cost AI Automation Stack (Free Tiers Only)",
-      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/my-zero-cost-ai-automation-stack-free-tiers-only-k7j",
+      "title": "Hoe werkt een AI agent voor bedrijven?",
+      "url": "https://dev.to/appnificant/hoe-werkt-een-ai-agent-voor-bedrijven-424m",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:45:16.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: My Zero-Cost AI Automation Stack (Free Tiers Only) Running automation without spending money sounds like a gimmick until you actually map the free tiers. I ran my whole content pip",
-      "tags": [
-        "Agents",
-        "Notion Status",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "status",
-        "hot"
-      ],
-      "score": 99
-    },
-    {
-      "title": "Proof of Income: Documents and Income Verification",
-      "url": "https://dev.to/paperworkto/proof-of-income-documents-and-income-verification-2j7a",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:37:43.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Proof of income is any document that shows how much a person earns and how regularly: pay slips, an employer letter, tax returns, benefit letters or bank statements. Income verific",
+      "published_at": "2026-12-16T10:39:26.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Een AI agent voor bedrijven is geen chatbot met een pak aan. Waar een chatbot vragen beantwoordt, voert een AI agent taken uit: e-mail lezen, afspraken plannen, factuur boeken, kla",
       "tags": [
         "Agents",
         "RAG/Vector",
-        "Hot",
+        "Eval/Observability",
         "Release"
       ],
       "buckets": [
         "agents",
         "rag",
+        "eval",
         "hot"
       ],
-      "score": 99
+      "score": 97
     },
     {
-      "title": "180 DMs an hour, then stop: rate limits and a circuit breaker for Instagram automation",
-      "url": "https://dev.to/parvez1521/180-dms-an-hour-then-stop-rate-limits-and-a-circuit-breaker-for-instagram-automation-3pai",
+      "title": "How Multi Agent AI Workflows Automate Complex Business Operations",
+      "url": "https://dev.to/abdulhaseeb_khan/how-multi-agent-ai-workflows-automate-complex-business-operations-cjd",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-15T18:10:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A reel goes viral. Hundreds of people comment \"LINK\" in an hour, and your automation does exactly what you built it to do: it sends a DM to every single one of them, as fast as the",
-      "tags": [
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "status",
-        "creators",
-        "hot"
-      ],
-      "score": 93
-    },
-    {
-      "title": "Conversion funnel: how social comments bring in an audience",
-      "url": "https://dev.to/matintellect/conversion-funnel-how-social-comments-bring-in-an-audience-2b4e",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:31:56.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Everyone's sick of creators who ask you to drop a word in the comments. I'm one of them. Under my videos, that word tells the automation which resource you asked for. A private rep",
-      "tags": [
-        "RAG/Vector",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "creators",
-        "hot"
-      ],
-      "score": 93
-    },
-    {
-      "title": "Quando un'automazione si rompe: log, avvisi e manutenzione",
-      "url": "https://dev.to/vincenzopetrone/quando-unautomazione-si-rompe-log-avvisi-e-manutenzione-kd4",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T14:40:11.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Un flusso n8n prima o poi si rompe, e quasi mai per colpa sua. Cambia un'API, scade una credenziale, un fornitore manda un file con una colonna in più, e il flusso che girava da me",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 81
-    },
-    {
-      "title": "Collegare un CRM a n8n: contatti, aggiornamenti, promemoria",
-      "url": "https://dev.to/vincenzopetrone/collegare-un-crm-a-n8n-contatti-aggiornamenti-promemoria-in0",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T14:39:15.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Il CRM funziona quando ci sono dentro tutti i contatti, aggiornati, e funziona male quando metà arriva a mano, con ritardo, e l'altra metà resta nelle caselle email o nei fogli. Ne",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 81
-    },
-    {
-      "title": "Dove mettere il controllo umano in un'automazione AI",
-      "url": "https://dev.to/vincenzopetrone/dove-mettere-il-controllo-umano-in-unautomazione-ai-11hp",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T14:38:06.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: La domanda che arriva in quasi ogni progetto, prima o poi, è «e se sbaglia?», ed è la domanda giusta, perché un flusso con un modello AI dentro sbaglia, e la differenza la fa dove ",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 81
-    },
-    {
-      "title": "Estrarre dati da PDF e fatture senza copiarli a mano",
-      "url": "https://dev.to/vincenzopetrone/estrarre-dati-da-pdf-e-fatture-senza-copiarli-a-mano-2odk",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T14:37:07.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Fatture, DDT e ordini arrivano quasi sempre in PDF, e in tante aziende c'è ancora una persona che li apre uno per uno e ricopia fornitore, numero, data e importi nel gestionale o i",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 81
-    },
-    {
-      "title": "Leggere le email in arrivo e smistarle con n8n",
-      "url": "https://dev.to/vincenzopetrone/leggere-le-email-in-arrivo-e-smistarle-con-n8n-l26",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-15T14:36:03.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: La casella condivisa (info@, ordini@, amministrazione@) è uno dei primi posti dove guardo quando un'azienda mi chiede da dove partire con le automazioni, perché lì una persona pass",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 81
-    },
-    {
-      "title": "Preparing Legacy Apex & Flows for Agentic Workflows",
-      "url": "https://dev.to/aninag/preparing-legacy-apex-flows-for-agentic-workflows-5ed8",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-15T18:18:56.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Many enterprise Salesforce teams run into the same surprise when rolling out Agentforce or internal AI assistants: the LLM reasoning layer works fine, yet the agent struggles to co",
+      "published_at": "2026-12-16T10:39:01.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Imagine an accounts payable team reviewing a stack of monthly vendor invoices. One invoice arrives as a clean PDF, but the line items do not match the purchase order in the account",
       "tags": [
         "Agents",
+        "Eval/Observability",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
+        "eval",
+        "hot"
+      ],
+      "score": 97
+    },
+    {
+      "title": "Avoiding HubSpot Marketing Hub Pro ($890/mo + $3,000 Onboarding) With HubSpot Starter + Self-Hosted n8n",
+      "url": "https://dev.to/oriancy/avoiding-hubspot-marketing-hub-pro-890mo-3000-onboarding-with-hubspot-starter-self-hosted-3jd",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T10:17:10.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Many B2B startups hit the exact same pricing cliff in HubSpot: they only need webhook-triggered contact upserts, deterministic ICP lead scoring, and Slack alerts for high-intent si",
+      "tags": [
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 97
+    },
+    {
+      "title": "Why Clay's Dual-Meter Pricing Costs $7,104/yr Even With BYOK Keys (Exact n8n + Apify Math)",
+      "url": "https://dev.to/oriancy/why-clays-dual-meter-pricing-costs-7104yr-even-with-byok-keys-exact-n8n-apify-math-129",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T10:17:08.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most RevOps and growth engineering teams discover the same billing shock 30 days into scaling Clay: even when you Bring Your Own API Key (BYOK) for enrichment providers, Clay still",
+      "tags": [
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 97
+    },
+    {
+      "title": "One Big Master Template vs Multiple Focused Templates: Which Is Easier to Maintain?",
+      "url": "https://dev.to/docxforgepro/one-big-master-template-vs-multiple-focused-templates-which-is-easier-to-maintain-427h",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-16T11:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Originally published on DocxForge Pro. Word Templates Choose the smallest template boundary that keeps changes, ownership, testing, and releases understandable—then govern the resu",
+      "tags": [
+        "Notion Update",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "update",
+        "creators",
+        "hot"
+      ],
+      "score": 95
+    },
+    {
+      "title": "5 Audited, Production-Ready n8n Workflow Templates (MIT JSON, Header Auth, 0 Secrets)",
+      "url": "https://dev.to/oriancy/5-audited-production-ready-n8n-workflow-templates-mit-json-header-auth-0-secrets-jeo",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T10:17:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most n8n templates shared online suffer from three silent production hazards: unauthenticated webhook triggers, hardcoded API keys or active: true flags on import, and zero observa",
+      "tags": [
+        "Eval/Observability",
+        "n8n",
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "eval",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 95
+    },
+    {
+      "title": "3 signs your Zapier workflow needs repair, not another patch",
+      "url": "https://dev.to/skavioeu/3-signs-your-zapier-workflow-needs-repair-not-another-patch-2op8",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-16T10:31:45.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A Zap that runs green is not the same as a Zap that works. We build and repair automations for small businesses at Skavio LLC, and the same three failure patterns show up again and",
+      "tags": [
+        "n8n",
+        "Zapier",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "zapier",
         "hot"
       ],
       "score": 79
     },
     {
-      "title": "Why Macro Recordings Fail When Windows Move",
-      "url": "https://dev.to/macro8n/why-macro-recordings-fail-when-windows-move-3lpm",
+      "title": "Invoices, receipts and bank statements in, clean table out",
+      "url": "https://dev.to/skavioeu/invoices-receipts-and-bank-statements-in-clean-table-out-1hdk",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-15T18:10:27.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Let me do a little Macro Autopsy with you. You record a macro. It works perfectly. You run it again tomorrow and it clicks the wrong button, types into the wrong field, or happily ",
+      "published_at": "2026-12-16T10:32:33.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Somebody in every small business retypes invoices into a spreadsheet. Supplier, date, amount, tax, again and again. That job should not exist. We built Skavio Flow for exactly this",
+      "tags": [
+        "Claude/Anthropic",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "hot"
+      ],
+      "score": 75
+    },
+    {
+      "title": "Your Automation Never Sleeps — The Polling Tax on AI Workflows",
+      "url": "https://dev.to/mohsinakram91/your-automation-never-sleeps-the-polling-tax-on-ai-workflows-eko",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-16T05:53:09.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Your automation did nothing last night. No orders came in, no messages arrived, no files changed. And it still ran 720 times. That is the polling tax, and it is the quietest leak i",
+      "tags": [
+        "n8n",
+        "Hot"
+      ],
+      "buckets": [
+        "n8n",
+        "hot"
+      ],
+      "score": 69
+    },
+    {
+      "title": "Bedrijfsprocessen automatiseren met AI: stappenplan voor het MKB",
+      "url": "https://dev.to/appnificant/bedrijfsprocessen-automatiseren-met-ai-stappenplan-voor-het-mkb-6o2",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-16T10:39:09.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Bedrijfsprocessen automatiseren met AI is geen big-bang project. Dit stappenplan laat zien hoe MKB-bedrijven van eerste procesinventarisatie naar werkende automatisering gaan, met ",
       "tags": [
         "RAG/Vector",
         "Release"
@@ -372,11 +398,11 @@
       "score": 55
     },
     {
-      "title": "Self-Host n8n on a VPS in India (2027): Sizing, Docker Compose and the 5 Mistakes to Avoid",
-      "url": "https://dev.to/rkprachit/self-host-n8n-on-a-vps-in-india-2027-sizing-docker-compose-and-the-5-mistakes-to-avoid-1n9m",
+      "title": "Build Notes: Reminder Timing and No-Show Recovery for Restaurant WhatsApp Bookings",
+      "url": "https://dev.to/sohel_ahmed_43118ea146970/build-notes-reminder-timing-and-no-show-recovery-for-restaurant-whatsapp-bookings-35b9",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-15T13:02:58.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: n8n runs fine on a small VPS, but the defaults in most tutorials break in production: workflows stop after a restart, webhooks stop arriving, or the database fills up in a month. T",
+      "published_at": "2026-12-16T04:45:54.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A WhatsApp booking flow earns its keep after the booking, not during it. These are the timing rules we wire into restaurant setups at Rank Vai Creation. Send it immediately and inc",
       "tags": [
         "n8n"
       ],
@@ -386,25 +412,11 @@
       "score": 49
     },
     {
-      "title": "How I Replaced a $6000 Monthly Content Team with an AI Workflow",
-      "url": "https://dev.to/arseniiai/how-i-replaced-a-6000-monthly-content-team-with-an-ai-workflow-3h92",
+      "title": "Spam Likely Protection for Outbound Dialers: How It Works (STIR/SHAKEN + Number Rotation)",
+      "url": "https://dev.to/belsmart01/spam-likely-protection-for-outbound-dialers-how-it-works-stirshaken-number-rotation-175a",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-15T18:02:42.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The problem Before I built the automation the blog relied on a constant stream of SEO articles. That required a team of copywriters an editor and a content manager costing $5,000 t",
-      "tags": [
-        "Multimodal"
-      ],
-      "buckets": [
-        "multimodal"
-      ],
-      "score": 41
-    },
-    {
-      "title": "The Hidden Internet Under Our Oceans: How Underwater Cables Connect the World",
-      "url": "https://dev.to/shivam_chauhan_b09d6b6c0c/the-hidden-internet-under-our-oceans-how-underwater-cables-connect-the-world-2296",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:31:05.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Introduction Have you ever wondered how a WhatsApp message reaches someone sitting in another country within seconds? Or how we can watch YouTube videos, attend online meetings, an",
+      "published_at": "2026-12-16T10:33:32.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Spam Likely protection is a feedback loop: sign every call, register every number, spread volume across a pool, watch each number's health, and rotate a number out before carriers ",
       "tags": [
         "Release"
       ],
@@ -414,11 +426,11 @@
       "score": 35
     },
     {
-      "title": "Playwright Email Tests Need Correlation IDs",
-      "url": "https://dev.to/silviutech/playwright-email-tests-need-correlation-ids-2opi",
+      "title": "Leverantörsfakturor på autopilot? Så ser flödet ut i Fortnox och Visma",
+      "url": "https://dev.to/maskinlarning/leverantorsfakturor-pa-autopilot-sa-ser-flodet-ut-i-fortnox-och-visma-1h6f",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-15T17:23:22.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Email verification tests often fail in a way that looks random: one test receives a verification message, but the message belongs to another test. The browser steps are correct. Th",
+      "published_at": "2026-12-16T10:28:25.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Många småföretag lägger fortfarande timmar varje månad på att knappa in leverantörsfakturor för hand. Den goda nyheten: mycket av automatiseringen finns redan i Fortnox och Visma e",
       "tags": [
         "Release"
       ],
