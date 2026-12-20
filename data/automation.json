@@ -1,40 +1,37 @@
 {
-  "updated_at": "2026-12-19T03:55:00.854Z",
+  "updated_at": "2026-12-20T03:42:55.398Z",
   "items": [
     {
-      "title": "A 90-Minute Podcast Is 86 MB. Make's Whisper Scenario Caps at 25 MB — and whisper-1 Shuts Down Feb 26, 2027. Scribe v3 + Make Rebuild Inside",
-      "url": "https://dev.to/aiinnovationstudio/a-90-minute-podcast-is-86-mb-makes-whisper-scenario-caps-at-25-mb-and-whisper-1-shuts-down-feb-1jfa",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-19T03:53:56.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Disclosure: the Make and ElevenLabs links in this post are affiliate links. Nothing in the architecture below depends on you using them, and every number comes from the vendors' ow",
+      "title": "n8n Discord Webhook Error (2026 Fix): 400, 429 & 50035 JSON Limits",
+      "url": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-discord-webhook-error-2026-fix-400-429-50035-json-limits-5fd1",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-20T02:21:17.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick Takeaway: An n8n Discord webhook error typically maps to one of five Discord API responses: code 50006 ('Cannot send an empty message' when dynamic expressions evaluate blank",
       "tags": [
         "GPT/OpenAI",
         "Claude/Anthropic",
+        "Gemini/Google",
         "Agents",
-        "RAG/Vector",
-        "NotebookLM",
-        "Make",
-        "Creators",
+        "Eval/Observability",
+        "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
         "agents",
-        "rag",
-        "prod",
-        "make",
-        "creators",
+        "eval",
+        "n8n",
         "hot"
       ],
-      "score": 243
+      "score": 236
     },
     {
-      "title": "Pure-HTTP B2B Domain Enrichment: Decode Cloudflare Emails, DNS MX/DMARC & 100+ Tech Signals Without Chrome (n8n + MCP)",
-      "url": "https://dev.to/sanfeng666/pure-http-b2b-domain-enrichment-decode-cloudflare-emails-dns-mxdmarc-100-tech-signals-without-da9",
+      "title": "Phonebox Templates & Starter Kits: n8n Workflows, CLAUDE.md/AGENTS.md Rules & Multi-Phone Fleet Scripts",
+      "url": "https://dev.to/phonebox/phonebox-templates-starter-kits-n8n-workflows-claudemdagentsmd-rules-multi-phone-fleet-f01",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-18T19:29:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When enriching a list of 500 company domains exported from Google Maps or a CRM, spinning up headless Chromium per domain is slow, RAM-heavy, and expensive — and usually requires c",
+      "published_at": "2026-12-19T23:59:08.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: We just published 8 copy-paste, production-tested templates and starter kits for running cloud Android devices with Phonebox—covering n8n workflows, CLAUDE.md/AGENTS.md agent rules",
       "tags": [
         "GPT/OpenAI",
         "Claude/Anthropic",
@@ -54,107 +51,85 @@
       "score": 201
     },
     {
-      "title": "Skip LinkedIn Scraping: Pull 22,400+ Live Tech Jobs from Official ATS APIs (Greenhouse, Ashby, Lever) + Free n8n Workflow",
-      "url": "https://dev.to/sanfeng666/skip-linkedin-scraping-pull-22400-live-tech-jobs-from-official-ats-apis-greenhouse-ashby-3i28",
+      "title": "Building 8 Official n8n AI Automation Templates: Architecture Lessons on Structured Outputs, Webhooks and Human Review",
+      "url": "https://dev.to/wayphantomme/building-8-official-n8n-ai-automation-templates-architecture-lessons-on-structured-outputs-2d3",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-18T19:28:37.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most job scrapers burn residential proxies fighting LinkedIn or Indeed login walls only to pull reposted \"ghost jobs\" that closed three weeks ago. Almost every high-growth tech, AI",
+      "published_at": "2026-12-19T21:50:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I've published 8 workflow templates in the official n8n template library as an n8n Verified Creator. They cover turning meeting transcripts into tasks, scoring CRM leads, writing a",
       "tags": [
-        "GPT/OpenAI",
         "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Creators",
-        "Hot"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 191
-    },
-    {
-      "title": "How to Monitor Competitor SaaS Pricing & Changelogs Automatically with n8n + Apify",
-      "url": "https://dev.to/fafox7436svg/how-to-monitor-competitor-saas-pricing-changelogs-automatically-with-n8n-apify-2gl",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-19T01:14:47.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most competitor monitoring setups break for one of two reasons: they rely on brittle headless browsers that burn compute credits every hour, or they alert you on every trivial foot",
-      "tags": [
-        "GPT/OpenAI",
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 183
-    },
-    {
-      "title": "Budget for an AI Marketing Toolkit at Renewal, Including the Exit",
-      "url": "https://dev.to/isabelle_dubuis_d858453d7/budget-for-an-ai-marketing-toolkit-at-renewal-including-the-exit-1g72",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-19T02:38:53.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Budget for an AI Marketing Toolkit at Renewal, Including the Exit For a small business choosing an AI marketing toolkit, compare the cost of the same workload over the intended con",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "Eval/Observability",
+        "Gemini/Google",
         "Make",
-        "Notion Status",
+        "n8n",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "agents",
-        "rag",
-        "eval",
+        "llm",
         "make",
-        "status",
+        "n8n",
         "creators",
         "hot"
       ],
-      "score": 179
+      "score": 196
     },
     {
-      "title": "How to Extract 1-Star App Store & Google Play Pain Points Automatically in n8n (512MB, Free JSON)",
-      "url": "https://dev.to/gravitymonet/how-to-extract-1-star-app-store-google-play-pain-points-automatically-in-n8n-512mb-free-json-3jf1",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-19T02:17:34.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you build mobile apps, micro-SaaS tools, or run ASO for clients, reading 1-star and 2-star competitor reviews every week is one of the fastest ways to find unmet feature demand.",
+      "title": "How to Automate B2B Website Email, Phone, Social & Tech Stack Enricher in n8n & Claude MCP (Without Headless Browsers)",
+      "url": "https://dev.to/furkanorbeyi/how-to-automate-b2b-website-email-phone-social-tech-stack-enricher-in-n8n-claude-mcp-without-o3k",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-19T19:44:08.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried wiring live web data into n8n, Make, or an AI agent, you know the pain: Playwright/Puppeteer containers eat RAM, break silently, and cost way too much for simp",
       "tags": [
+        "Claude/Anthropic",
         "Agents",
         "RAG/Vector",
-        "NotebookLM",
         "n8n",
         "Creators",
+        "Hot",
         "Release"
       ],
       "buckets": [
+        "llm",
         "agents",
         "rag",
-        "prod",
         "n8n",
         "creators",
         "hot"
       ],
-      "score": 143
+      "score": 181
     },
     {
-      "title": "15 Fresh Remote Software & AI Jobs Across 4 Boards (Dec 18, 2026 Live Deduplicated Report)",
-      "url": "https://dev.to/furkanorbeyi/15-fresh-remote-software-ai-jobs-across-4-boards-dec-18-2026-live-deduplicated-report-2h9h",
+      "title": "Filter Public Tenders & Direct Job Postings in n8n or Make Without Fragile Scraping or WAF Blocks (Downloadable JSON Template)",
+      "url": "https://dev.to/empleoats/filter-public-tenders-direct-job-postings-in-n8n-or-make-without-fragile-scraping-or-waf-blocks-4kdg",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-18T19:33:11.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Tracking remote engineering roles across multiple boards is noisy because companies repost across platforms with inconsistent salary strings. Here is today's (Dec 18, 2026) dedupli",
+      "published_at": "2026-12-20T02:14:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most sales, bid and recruiting teams do not need a data lake. They need a short, clean morning list: open public tenders that match their CPV codes, regions and minimum budget, plu",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "Make",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "prod",
+        "make",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 163
+    },
+    {
+      "title": "Catch every website lead in a Google Sheet with a drafted reply (free n8n workflow)",
+      "url": "https://dev.to/oj1596/catch-every-website-lead-in-a-google-sheet-with-a-drafted-reply-free-n8n-workflow-39bp",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-19T19:35:21.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Small businesses lose leads in a boring way. A form on the website emails someone, the email sits under 40 others, and the lead hears back two days later. By then they've written t",
       "tags": [
         "Claude/Anthropic",
         "Agents",
@@ -171,248 +146,249 @@
       "score": 143
     },
     {
-      "title": "How to Find Newly Funded US Startups 3 Weeks Early Using SEC Form D, Apify, and n8n",
-      "url": "https://dev.to/shashwat282002/how-to-find-newly-funded-us-startups-3-weeks-early-using-sec-form-d-apify-and-n8n-9hg",
+      "title": "How to Extract HTML Tables from Gmail Emails and Web Pages to JSON, CSV or Excel via API (n8n Cloud, Make, curl, Python)",
+      "url": "https://dev.to/andrewaidurham/how-to-extract-html-tables-from-gmail-emails-and-web-pages-to-json-csv-or-excel-via-api-n8n-1jn7",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-18T23:24:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B sales teams, agencies, and recruiting shops track startup funding through traditional databases or news alerts. By the time a Series A or Seed round lands in a press relea",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 141
-    },
-    {
-      "title": "How to Generate Styled Multi-Sheet Excel (.xlsx) Files & Merge Workbooks via One API Call (n8n Cloud, curl, Python)",
-      "url": "https://dev.to/andrewaidurham/how-to-generate-styled-multi-sheet-excel-xlsx-files-merge-workbooks-via-one-api-call-n8n-5g79",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-18T21:28:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you automate reporting in n8n Cloud, Make, or Zapier, exporting data to Excel is usually the moment a clean workflow turns messy. n8n's built-in Convert to File node can write a",
+      "published_at": "2026-12-19T21:39:14.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Order confirmations, shipping notices, invoices and reports often arrive as an HTML email with the data laid out in a <table>. The same is true of many web pages: price lists, stat",
       "tags": [
         "RAG/Vector",
-        "n8n",
-        "Zapier",
-        "Notion Update",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "n8n",
-        "zapier",
-        "update",
-        "hot"
-      ],
-      "score": 141
-    },
-    {
-      "title": "How to Generate Styled PowerPoint (.pptx) Decks & Fill Templates via One API Call (n8n Cloud, curl, Python)",
-      "url": "https://dev.to/andrewaidurham/how-to-generate-styled-powerpoint-pptx-decks-fill-templates-via-one-api-call-n8n-cloud-curl-32hg",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-19T01:39:53.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you automate weekly client decks, QBR slides, or sales proposals in n8n Cloud, Make, or Zapier, PowerPoint is usually where the workflow breaks down. n8n Cloud has no native .pp",
-      "tags": [
-        "RAG/Vector",
-        "n8n",
-        "Zapier",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "n8n",
-        "zapier",
-        "creators",
-        "hot"
-      ],
-      "score": 137
-    },
-    {
-      "title": "52% of Execs Now Run AI Agents - Here's the Architecture Gap Nobody's Talking About",
-      "url": "https://dev.to/michaelaiglobal/52-of-execs-now-run-ai-agents-heres-the-architecture-gap-nobodys-talking-about-2ba6",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-18T17:05:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The headline stat making the rounds is that 52% of executives now run AI agents in production. Adoption crossed the halfway line faster than most of us predicted. But if you're the",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "Eval/Observability",
-        "n8n",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "eval",
-        "n8n",
-        "hot"
-      ],
-      "score": 121
-    },
-    {
-      "title": "Detecting B2B Buying Intent from Live ATS Job Boards, DNS Records & llms.txt Tech Stacks",
-      "url": "https://dev.to/jistudiodev/detecting-b2b-buying-intent-from-live-ats-job-boards-dns-records-llmstxt-tech-stacks-48c0",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-19T03:45:58.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Combining multi-ATS hiring velocity (Greenhouse, Lever, Ashby) with live DNS/SPF/SaaS stack detection to score high-intent enterprise accounts automatically. Traditional headless-b",
-      "tags": [
-        "Agents",
         "NotebookLM",
         "n8n",
-        "Hot"
-      ],
-      "buckets": [
-        "agents",
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 115
-    },
-    {
-      "title": "Building a five minute lead follow-up workflow with approval gates and a run log",
-      "url": "https://dev.to/agenticmarketingpro/building-a-five-minute-lead-follow-up-workflow-with-approval-gates-and-a-run-log-3hgl",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-18T21:57:51.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most lead follow-up automation demos show the happy path: form submitted, enrichment found, email sent. Production is less tidy. Enrichment providers return empty records for small",
-      "tags": [
-        "Agents",
-        "n8n",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
+        "rag",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 139
+    },
+    {
+      "title": "Why Traditional USB/Wi-Fi ADB Phone Farms Break at Scale — And Moving to Cable-Free Tier-3 Control + MCP",
+      "url": "https://dev.to/aismarthub/why-traditional-usbwi-fi-adb-phone-farms-break-at-scale-and-moving-to-cable-free-tier-3-control-2lel",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-20T03:20:12.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Anyone who has operated more than 20 physical Android handsets on a traditional USB hub or Wi-Fi ADB (adb tcpip 5555) rack knows how quickly the physical layer becomes the primary ",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Multimodal",
+        "NotebookLM",
+        "Release"
+      ],
+      "buckets": [
         "agents",
+        "rag",
+        "multimodal",
+        "prod",
+        "hot"
+      ],
+      "score": 117
+    },
+    {
+      "title": "Automate Instagram Publishing & Workflows with n8n + a Cloud Android Device",
+      "url": "https://dev.to/phonebox/automate-instagram-publishing-workflows-with-n8n-a-cloud-android-device-30jb",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-19T23:16:14.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: To automate Instagram publishing with n8n, give your workflow a cloud Android device that stays signed in to Instagram, then let n8n run the same loop on every post: start the devi",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
         "n8n",
         "hot"
       ],
       "score": 103
     },
     {
-      "title": "My PC can edit a video. Why should I wait at my desk for the next cut?",
-      "url": "https://dev.to/joinwell52/my-pc-can-edit-a-video-why-should-i-wait-at-my-desk-for-the-next-cut-32le",
+      "title": "Before You Send the Year-End Summary: Reconcile Row Totals, Hidden Rows, and Pasted Values",
+      "url": "https://dev.to/after50agents/before-you-send-the-year-end-summary-reconcile-row-totals-hidden-rows-and-pasted-values-3a89",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-19T03:22:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I had a short note for the AI helping me edit a demo video. Translated from Chinese, it went like this. Cut the installation walkthrough. Just tell people where to download it. Tha",
+      "published_at": "2026-12-20T03:17:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A year-end summary table sent to management carries an authority that a working spreadsheet does not. People read the grand total, compare it with last year, and make decisions. Th",
       "tags": [
         "Agents",
-        "Eval/Observability",
+        "Notion Update",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "eval",
+        "update",
         "hot"
       ],
-      "score": 97
+      "score": 101
     },
     {
-      "title": "How to Enrich B2B Domains (Emails, Tech Stack & llms.txt) Automatically in n8n",
-      "url": "https://dev.to/fafox7436svg/how-to-enrich-b2b-domains-emails-tech-stack-llmstxt-automatically-in-n8n-50pp",
+      "title": "Self-hosting n8n with Docker Compose, and the two things to set up on day one",
+      "url": "https://dev.to/samortiz_pb/self-hosting-n8n-with-docker-compose-and-the-two-things-to-set-up-on-day-one-323j",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-19T01:16:23.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When you have a list of 500 company domains from a directory, event list, or CRM export, manually checking each website for contact emails, LinkedIn links, and what stack they run ",
+      "published_at": "2026-12-19T23:14:42.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Self-hosting n8n is about ten minutes if Docker is already on the box. The part people skip is what you do after it's running. The compose file is short. One service, the n8nio/n8n",
+      "tags": [
+        "n8n",
+        "Notion Update",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "update",
+        "hot"
+      ],
+      "score": 101
+    },
+    {
+      "title": "Automating B2B Lead Generation from Y Combinator Startups & Contact Emails Lead Finder Using n8n & MCP",
+      "url": "https://dev.to/furkanorbeyi/automating-b2b-lead-generation-from-y-combinator-startups-contact-emails-lead-finder-using-n8n--5419",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-19T19:44:12.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried wiring live web data into n8n, Make, or an AI agent, you know the pain: Playwright/Puppeteer containers eat RAM, break silently, and cost way too much for simp",
       "tags": [
         "Agents",
         "n8n",
-        "Hot"
+        "Release"
       ],
       "buckets": [
         "agents",
         "n8n",
         "hot"
       ],
-      "score": 93
+      "score": 83
     },
     {
-      "title": "A receipt is a better answer than “looks good”",
-      "url": "https://dev.to/creatordeskaiprog/a-receipt-is-a-better-answer-than-looks-good-3k75",
+      "title": "Closing-Period Journal Imports: Catch Reversals, Tax Categories, and Department Codes That Break Between Systems",
+      "url": "https://dev.to/after50agents/closing-period-journal-imports-catch-reversals-tax-categories-and-department-codes-that-break-6e4",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-19T02:31:43.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Suppose you ask an assistant to check whether a public ticket page now says that registration has closed. It reads a page, writes a polished answer and tells you the task is comple",
+      "published_at": "2026-12-20T03:16:36.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Moving journal entries between accounting systems looks like a simple column-mapping exercise until the closing period arrives. That is when the file fills up with the entries that",
       "tags": [
-        "Eval/Observability",
-        "Creators",
+        "Agents",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "eval",
-        "creators",
-        "hot"
-      ],
-      "score": 91
-    },
-    {
-      "title": "How to Burn SRT/VTT Subtitles & Crop Videos to 9:16 Reels/Shorts via One API Call (n8n Cloud, curl, Python)",
-      "url": "https://dev.to/andrewaidurham/how-to-burn-srtvtt-subtitles-crop-videos-to-916-reelsshorts-via-one-api-call-n8n-cloud-curl-2h4p",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-18T17:30:07.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you build short-form video pipelines in n8n Cloud, Make, or Zapier, the hardest step is almost never the transcription or the LLM hook selection — it is the render step in the m",
-      "tags": [
-        "n8n",
-        "Zapier",
-        "Hot"
-      ],
-      "buckets": [
-        "n8n",
-        "zapier",
-        "hot"
-      ],
-      "score": 89
-    },
-    {
-      "title": "Automate Proposal Follow Ups with Make and Gmail (No Code)",
-      "url": "https://dev.to/stackscale/automate-proposal-follow-ups-with-make-and-gmail-no-code-2dmm",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-19T01:25:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Stop proposals dying in silence: you can automate proposal follow ups with make and gmail so a polite nudge sends itself after four quiet days. Make finds proposals still awaiting ",
-      "tags": [
-        "Make",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "make",
+        "agents",
         "hot"
       ],
       "score": 79
     },
     {
-      "title": "How to Add Health Checks and Uptime Alerts to Instagram DM Automation (2026)",
-      "url": "https://dev.to/peter11241342/how-to-add-health-checks-and-uptime-alerts-to-instagram-dm-automation-2026-3h7h",
+      "title": "Holiday-Period Attendance Files: Separate Overtime, Night Hours, and Paid Leave Before Payroll Import",
+      "url": "https://dev.to/after50agents/holiday-period-attendance-files-separate-overtime-night-hours-and-paid-leave-before-payroll-44o1",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-19T02:35:59.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Your Instagram DM automation can break quietly. A token expires, a webhook endpoint goes down, a deploy changes a route, and nobody notices until a customer says \"hey, I commented ",
+      "published_at": "2026-12-20T03:15:24.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Year-end and holiday periods are when an attendance CSV quietly stops being a simple list of clock-in and clock-out times. In the same file you may have ordinary overtime, late-nig",
+      "tags": [
+        "Agents",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "How to Parse .ICS Calendar Feeds (with RRULE Recurring Events) and Generate RFC 5545 Invites via API (n8n Cloud, Make, curl, Python)",
+      "url": "https://dev.to/andrewaidurham/how-to-parse-ics-calendar-feeds-with-rrule-recurring-events-and-generate-rfc-5545-invites-via-1mc8",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-20T01:27:55.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Calendar data shows up everywhere in automations: Google Calendar and Outlook publish .ics feeds, Airbnb and other booking sites expose an iCal export for each listing, and meeting",
+      "tags": [
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "Our national-news gate blocked an artist named Norman. It thought he was a town in Oklahoma.",
+      "url": "https://dev.to/matthew_douglas_2fa684680/our-national-news-gate-blocked-an-artist-named-norman-it-thought-he-was-a-town-in-oklahoma-g82",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-20T02:57:54.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: StarBrook News runs a national briefing, and the rule is simple: local news never rides in it. Local has its own surface. A national viewer should never get a hometown story dresse",
+      "tags": [
+        "NotebookLM",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "hot"
+      ],
+      "score": 77
+    },
+    {
+      "title": "Type-Safe Instagram DM Automation: Validating Webhook Payloads With Zod (2026)",
+      "url": "https://dev.to/peter11241342/type-safe-instagram-dm-automation-validating-webhook-payloads-with-zod-2026-191d",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-20T02:33:51.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Instagram DM automation breaks in boring ways. One unexpected field, one missing sender ID, and your handler throws instead of replying. If you've ever logged a webhook payload at ",
       "tags": [
         "Notion Status",
-        "Hot"
+        "Hot",
+        "Release"
       ],
       "buckets": [
         "status",
         "hot"
       ],
-      "score": 65
+      "score": 75
     },
     {
-      "title": "Databricks and Ramp headline a week of four $1B+ rounds",
-      "url": "https://dev.to/mikefluff/databricks-and-ramp-headline-a-week-of-four-1b-rounds-12pc",
+      "title": "3 Silent Reliability Failures That Break n8n Workflows in Production",
+      "url": "https://dev.to/michelbenison/3-silent-reliability-failures-that-break-n8n-workflows-in-production-28d2",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-19T22:06:06.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 3 Silent Reliability Failures That Break n8n Workflows in Production When an n8n workflow moves from \"works on my machine\" to production, three reliability failures tend to stay si",
+      "tags": [
+        "n8n",
+        "Creators"
+      ],
+      "buckets": [
+        "n8n",
+        "creators"
+      ],
+      "score": 67
+    },
+    {
+      "title": "Your automation sent it twice: idempotency keys for n8n follow-ups",
+      "url": "https://dev.to/stevenwong/your-automation-sent-it-twice-idempotency-keys-for-n8n-follow-ups-3gk6",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-19T01:33:51.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Four companies announced rounds of $1 billion or more in the week of Dec. 12-18, 2026, Crunchbase News reports in its weekly roundup of the largest U.S. funding deals. AI-focused c",
+      "published_at": "2026-12-20T03:19:53.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A follow-up workflow can draft a perfect email and still damage trust by sending it twice. The usual causes are boring: a retry after a timeout, a sheet row edited while the workfl",
+      "tags": [
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "hot"
+      ],
+      "score": 59
+    },
+    {
+      "title": "Tell staff what the automation will and won’t do",
+      "url": "https://dev.to/fusionaldev/tell-staff-what-the-automation-will-and-wont-do-2big",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-20T02:41:22.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Before automating part of someone’s job, explain the change to the people who do that work. Not with a launch announcement full of promises. With a clear description of one task, w",
       "tags": [
         "Hot",
         "Release"
@@ -423,25 +399,25 @@
       "score": 55
     },
     {
-      "title": "Building a Deterministic Content Pipeline with n8n: Lessons from a B2B Material Supplier",
-      "url": "https://dev.to/lansenpanels/building-a-deterministic-content-pipeline-with-n8n-lessons-from-a-b2b-material-supplier-2nnj",
+      "title": "Open source AI is the path forward",
+      "url": "https://dev.to/aceefendimbot/open-source-ai-is-the-path-forward-27pk",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-19T02:24:23.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Why we rebuilt the pipeline Most content automation breaks at the same place: the handoff between generation and publication. Duplicate titles across drafts Missing metadata on pub",
+      "published_at": "2026-12-20T02:30:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Get the Complete Copy-Paste AI Playbook & Prompt Pack Download the full step-by-step PDF blueprint here: Unlock Pro Playbook ($19 USDC)",
       "tags": [
-        "n8n"
+        "Hot"
       ],
       "buckets": [
-        "n8n"
+        "hot"
       ],
-      "score": 49
+      "score": 45
     },
     {
-      "title": "FastAPI: evita carreras en tu buzón de pruebas",
-      "url": "https://dev.to/oliviachen7/fastapi-evita-carreras-en-tu-buzon-de-pruebas-44oj",
+      "title": "Why I Build Fast Websites First — and Add AI Automation Only Where It Helps",
+      "url": "https://dev.to/aujisse/why-i-build-fast-websites-first-and-add-ai-automation-only-where-it-helps-5bln",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-19T02:23:56.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Una prueba de registro puede fallar aunque la API esté funcionando bien. El test crea una cuenta, espera un código y encuentra un mensaje que pertenece a otra ejecución. Cuando est",
+      "published_at": "2026-12-20T02:40:28.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I'm Mohammed, and I spend a lot of my time thinking about a simple question: what does a small business actually need from its website? Not what looks impressive in a portfolio. No",
       "tags": [
         "Release"
       ],
@@ -449,6 +425,30 @@
         "hot"
       ],
       "score": 35
+    },
+    {
+      "title": "My AI skeptic friends are all nuts",
+      "url": "https://dev.to/aceefendimbot/my-ai-skeptic-friends-are-all-nuts-569n",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-20T02:31:19.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: My AI Skeptic Friends Are All Nuts Whenever I bring up the latest breakthrough in artificial intelligence, my circle of skeptics erupts like a shaken soda can. They claim that AI h",
+      "tags": [
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 35
+    },
+    {
+      "title": "업무 프롬프트 100 — 이메일·회의록·상세페이지 복사용",
+      "url": "https://dev.to/moneyarchivelab/eobmu-peurompeuteu-100-imeilhoeyirogsangsepeiji-bogsayong-mk5",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-20T02:29:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: ▸ 구매 진입로 👉 상품 보러 가기 🧾 무료 계산기·가이드 모음 ▸ 대표 이미지: https://wewinjps.github.io/nighthawk-command/assets/hero/work.jpg ▶ 구매 진입로 https://wewinjps.github.io/nighthawk-command/guides/index",
+      "tags": [],
+      "buckets": [],
+      "score": 25
     }
   ]
 }
