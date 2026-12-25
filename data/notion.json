@@ -1,48 +1,94 @@
 {
-  "updated_at": "2026-12-24T04:56:45.327Z",
+  "updated_at": "2026-12-25T04:42:32.541Z",
   "items": [
     {
-      "title": "How I Track Freelance Quotes, Unpaid Invoices & Tax Reserves Without Monthly SaaS Fees",
-      "url": "https://dev.to/crawlslim_dev/how-i-track-freelance-quotes-unpaid-invoices-tax-reserves-without-monthly-saas-fees-4f90",
+      "title": "Can You Use Notion as a Company Blog? I Tested 7 Notion Sites With 11 Crawlers",
+      "url": "https://dev.to/usamaejaz/can-you-use-notion-as-a-company-blog-i-tested-7-notion-sites-with-11-crawlers-566e",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-21T02:33:54.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most freelancers don't lose money on bad projects — they lose it in the gaps: a quote nobody followed up on, an invoice that's 20 days late, and a tax bill in spring that eats cash",
+      "published_at": "2026-12-24T05:51:03.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most teams already write everything in Notion. Roadmaps, hiring docs, launch notes. So when someone says \"we should start a blog\", the obvious move is to make a Blog database, writ",
       "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
         "NotebookLM",
-        "Notion Update",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
+        "llm",
+        "agents",
+        "rag",
         "prod",
-        "update",
         "creators",
         "hot"
       ],
-      "score": 92
+      "score": 219
     },
     {
-      "title": "Stop Over-Engineering Your Second Brain: A 1-Page Notion Weekly OS + 5 AI Prompts (Free Template)",
-      "url": "https://dev.to/naengsustudio/stop-over-engineering-your-second-brain-a-1-page-notion-weekly-os-5-ai-prompts-free-template-3g2c",
+      "title": "Notion vs Google Sheets as an Ops Tracker: When to Switch and How to Sync",
+      "url": "https://dev.to/worktoolkitlab/notion-vs-google-sheets-as-an-ops-tracker-when-to-switch-and-how-to-sync-2b7l",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-20T21:31:29.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 🎉 Launch special: 50% off every paid workbook with code LAUNCH50 — or open the discounted store link: https://aniag7.gumroad.com/?code=LAUNCH50 (the product links below show the r",
+      "published_at": "2026-12-25T01:59:38.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every ops tracker starts life as a Google Sheet. Someone adds an owner column, a status dropdown, a due date, and a filter view. It works. Then a second tab appears for last quarte",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "n8n",
+        "Zapier",
+        "Notion Update",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "prod",
+        "n8n",
+        "zapier",
+        "update",
+        "hot"
+      ],
+      "score": 163
+    },
+    {
+      "title": "Notion export in, up to 20 client portals out: ClientPane 0.2.0 batch build, pre-flight, presets and reports, measured",
+      "url": "https://dev.to/linkguardtools/notion-export-in-up-to-20-client-portals-out-clientpane-020-batch-build-pre-flight-presets-4jcf",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-24T12:31:50.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The earlier post about ClientPane 0.1.0 walked through the parser: a Notion \"Markdown & CSV\" export is a ZIP of Title 32hex.md files and Title 32hex.csv databases, with row pages i",
       "tags": [
         "RAG/Vector",
         "NotebookLM",
         "Notion Update",
-        "Creators",
+        "Hot",
         "Release"
       ],
       "buckets": [
         "rag",
         "prod",
         "update",
-        "creators",
         "hot"
       ],
-      "score": 92
+      "score": 119
+    },
+    {
+      "title": "Notion export in, up to 20 relinked vaults out: Notion Relink Pro 0.2.0 batch, pre-flight, presets and reports, measured",
+      "url": "https://dev.to/linkguardtools/notion-export-in-up-to-20-relinked-vaults-out-notion-relink-pro-020-batch-pre-flight-presets-14b1",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-24T13:45:23.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A Notion \"Markdown & CSV\" export keeps a relation as the target page's title, not its ID, and delivers rollups and formulas already calculated. Two pages with the same title silent",
+      "tags": [
+        "Notion Update",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "update",
+        "hot"
+      ],
+      "score": 77
     },
     {
       "title": "Jira, Notion and Zendesk Land Current State, Not History",
@@ -61,7 +107,7 @@
         "prod",
         "hot"
       ],
-      "score": 84
+      "score": 72
     },
     {
       "title": "Decide the pass line before you build — the 4 numbers I write down first",
@@ -79,44 +125,7 @@
         "creators",
         "hot"
       ],
-      "score": 77
-    },
-    {
-      "title": "How to Track Overdue AR, Effective Hourly Rate, and a 25–30% Tax Reserve on the $0 Notion Free Plan",
-      "url": "https://dev.to/crawlslim_dev/how-to-track-overdue-ar-effective-hourly-rate-and-a-25-30-tax-reserve-on-the-0-notion-free-plan-6bi",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-21T02:33:17.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most solo developers, freelancers, and 1–3 person studios don't have a revenue problem—they have a visibility lag problem. By the time you notice a retainer invoice is 14 days over",
-      "tags": [
-        "NotebookLM",
-        "Zapier",
-        "Notion Update",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "zapier",
-        "update",
-        "hot"
-      ],
-      "score": 74
-    },
-    {
-      "title": "How I Track Shopify, Etsy, Amazon & TikTok Shop Payouts Without Mixing Sales Tax Into Revenue",
-      "url": "https://dev.to/rategoan/how-i-track-shopify-etsy-amazon-tiktok-shop-payouts-without-mixing-sales-tax-into-revenue-ac6",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-23T12:40:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Selling across Shopify, Etsy, Amazon, and TikTok Shop sounds great on the top-line dashboard—until bank payout day arrives and the numbers stop matching. After auditing real multi-",
-      "tags": [
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "creators",
-        "hot"
-      ],
-      "score": 73
+      "score": 64
     },
     {
       "title": "Notion vs Google Docs for a Small Business: Where Should Your Procedures Live?",
@@ -133,24 +142,23 @@
         "creators",
         "hot"
       ],
-      "score": 73
+      "score": 60
     },
     {
-      "title": "The deposit line for freelance proposals, with wording for three project sizes",
-      "url": "https://dev.to/yeogreenji/the-deposit-line-for-freelance-proposals-with-wording-for-three-project-sizes-296k",
+      "title": "Job hunting in January? Track four dates per application, not just company names",
+      "url": "https://dev.to/yeogreenji/job-hunting-in-january-track-four-dates-per-application-not-just-company-names-97k",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-22T01:25:48.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Chasing a late invoice is hard. Asking for money before you start is easy, because nothing has gone wrong yet and the client is still excited about the project. That is the whole c",
+      "published_at": "2026-12-25T01:26:02.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you're applying to developer jobs in January, the hard part usually isn't sending applications. It's knowing, on any given morning, which ones need a nudge, which ones are dead,",
       "tags": [
-        "Creators",
-        "Hot",
+        "Notion Update",
         "Release"
       ],
       "buckets": [
-        "creators",
+        "update",
         "hot"
       ],
-      "score": 60
+      "score": 57
     },
     {
       "title": "Como controlar faturas atrasadas, taxa horária real e reserva de impostos (25–30%) usando apenas o Notion gratuito ($0)",
@@ -216,6 +224,23 @@
         "hot"
       ],
       "score": 50
+    },
+    {
+      "title": "The deposit line for freelance proposals, with wording for three project sizes",
+      "url": "https://dev.to/yeogreenji/the-deposit-line-for-freelance-proposals-with-wording-for-three-project-sizes-296k",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-22T01:25:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Chasing a late invoice is hard. Asking for money before you start is easy, because nothing has gone wrong yet and the client is still excited about the project. That is the whole c",
+      "tags": [
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "creators",
+        "hot"
+      ],
+      "score": 48
     },
     {
       "title": "Gemini 3 Pro is live",
@@ -584,50 +609,6 @@
       "score": 28
     },
     {
-      "title": "Raising your rate with clients you already have: the email and the 60-day schedule",
-      "url": "https://dev.to/yeogreenji/raising-your-rate-with-clients-you-already-have-the-email-and-the-60-day-schedule-1lhb",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-21T01:25:36.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most freelancers raise rates in one of two ways: only for new clients, or never. Both cost money. Your existing clients are usually your best-paying relationships, and their rate i",
-      "tags": [
-        "Multimodal",
-        "Release"
-      ],
-      "buckets": [
-        "multimodal",
-        "hot"
-      ],
-      "score": 26
-    },
-    {
-      "title": "【無料サンプル¥0】2027年GoodNotesデジタル手帳（1,756ハイパーリンク・日本祝日17日対応） Notion 2027 OS導入ガイド",
-      "url": "https://dev.to/crawlslim_dev/wu-liao-sanpuruy0-2027nian-goodnotesdezitarushou-zhang-1756haiparinkuri-ben-zhu-ri-17ri-dui-ying-notion-2027-osdao-ru-gaido-2h6h",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-21T13:30:54.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 年末の2027年デジタル手帳選びでよくある悩みが、「iPadのGoodNotesで年間・月間・週間を行き来しづらい」「手書きメモとNotionのタスク管理がバラバラになる」の2点です。 ForgeCraft Toolsでは、2027年の1年間をスムーズに管理できる 2027 GoodNotesデジタル手帳＋Notion OSメガパック（日本版） をBOOTH",
-      "tags": [
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 22
-    },
-    {
-      "title": "Free 2027 January GoodNotes Digital Planner Sample ($0) + 1,756-Hyperlink iPad & Notion 2027 OS Setup",
-      "url": "https://dev.to/crawlslim_dev/free-2027-january-goodnotes-digital-planner-sample-0-1756-hyperlink-ipad-notion-2027-os-45l5",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-21T13:26:36.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most people abandon their digital planner by mid-February for two simple reasons: broken/cluttered PDF hyperlinks on iPad, and splitting daily handwritten notes from their digital ",
-      "tags": [
-        "Release"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 22
-    },
-    {
       "title": "Now in beta: Custom Blocks",
       "url": "https://www.notion.com/releases/2026-12-16",
       "source": "Notion Releases",
@@ -926,6 +907,34 @@
       "url": "https://www.notion.com/releases/2026-03-27",
       "source": "Notion Releases",
       "published_at": "2026-03-27T00:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨.",
+      "tags": [
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Notion 3.4, part 1",
+      "url": "https://www.notion.com/releases/2026-03-26",
+      "source": "Notion Releases",
+      "published_at": "2026-03-26T00:00:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨.",
+      "tags": [
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 10
+    },
+    {
+      "title": "Custom skills for Notion AI",
+      "url": "https://www.notion.com/releases/2026-03-20",
+      "source": "Notion Releases",
+      "published_at": "2026-03-20T00:00:00.000Z",
       "summary_ko": "ìì½ ìì± ì¤í¨.",
       "tags": [
         "Release"

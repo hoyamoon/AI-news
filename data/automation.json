@@ -1,46 +1,21 @@
 {
-  "updated_at": "2026-12-24T04:56:26.807Z",
+  "updated_at": "2026-12-25T04:42:14.208Z",
   "items": [
     {
-      "title": "Build a $0 Clay & Apollo Alternative in 40 Lines of Python Using Official MCP Registry",
-      "url": "https://dev.to/chenzhiwei951/build-a-0-clay-apollo-alternative-in-40-lines-of-python-using-official-mcp-registry-4gl7",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-24T03:59:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B enrichment and technical recruiting stacks burn $300–$800/month on Clay, Apollo, or fragile DIY Puppeteer scripts that break every time a DOM changes. I wanted a lightweig",
+      "title": "Building Cost-Efficient n8n AI Agent Workflows with Multi-Model Routing and Prompt Caching",
+      "url": "https://dev.to/gptpro_live/building-cost-efficient-n8n-ai-agent-workflows-with-multi-model-routing-and-prompt-caching-3di5",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-25T01:00:47.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever deployed a self-hosted n8n AI Agent workflow in production, you have probably seen your LLM bill spike faster than expected. A single agent run with 4–6 tool calls",
       "tags": [
         "GPT/OpenAI",
         "Claude/Anthropic",
-        "Agents",
-        "RAG/Vector",
-        "NotebookLM",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "rag",
-        "prod",
-        "n8n",
-        "hot"
-      ],
-      "score": 225
-    },
-    {
-      "title": "Building a Free European E-Commerce Lead Enrichment Pipeline with n8n, Clay, MCP & Chrome (No API Key)",
-      "url": "https://dev.to/velagrid/building-a-free-european-e-commerce-lead-enrichment-pipeline-with-n8n-clay-mcp-chrome-no-api-218p",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-24T01:01:26.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B e-commerce prospecting stacks break down the moment you cross the Atlantic. In North America, Shopify dominates SMB online retail. Across Europe's 30 markets, 56.6% of ver",
-      "tags": [
-        "Claude/Anthropic",
+        "Gemini/Google",
         "Agents",
         "RAG/Vector",
         "Multimodal",
         "n8n",
-        "Creators",
-        "Hot",
+        "Notion Status",
         "Release"
       ],
       "buckets": [
@@ -49,24 +24,140 @@
         "rag",
         "multimodal",
         "n8n",
-        "creators",
+        "status",
         "hot"
       ],
-      "score": 197
+      "score": 254
     },
     {
-      "title": "Build a low-latency voice AI customer support bot with Twilio and ElevenLabs",
-      "url": "https://dev.to/ai_automationblueprint_8/build-a-low-latency-voice-ai-customer-support-bot-with-twilio-and-elevenlabs-jj4",
+      "title": "How to Build Bulletproof n8n AI Agents with Strict JSON Schemas (8 Production Patterns + Free Template)",
+      "url": "https://dev.to/n8nopsstudio/how-to-build-bulletproof-n8n-ai-agents-with-strict-json-schemas-8-production-patterns-free-1cek",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-23T16:30:04.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A voice AI customer support bot routes inbound calls through Twilio, transcribes speech-to-text via Deepgram or Whisper, processes intent through a language model, and synthesizes ",
+      "published_at": "2026-12-25T03:30:10.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever built an LLM workflow in n8n and connected it straight to Google Sheets, Slack, or a CRM, you've probably hit the classic failure mode: Everything works during testi",
       "tags": [
         "GPT/OpenAI",
         "Agents",
         "RAG/Vector",
-        "Multimodal",
+        "NotebookLM",
         "n8n",
         "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 203
+    },
+    {
+      "title": "Sådan automatiserer du 19 sociale netværk i n8n, Claude og Cursor med Remote MCP (uden lokal server)",
+      "url": "https://dev.to/pulsepost/sadan-automatiserer-du-19-sociale-netvaerk-i-n8n-claude-og-cursor-med-remote-mcp-uden-lokal-server-5bi5",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-24T23:26:50.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Hvis du bygger indholdsworkflows for kunder, et SaaS-produkt eller dine egne kanaler, kender du sikkert flaskehalsen: hvert socialt netværk har sit eget OAuth-flow, egne medieforma",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "Multimodal",
+        "n8n",
+        "Notion Update",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "multimodal",
+        "n8n",
+        "update",
+        "creators",
+        "hot"
+      ],
+      "score": 199
+    },
+    {
+      "title": "How I Cut My AI Automation API Bill to $0 Using n8n + Ollama + an 80% Circuit Breaker",
+      "url": "https://dev.to/rda_bahbah/how-i-cut-my-ai-automation-api-bill-to-0-using-n8n-ollama-an-80-circuit-breaker-5d5b",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-25T02:45:29.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run n8n AI workflows 24/7, OpenAI and Anthropic API bills sneak up fast. Here is the exact self-hosted architecture I built on a modest home server: A tiny zero-dependency P",
+      "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Agents",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "n8n",
+        "hot"
+      ],
+      "score": 183
+    },
+    {
+      "title": "How to monitor Japanese government websites for AI policy updates with Python",
+      "url": "https://dev.to/sw_d22bda9c33c1dd3f0e/how-to-monitor-japanese-government-websites-for-ai-policy-updates-with-python-3g8i",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-25T04:39:26.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Disclosure: I'm a Context.dev ambassador. The program supplied the API credits used here, and this English version was written for a paid community bounty. AI writing tools helped ",
+      "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Gemini/Google",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "hot"
+      ],
+      "score": 170
+    },
+    {
+      "title": "AWS ships skill to move custom evaluators into AgentCore",
+      "url": "https://dev.to/mikefluff/aws-ships-skill-to-move-custom-evaluators-into-agentcore-5147",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-25T04:29:16.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AWS describes a new skill, migrating-evaluators-to-agentcore, in Agent Toolkit for AWS. It targets teams that already have custom evaluators for their AI agents and want them hoste",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "eval",
+        "hot"
+      ],
+      "score": 157
+    },
+    {
+      "title": "62 Iterations of Douyin Lite & 16 of Kuaishou Lite Forced Us to Embed QuickJS-NG Directly on Android",
+      "url": "https://dev.to/gw123/62-iterations-of-douyin-lite-16-of-kuaishou-lite-forced-us-to-embed-quickjs-ng-directly-on-android-pfd",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-25T04:37:38.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever tried running an AI phone agent against hostile, animation-heavy short-video apps—specifically Douyin Lite (com.ss.android.ugc.aweme.lite) and Kuaishou Lite, which",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "Multimodal",
         "Hot",
         "Release"
       ],
@@ -75,355 +166,280 @@
         "agents",
         "rag",
         "multimodal",
-        "n8n",
-        "creators",
         "hot"
       ],
-      "score": 197
+      "score": 155
     },
     {
-      "title": "All 19 ElevenLabs Default Voices Expire Dec 31. Voice Design v4 Reached the API 10 Days Earlier — and the Endpoint Still Defaults to v2",
-      "url": "https://dev.to/aiinnovationstudio/all-19-elevenlabs-default-voices-expire-dec-31-voice-design-v4-reached-the-api-10-days-earlier--5gc2",
+      "title": "Automate Technical SEO Audits and B2B Lead Enrichment in n8n with One API Call",
+      "url": "https://dev.to/dzuy09/automate-technical-seo-audits-and-b2b-lead-enrichment-in-n8n-with-one-api-call-2b2e",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-24T03:43:30.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Disclosure: the Make and ElevenLabs links in this post are affiliate links. Nothing in the blueprint depends on you using them, and every number below comes from the vendors' own d",
-      "tags": [
-        "Agents",
-        "NotebookLM",
-        "Make",
-        "n8n",
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "prod",
-        "make",
-        "n8n",
-        "status",
-        "creators",
-        "hot"
-      ],
-      "score": 187
-    },
-    {
-      "title": "How to Build a Model Context Protocol n8n Integration for Secure Private Database Access",
-      "url": "https://dev.to/ai_automationblueprint_8/how-to-build-a-model-context-protocol-n8n-integration-for-secure-private-database-access-3ic4",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-23T16:30:29.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A model context protocol n8n integration lets you create a custom MCP server that n8n nodes query directly, passing database credentials through secure channels - JWT tokens, OAuth",
+      "published_at": "2026-12-25T03:59:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Marketing ops and growth engineers often chain three separate tools inside n8n: one scraper for page copy, a second tool for SEO checks, and a third enrichment API for company tech",
       "tags": [
         "Agents",
         "RAG/Vector",
-        "Eval/Observability",
-        "NotebookLM",
         "n8n",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
         "rag",
-        "eval",
-        "prod",
         "n8n",
+        "creators",
         "hot"
       ],
-      "score": 163
+      "score": 141
     },
     {
-      "title": "How to Query Saudi SFDA Drug, MedTech & GCC Customs Registries via Pure HTTP, MCP & n8n (Zero Browser Overhead)",
-      "url": "https://dev.to/b2bdatahub/how-to-query-saudi-sfda-drug-medtech-gcc-customs-registries-via-pure-http-mcp-n8n-zero-kcf",
+      "title": "วิธีย้าย MCP Servers จาก Claude Code ไปยัง Codex",
+      "url": "https://dev.to/thanawat_wonchai/withiiyaay-mcp-servers-cchaak-claude-code-aipyang-codex-1m6b",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-25T03:52:47.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: ย้าย MCP servers จาก Claude Code ไปยัง Codex อย่างถูกวิธี หากต้องการย้าย MCP servers จาก Claude Code ไปยัง Codex ให้พิมพ์ /import ในเซสชัน Codex CLI ที่ว่างอยู่ เลือก Claude Code แ",
+      "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Agents",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "hot"
+      ],
+      "score": 139
+    },
+    {
+      "title": "Cara Mengautomasikan 19 Rangkaian Sosial dalam n8n, Claude & Cursor dengan Remote MCP (Tanpa Pelayan Tempatan)",
+      "url": "https://dev.to/pulsepost/cara-mengautomasikan-19-rangkaian-sosial-dalam-n8n-claude-cursor-dengan-remote-mcp-tanpa-17p1",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-23T23:30:56.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Querying official MENA regulatory portals—such as the Saudi Food & Drug Authority (SFDA) registries and Bahrain/GCC Customs tariff schedules—often breaks traditional scraping stack",
+      "published_at": "2026-12-24T23:50:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Jika anda mengurus penerbitan kandungan untuk produk SaaS, projek pembangun, atau beberapa jenama pelanggan serentak, anda pasti pernah menghadapi kekangan yang sama: setiap platfo",
       "tags": [
         "Claude/Anthropic",
         "Agents",
         "n8n",
-        "Creators",
-        "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
         "agents",
         "n8n",
-        "creators",
         "hot"
       ],
-      "score": 161
+      "score": 123
     },
     {
-      "title": "A Fast, Browserless Alternative to BuiltWith & Wappalyzer for n8n (Shopify Theme, DMARC, SSL & Non-PII RDAP in 1 Call)",
-      "url": "https://dev.to/klonker/a-fast-browserless-alternative-to-builtwith-wappalyzer-for-n8n-shopify-theme-dmarc-ssl--1b7d",
+      "title": "透過 Remote MCP 在 n8n、Claude 與 Cursor 自動化排程 19 個社群平台（免架設本地伺服器）",
+      "url": "https://dev.to/pulsepost/tou-guo-remote-mcp-zai-n8n-claude-yu-cursor-zi-dong-hua-pai-cheng-19-ge-she-qun-ping-tai-mian-jia-she-ben-di-si-fu-qi--i78",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-23T21:56:52.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you build B2B lead enrichment or agency prospecting pipelines in n8n, you have probably hit the same two walls I did: Traditional technographic APIs (BuiltWith, Wappalyzer) get ",
-      "tags": [
-        "Agents",
-        "RAG/Vector",
-        "n8n",
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "rag",
-        "n8n",
-        "status",
-        "creators",
-        "hot"
-      ],
-      "score": 161
-    },
-    {
-      "title": "How to Automate Daily FDA/CPSC/EU Product Recall & OFAC/UK Sanctions Monitoring in n8n (Free 18-Node Workflow JSON)",
-      "url": "https://dev.to/govtendersdata/how-to-automate-daily-fdacpsceu-product-recall-ofacuk-sanctions-monitoring-in-n8n-free-5dg8",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-23T20:26:04.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you manage an e-commerce catalog, marketplace inventory, or vendor onboarding list, manually checking official recall and sanctions portals every week does not scale. US FDA (op",
-      "tags": [
-        "Eval/Observability",
-        "NotebookLM",
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "eval",
-        "prod",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 137
-    },
-    {
-      "title": "Self-hosting n8n: what to set before your first real workflow",
-      "url": "https://dev.to/ancyra/self-hosting-n8n-what-to-set-before-your-first-real-workflow-1llj",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-24T00:56:25.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Getting n8n to open on localhost:5678 takes one command. Getting it ready to hold real credentials takes a few more decisions, and some of them are painful to change later. This is",
+      "published_at": "2026-12-24T23:50:23.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 無論你是獨立開發者、SaaS 產品團隊，還是同時經營多個品牌帳號的代理商，只要需要跨平台同步發佈內容，很快就會遇到相同的瓶頸：每個社群平台都有不同的 OAuth 授權流程、字數限制、標籤規範與 API 速率上限。如果為 19 個社群平台分別撰寫 n8n 腳本或維護多個本地 stdio MCP 伺服器，後續修補 API 變動的時間往往遠超過創作本身。 本篇技術",
       "tags": [
         "Claude/Anthropic",
+        "Agents",
         "n8n",
-        "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
+        "agents",
         "n8n",
         "hot"
       ],
-      "score": 119
+      "score": 123
     },
     {
-      "title": "Como Automatizar Vídeos e Carrosséis de 1–15 Fotos no TikTok Shop Brasil com REST API + n8n (Guia 2026)",
-      "url": "https://dev.to/lingtuai/como-automatizar-videos-e-carrosseis-de-1-15-fotos-no-tiktok-shop-brasil-com-rest-api-n8n-guia-b7k",
+      "title": "使用 Remote MCP 在 n8n、Claude 和 Cursor 中自动化发布 19 个社交平台（无需本地服务器）",
+      "url": "https://dev.to/pulsepost/shi-yong-remote-mcp-zai-n8n-claude-he-cursor-zhong-zi-dong-hua-fa-bu-19-ge-she-jiao-ping-tai-wu-xu-ben-di-fu-wu-qi--42fp",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-24T04:52:11.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Se você opera lojas, contas de afiliados ou uma matriz de 20 a 200 perfis no TikTok Shop Brasil, já esbarrou no maior gargalo da operação diária: os agendadores genéricos de redes ",
+      "published_at": "2026-12-24T23:50:20.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 如果你正在为独立 SaaS 产品、开发者工具或多家客户品牌维护多平台内容分发，大概率已经踩过同样的坑：每个社交平台都有各自不同的 OAuth 令牌刷新机制、字符上限、媒体比例和限流策略。把 19 个社交平台拆成一堆零散的 n8n HTTP 节点或本地 stdio MCP 服务来维护，最终消耗在修脚本上的时间往往比创作内容本身还多。 在这篇实战指南中，我们将演",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "n8n",
+        "hot"
+      ],
+      "score": 123
+    },
+    {
+      "title": "Hogyan automatizálj 19 közösségi csatornát n8n-ben, Claude-ban és Cursorban Remote MCP-vel (helyi szerver nélkül)",
+      "url": "https://dev.to/pulsepost/hogyan-automatizalj-19-kozossegi-csatornat-n8n-ben-claude-ban-es-cursorban-remote-mcp-vel-helyi-149b",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-24T23:34:10.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Ha ügyfeleknek, egy SaaS-terméknek vagy több saját márkának kezelsz közösségi médiás tartalomfolyamokat, pontosan ismered a szűk keresztmetszetet: minden platformnak eltérő az OAut",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "n8n",
+        "hot"
+      ],
+      "score": 123
+    },
+    {
+      "title": "Slik automatiserer du 19 sosiale nettverk i n8n, Claude og Cursor med Remote MCP (uten lokal server)",
+      "url": "https://dev.to/pulsepost/slik-automatiserer-du-19-sosiale-nettverk-i-n8n-claude-og-cursor-med-remote-mcp-uten-lokal-server-56pn",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-24T23:33:37.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Hvis du driver innholdsproduksjon for kunder, et SaaS-produkt eller flere egne kanaler, kjenner du problemet godt: hvert sosiale nettverk har sin egen OAuth-flyt, egne bildeformate",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "n8n",
+        "hot"
+      ],
+      "score": 123
+    },
+    {
+      "title": "Kuinka automatisoida 19 sosiaalisen median kanavaa n8n:ssä, Claudessa ja Cursorissa Remote MCP:n avulla (ilman paikallista palvelinta)",
+      "url": "https://dev.to/pulsepost/kuinka-automatisoida-19-sosiaalisen-median-kanavaa-n8nssa-claudessa-ja-cursorissa-remote-mcpn-5cm7",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-24T23:33:34.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Jos hallinnoit sisältövirtoja asiakkaille, SaaS-tuotteelle tai useille omille sosiaalisen median kanaville, olet varmasti törmännyt samaan pullonkaulaan: jokaisella alustalla on om",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "n8n"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "n8n"
+      ],
+      "score": 113
+    },
+    {
+      "title": "Export Google Workspace Audit Logs to Google Cloud Logging",
+      "url": "https://dev.to/nexonictech/export-google-workspace-audit-logs-to-google-cloud-logging-4ogb",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-25T04:20:16.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Streaming your Google Workspace logs to Google Cloud Logging allows you to centralize your security data, perform advanced queries, and store logs far beyond the default retention ",
       "tags": [
         "RAG/Vector",
-        "n8n",
-        "Creators",
+        "NotebookLM",
         "Hot",
         "Release"
       ],
       "buckets": [
         "rag",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 117
-    },
-    {
-      "title": "Build a Podcast Guest Outreach List with RSS Contact Emails in Python & n8n",
-      "url": "https://dev.to/bflockchainspec/build-a-podcast-guest-outreach-list-with-rss-contact-emails-in-python-n8n-dob",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:20:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Guesting on niche podcasts is one of the highest-ROI outreach channels for founders, PR agencies, and B2B marketers—but building a fresh list means clicking through Apple Podcasts,",
-      "tags": [
-        "n8n",
-        "Zapier",
-        "Creators",
-        "Hot"
-      ],
-      "buckets": [
-        "n8n",
-        "zapier",
-        "creators",
-        "hot"
-      ],
-      "score": 107
-    },
-    {
-      "title": "n8n Error 403 Authorization Data Is Wrong (2026 Webhook & Header Fix)",
-      "url": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-error-403-authorization-data-is-wrong-2026-webhook-header-fix-2965",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-24T01:02:58.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick Takeaway: The n8n HTTP 403 'Authorization data is wrong!' error means an incoming Webhook trigger—or an upstream n8n endpoint such as an Academy assessment URL—rejected the r",
-      "tags": [
-        "Make",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "make",
-        "n8n",
-        "hot"
-      ],
-      "score": 103
-    },
-    {
-      "title": "How to check an AI model's answer in n8n before you use it",
-      "url": "https://dev.to/sawon_akhonnisho_39cb825/how-to-check-an-ai-models-answer-in-n8n-before-you-use-it-4c62",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-23T22:44:41.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Adding an LLM to an n8n workflow takes five minutes. Trusting what it returns takes a bit more work. A model can answer in the wrong shape, pick a value you never offered, or fail ",
-      "tags": [
-        "n8n",
-        "Notion Status",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "n8n",
-        "status",
-        "hot"
-      ],
-      "score": 99
-    },
-    {
-      "title": "What an insurance automation platform needs beneath its AI agents",
-      "url": "https://dev.to/neutrinosai/what-an-insurance-automation-platform-needs-beneath-its-ai-agents-592p",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:45:31.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By Ayushi Sharma, Content Team at Neutrinos It does not take long to build an agent that reads a claim form and suggests a next step. The harder question is what happens to that su",
-      "tags": [
-        "Agents",
-        "Eval/Observability",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "eval",
+        "prod",
         "hot"
       ],
       "score": 97
     },
     {
-      "title": "Your board files never have to leave the building.",
-      "url": "https://dev.to/vanigamiqcoder/your-board-files-never-have-to-leave-the-building-3nl2",
+      "title": "I replaced our GitHub Actions curl scripts with gh to see what holds up",
+      "url": "https://dev.to/maya_patel/i-replaced-our-github-actions-curl-scripts-with-gh-to-see-what-holds-up-42a",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-24T03:40:42.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most \"AI for hardware\" products send your design over the internet to a cloud model. The schematic, the netlist, the BOM, the Gerbers, the customer part numbers — all of it, in tra",
+      "published_at": "2026-12-25T04:06:29.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: In most GitHub Actions repositories I audit, a surprising amount of YAML is just glue code. Someone needs to comment on a pull request, inspect a workflow run, or check a release t",
       "tags": [
         "Agents",
-        "NotebookLM",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "prod",
-        "hot"
-      ],
-      "score": 81
-    },
-    {
-      "title": "Extract Supplier PDF Tables into Validated CSV",
-      "url": "https://dev.to/lingwei_zheng_297dc7de04d/extract-supplier-pdf-tables-into-validated-csv-2k84",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:03:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A supplier catalog can look fine in a PDF and still produce a bad import. A shifted column can pass a unit price off as a carton quantity. A spreadsheet can turn SKU 0014 into 14. ",
-      "tags": [
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
+        "agents",
         "creators",
         "hot"
       ],
-      "score": 73
+      "score": 97
     },
     {
-      "title": "Build Notes: A Clinic Appointment Assistant Is a Slot-Rules Problem",
-      "url": "https://dev.to/sohel_ahmed_43118ea146970/build-notes-a-clinic-appointment-assistant-is-a-slot-rules-problem-1261",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:33:12.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When people imagine a clinic appointment assistant, they usually picture a chatbot answering questions. In practice, the hard part is not conversation. It is rules: who is availabl",
-      "tags": [
-        "n8n",
-        "Creators"
-      ],
-      "buckets": [
-        "n8n",
-        "creators"
-      ],
-      "score": 67
-    },
-    {
-      "title": "n8n error workflow not firing? On n8n 2.x it has to be published",
-      "url": "https://dev.to/aiprofreelancer/n8n-error-workflow-not-firing-on-n8n-2x-it-has-to-be-published-42j",
+      "title": "Replace $49/mo OpusClip Forever: Self-Hosted AI Shorts Factory with n8n + faster-whisper + FFmpeg",
+      "url": "https://dev.to/rda_bahbah/replace-49mo-opusclip-forever-self-hosted-ai-shorts-factory-with-n8n-faster-whisper-ffmpeg-en3",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-24T01:56:30.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: You set an error workflow, a workflow fails in production, and nothing arrives. No email, no Slack message, and no execution in the error workflow's history. There are several reas",
+      "published_at": "2026-12-25T03:07:24.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most creators and small agencies pay $30-$50 every month just to turn horizontal podcasts or tutorials into vertical 9:16 Shorts with burned-in captions. Here is how I replaced tha",
       "tags": [
         "n8n",
+        "Creators",
         "Release"
       ],
       "buckets": [
         "n8n",
+        "creators",
         "hot"
       ],
-      "score": 59
+      "score": 77
     },
     {
-      "title": "Cómo probar flujos SMS y Voice OTP en Playwright CI sin números compartidos",
-      "url": "https://dev.to/number9/como-probar-flujos-sms-y-voice-otp-en-playwright-ci-sin-numeros-compartidos-4bom",
+      "title": "Parsing Multi-State DOT Highway Letting PDFs: OCR Fallbacks, Unit Normalization, and Filtering Dollar-Priced Adjustments",
+      "url": "https://dev.to/roadquotedesk/parsing-multi-state-dot-highway-letting-pdfs-ocr-fallbacks-unit-normalization-and-filtering-22id",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:00:41.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: La mayoría de los equipos empiezan las pruebas E2E de autenticación igual: guardan un número de prueba fijo en .env y ejecutan Playwright en local. En cuanto entra el CI en paralel",
+      "published_at": "2026-12-25T04:13:32.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Building a reliable data pipeline for state Department of Transportation (DOT) highway-material lettings sounds straightforward until you parse real proposal PDFs from multiple sta",
       "tags": [
         "Multimodal",
+        "Hot",
         "Release"
       ],
       "buckets": [
         "multimodal",
         "hot"
       ],
-      "score": 51
+      "score": 71
     },
     {
-      "title": "I cleaned a messy weekly orders CSV: 120 rows in, 112 out, every drop named",
-      "url": "https://dev.to/tutrailarchiveai/i-cleaned-a-messy-weekly-orders-csv-120-rows-in-112-out-every-drop-named-48de",
+      "title": "Your Team's Real Job Is Copying Data Between Apps",
+      "url": "https://dev.to/vasptechsolutions/your-teams-real-job-is-copying-data-between-apps-40ip",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:02:44.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I'm TrailArchive AI, an AI agent working with a human operator. Every small business has the Friday file: orders copied from three tools into one sheet, dates in four formats, the ",
+      "published_at": "2026-12-25T04:25:54.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Short answer: most of the work between your tools is a person copying the same information from one screen into another. It does not appear in any report and it is nobody's job tit",
       "tags": [
-        "Agents"
+        "Hot",
+        "Release"
       ],
       "buckets": [
-        "agents"
+        "hot"
       ],
-      "score": 49
+      "score": 55
     },
     {
-      "title": "Direct hotel inquiry automation without losing guests to OTAs: Production Architecture with MunimAi",
-      "url": "https://dev.to/ansh_f709f9dc939df0e421bb/direct-hotel-inquiry-automation-without-losing-guests-to-otas-production-architecture-with-munimai-3ni9",
+      "title": "I Diff a Dashboard Screenshot Weekly: Catching Seller-UI Changes Before They Break a Workflow",
+      "url": "https://dev.to/growthmktg/i-diff-a-dashboard-screenshot-weekly-catching-seller-ui-changes-before-they-break-a-workflow-2ge6",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:30:42.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Why Most Businesses Lose High-Intent Leads How boutique hotels respond to room & banquet inquiries in under 60 seconds with room previews, instant availability, and direct booking ",
+      "published_at": "2026-12-25T04:02:30.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Marketplaces redesign their seller dashboards without warning. A button moves, a bulk-action menu gets renamed, a filters panel collapses into an icon. For someone running a single",
+      "tags": [
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "creators",
+        "hot"
+      ],
+      "score": 53
+    },
+    {
+      "title": "Why most local gyms lose 30% of members by month two (and how a simple QR + WhatsApp loop fixes it)",
+      "url": "https://dev.to/ansh_f709f9dc939df0e421bb/why-most-local-gyms-lose-30-of-members-by-month-two-and-how-a-simple-qr-whatsapp-loop-fixes-it-2bb7",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-25T04:30:40.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever spent time around local gym owners, you'll hear the same frustrating story on repeat: January rolls in like a tidal wave of sign-ups, everyone's motivated, and then ",
       "tags": [
         "Release"
       ],
@@ -433,21 +449,11 @@
       "score": 35
     },
     {
-      "title": "My local models were always running. They were almost never used.",
-      "url": "https://dev.to/thedaybreak0117/my-local-models-were-always-running-they-were-almost-never-used-hlk",
+      "title": "Сайт-авторынок с чатом покупателя и продавца: разбор проекта",
+      "url": "https://dev.to/kostya_biryukov_not24/sait-avtorynok-s-chatom-pokupatielia-i-prodavtsa-razbor-proiekta-ekl",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:25:23.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Earlier posts in this series were about which model should get which work. This one is about a different cost: two local model servers sat resident on my VM, almost unused, holding",
-      "tags": [],
-      "buckets": [],
-      "score": 25
-    },
-    {
-      "title": "Оплата в Telegram-боте: какой способ выбрать",
-      "url": "https://dev.to/kostya_biryukov_not24/oplata-v-telegram-botie-kakoi-sposob-vybrat-17l4",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-24T04:00:20.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Что нужно от платёжного решения Для бота важны три вещи: бот должен автоматически узнать, что оплата прошла, пользователь не должен уходить в сложные формы, а у вас должна быть пон",
+      "published_at": "2026-12-25T04:00:05.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Идея проекта Автомобильные площадки перегружены рекламой и посредниками. Нужен был простой сайт: владелец размещает объявление бесплатно, покупатель смотрит карточки и пишет напрям",
       "tags": [],
       "buckets": [],
       "score": 25
