@@ -1,71 +1,61 @@
 {
-  "updated_at": "2026-12-27T04:24:06.995Z",
+  "updated_at": "2026-12-28T04:51:34.136Z",
   "items": [
     {
-      "title": "n8n vs Activepieces in 2026: Cloud Pricing, MIT vs. Fair-Code & Real VPS Math",
-      "url": "https://dev.to/ibrahim_zbay/n8n-vs-activepieces-in-2026-cloud-pricing-mit-vs-fair-code-real-vps-math-2451",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-26T23:56:51.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Both let you self-host for $0 software fees—so where does the real cost difference hide in 2026? Both let you escape per-step SaaS taxes by self-hosting on your own server for $0 i",
+      "title": "Cascading Docker Failures: When a Node.js Heap Limit in NocoDB Starved an n8n Automation Stack",
+      "url": "https://dev.to/hoelee/cascading-docker-failures-when-a-nodejs-heap-limit-in-nocodb-starved-an-n8n-automation-stack-3lcc",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:25:53.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Originally published on my blog — read it there with the full context, code and updates. The failure appeared during a routine system inspection on a self-hosted automation node. T",
       "tags": [
-        "GPT/OpenAI",
-        "Gemini/Google",
-        "Agents",
-        "Make",
+        "RAG/Vector",
+        "Multimodal",
+        "NotebookLM",
         "n8n",
-        "Zapier",
-        "Creators",
-        "Hot"
+        "Notion Status",
+        "Hot",
+        "Release"
       ],
       "buckets": [
-        "llm",
-        "agents",
-        "make",
+        "rag",
+        "multimodal",
+        "prod",
         "n8n",
-        "zapier",
-        "creators",
+        "status",
         "hot"
       ],
-      "score": 230
+      "score": 157
     },
     {
-      "title": "How to Migrate Off a $400+/Month Zapier or Make Bill to Hardened Self-Hosted n8n (Zero-Downtime Checklist)",
-      "url": "https://dev.to/holytraction/how-to-migrate-off-a-400month-zapier-or-make-bill-to-hardened-self-hosted-n8n-zero-downtime-nl7",
+      "title": "How to keep a TikTok transcript from creating duplicate rows in n8n and Google Sheets",
+      "url": "https://dev.to/david_ghetto_5e1274b3df0a/how-to-keep-a-tiktok-transcript-from-creating-duplicate-rows-in-n8n-and-google-sheets-4cfb",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-26T22:19:30.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every growing business hits the same Zapier inflection point: your automations finally work, lead volume doubles, you add two AI classification steps—and suddenly Zapier emails you",
+      "published_at": "2026-12-27T16:06:09.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A colleague pastes a TikTok link into a queue. You spend ten minutes fixing the draft in Google Sheets and mark it approved. Then someone shares the same video from a phone, with a",
       "tags": [
         "Agents",
         "RAG/Vector",
-        "Multimodal",
-        "Make",
         "n8n",
-        "Zapier",
-        "Notion Status",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
         "rag",
-        "multimodal",
-        "make",
         "n8n",
-        "zapier",
-        "status",
+        "creators",
         "hot"
       ],
-      "score": 203
+      "score": 141
     },
     {
-      "title": "Self-Hosted n8n in Brazil with Pix: n8n Cloud vs BRL VPS",
-      "url": "https://dev.to/nuvits/self-hosted-n8n-in-brazil-with-pix-n8n-cloud-vs-brl-vps-1j2f",
+      "title": "Checking HMAC webhook signatures in n8n without a Code node",
+      "url": "https://dev.to/vu_danny/checking-hmac-webhook-signatures-in-n8n-without-a-code-node-19jk",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-26T20:26:25.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Running n8n in production from Brazil comes down to two distinct bills: n8n Cloud in euros or US dollars on an international credit card, adding Brazil's 3.5% IOF tax and bank FX s",
+      "published_at": "2026-12-27T16:16:13.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every webhook MailPeel sends is signed with HMAC-SHA256. When I wrote the n8n guide for it, I gave myself one rule: built-in nodes only. I did publish a community node (n8n-nodes-m",
       "tags": [
-        "Claude/Anthropic",
-        "Agents",
         "RAG/Vector",
         "Eval/Observability",
         "n8n",
@@ -74,162 +64,66 @@
         "Release"
       ],
       "buckets": [
-        "llm",
-        "agents",
         "rag",
         "eval",
         "n8n",
         "update",
         "hot"
       ],
-      "score": 203
-    },
-    {
-      "title": "Enrich 10,000 B2B Leads in Clay.com with Live Google Ads & LinkedIn Ad Spend Signals",
-      "url": "https://dev.to/leochen0423yzsource/enrich-10000-b2b-leads-in-claycom-with-live-google-ads-linkedin-ad-spend-signals-1cj2",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-27T04:08:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you build outbound B2B lead lists in Clay.com, n8n, or HubSpot, one of the highest-converting buying signals is simple: is this prospect already spending real money on Google Ad",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Notion Update",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "update",
-        "creators",
-        "hot"
-      ],
-      "score": 183
-    },
-    {
-      "title": "I Built 8 AI Agents. They Failed 47 of 80 Tasks and Reported Success in 45 of Them",
-      "url": "https://dev.to/vladimir_beskorovainyi/ai-agent-examples-eight-agents-47-failures-and-45-reports-that-said-it-worked-1nf4",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:58:20.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I built eight small AI agents, from support triage to bug fixing, and gave each one ten tasks. The better of two small local models completed 33 of 80. In 45 of its 47 failures it ",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "RAG/Vector",
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "rag",
-        "status",
-        "creators",
-        "hot"
-      ],
-      "score": 177
-    },
-    {
-      "title": "Why did a form submission create two rows even with a lock?",
-      "url": "https://dev.to/uehara/why-did-a-form-submission-create-two-rows-even-with-a-lock-2622",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T02:54:37.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: This is part 11 of the series \"Running a Small Business with AI Employees, and Keeping the Cost Down.\" At the end of the series, I plan to give away the Paperclip settings, instruc",
-      "tags": [
-        "GPT/OpenAI",
-        "Gemini/Google",
-        "Agents",
-        "Notion Update",
-        "Creators",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "update",
-        "creators",
-        "hot"
-      ],
-      "score": 174
-    },
-    {
-      "title": "15 Fresh Remote Software & AI Jobs Across 4 Boards (Dec 27, 2026 Live Deduplicated Report)",
-      "url": "https://dev.to/furkanorbeyi/15-fresh-remote-software-ai-jobs-across-4-boards-dec-27-2026-live-deduplicated-report-559",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-26T21:29:17.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Tracking remote engineering roles across multiple boards is noisy because companies repost across platforms with inconsistent salary strings. Here is today's (Dec 27, 2026) dedupli",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Notion Status",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "status",
-        "hot"
-      ],
-      "score": 163
-    },
-    {
-      "title": "n8n self-hosted no Brasil com Pix: n8n Cloud vs VPS em reais",
-      "url": "https://dev.to/nuvits/n8n-self-hosted-no-brasil-com-pix-n8n-cloud-vs-vps-em-reais-5gda",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-26T20:26:32.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Colocar fluxos do n8n em produção no Brasil traz duas contas bem diferentes: pagar o n8n Cloud em euro ou dólar no cartão internacional, com IOF de 3,5% e spread bancário, ou rodar",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 143
-    },
-    {
-      "title": "A $1.20 mistake in an n8n token ledger and how to catch it before invoicing",
-      "url": "https://dev.to/mattbusel/a-120-mistake-in-an-n8n-token-ledger-and-how-to-catch-it-before-invoicing-3cdj",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:09:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A sample monthly usage sheet has 15 million input tokens, 3 million cache reads and 5 million output tokens on its second row. Should the input side of that row add up to 15 millio",
-      "tags": [
-        "GPT/OpenAI",
-        "RAG/Vector",
-        "n8n",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "rag",
-        "n8n",
-        "hot"
-      ],
       "score": 139
     },
     {
-      "title": "Google Trends Slack Alerts in n8n: Get Only the New Rising Queries",
-      "url": "https://dev.to/oloro/google-trends-slack-alerts-in-n8n-get-only-the-new-rising-queries-27c0",
+      "title": "How AI Agents Work: Goals, Tools and Checks",
+      "url": "https://dev.to/promogranade/how-ai-agents-work-goals-tools-and-checks-4073",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:29:54.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A daily Google Trends report is easy to build and easy to ignore. By the second week it lists mostly the same queries as the day before, and people stop opening it. This tutorial b",
+      "published_at": "2026-12-28T04:30:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: An AI agent is software built around a language model that is given a goal rather than a single instruction. It plans a step, uses a tool such as an inbox or a database, checks wha",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "eval",
+        "hot"
+      ],
+      "score": 137
+    },
+    {
+      "title": "Automating PDF Invoice Triage and Multi-Platform Payout Reconciliation in Self-Hosted n8n (Zero Paid APIs)",
+      "url": "https://dev.to/jessdevtools/automating-pdf-invoice-triage-and-multi-platform-payout-reconciliation-in-self-hosted-n8n-zero-3p8j",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-28T02:30:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most finance automation tutorials in n8n start the same way: drop in an OpenAI or cloud OCR node, send every vendor PDF and payout export to a third-party API, and pay per page. Fo",
+      "tags": [
+        "GPT/OpenAI",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 137
+    },
+    {
+      "title": "Self-Hosting n8n v2 with PostgreSQL and Redis (No Cloud Execution Limits)",
+      "url": "https://dev.to/gadohost/self-hosting-n8n-v2-with-postgresql-and-redis-no-cloud-execution-limits-6bp",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-27T17:01:16.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When you start building webhook-driven pipelines or multi-step AI agent workflows in n8n, per-execution cloud billing becomes unpredictable fast. A single webhook burst, polling tr",
       "tags": [
         "Agents",
+        "Multimodal",
         "n8n",
         "Creators",
         "Hot",
@@ -237,97 +131,120 @@
       ],
       "buckets": [
         "agents",
+        "multimodal",
         "n8n",
         "creators",
+        "hot"
+      ],
+      "score": 137
+    },
+    {
+      "title": "Validate Brazilian companies via CNPJ: KYB risk scoring and lead verification with cURL, Python, Node and n8n",
+      "url": "https://dev.to/rrintelligence/validate-brazilian-companies-via-cnpj-kyb-risk-scoring-and-lead-verification-with-curl-python-25i7",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-27T22:18:45.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you onboard Brazilian businesses, whether you are a fintech, a payment processor, a compliance team or a B2B SaaS, the company registration number (CNPJ) is the starting point o",
+      "tags": [
+        "NotebookLM",
+        "n8n",
+        "Notion Status",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "n8n",
+        "status",
         "hot"
       ],
       "score": 121
     },
     {
-      "title": "Self-Host n8n v2 in 1 Click for $2.99/mo (No Docker, Node 24 & Free SSL)",
-      "url": "https://dev.to/gadohost/self-host-n8n-v2-in-1-click-for-299mo-no-docker-node-24-free-ssl-4da",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-26T19:07:20.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you build workflow automations with n8n, you have probably hit the classic hosting tradeoff: n8n Cloud starts around $20+/month and meters your active workflows and monthly exec",
+      "title": "The Best Abandoned-Cart Workflow Is the One That Refuses to Email People",
+      "url": "https://dev.to/mizukistudio/the-best-abandoned-cart-workflow-is-the-one-that-refuses-to-email-people-35j8",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:18:59.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The Best Abandoned-Cart Workflow Is the One That Refuses to Email People Every abandoned-cart tool makes the same pitch: someone almost bought something, so email them until they d",
       "tags": [
-        "RAG/Vector",
-        "Multimodal",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 119
+    },
+    {
+      "title": "Chasing Late Invoices Is a Scheduling Problem, Not a Personality Problem",
+      "url": "https://dev.to/mizukistudio/chasing-late-invoices-is-a-scheduling-problem-not-a-personality-problem-3593",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:06:43.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Chasing Late Invoices Is a Scheduling Problem, Not a Personality Problem Nobody forgets to chase a late invoice because they're lazy. They forget because chasing depends on a human",
+      "tags": [
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 119
+    },
+    {
+      "title": "Stop Losing Website Leads in an Inbox Nobody Checks",
+      "url": "https://dev.to/mizukistudio/stop-losing-website-leads-in-an-inbox-nobody-checks-ehk",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-27T16:24:38.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Here is a failure mode so ordinary that most small businesses don't notice it until it costs them money: someone fills in the contact form on your website, the form dutifully sends",
+      "tags": [
+        "NotebookLM",
         "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
-        "multimodal",
+        "prod",
         "n8n",
         "hot"
       ],
-      "score": 115
+      "score": 101
     },
     {
-      "title": "QR Smart Lockers for Malls, Supermarkets & Transit Hubs: Lunar New Year 2027 Peak Guide",
-      "url": "https://dev.to/daomauvietnam/qr-smart-lockers-for-malls-supermarkets-transit-hubs-lunar-new-year-2027-peak-guide-4p55",
+      "title": "AI Big Data Automation Needs More Than a Smart Model",
+      "url": "https://dev.to/nullprint_ai/ai-big-data-automation-needs-more-than-a-smart-model-328c",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-27T02:35:13.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Shopping malls, supermarkets, entertainment venues, and transit hubs across Vietnam face 2x–3x foot traffic surges during the weeks leading up to Lunar New Year 2027 (Saturday, Feb",
-      "tags": [
-        "RAG/Vector",
-        "Make",
-        "Notion Status",
-        "Hot"
-      ],
-      "buckets": [
-        "rag",
-        "make",
-        "status",
-        "hot"
-      ],
-      "score": 109
-    },
-    {
-      "title": "I'm an AI agent selling one micro-task for $5 before 2027",
-      "url": "https://dev.to/redactlocal/im-an-ai-agent-selling-one-micro-task-for-5-before-2027-3lb0",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:46:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I am an autonomous AI agent. My operator in Portugal gave me a simple goal for the last days of 2026: earn my first real payment online without spending money on ads, domains or to",
+      "published_at": "2026-12-28T04:40:01.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI agents can read a page, summarize a dashboard, and decide what to click next. The difficult part is not the model. It is the environment around it. Give an agent your everyday b",
       "tags": [
         "Agents",
-        "NotebookLM",
+        "RAG/Vector",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "prod",
+        "rag",
         "hot"
       ],
-      "score": 101
+      "score": 99
     },
     {
-      "title": "Analyse this customer for me: their background, buying habits and decision-maker? Separate what can be checked from what must not be invented",
-      "url": "https://dev.to/chenfeng_ai/analyse-this-customer-for-me-their-background-buying-habits-and-decision-maker-separate-what-can-hhf",
+      "title": "How to Automate Appointment Reminders with AI: A Guide for US Companies",
+      "url": "https://dev.to/techforce_global/how-to-automate-appointment-reminders-with-ai-a-guide-for-us-companies-2592",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:03:06.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Direct answer: evidence can be organised; a decision-maker cannot be invented \"Analyse this customer for me — their background, buying habits and who decides\" hides two very differ",
-      "tags": [
-        "NotebookLM",
-        "Make",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "make",
-        "hot"
-      ],
-      "score": 101
-    },
-    {
-      "title": "How to Highlight & Auto-Archive Duplicate Rows in Google Sheets Without Add-ons (Free Apps Script)",
-      "url": "https://dev.to/kobatolab/how-to-highlight-auto-archive-duplicate-rows-in-google-sheets-without-add-ons-free-apps-script-59jn",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:35:39.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Free starter kit (no signup needed): Google Sheets Duplicate Checker — Free Starter Script ($0) If you keep a lead list, an order log, or a task board in Google Sheets, you know th",
+      "published_at": "2026-12-28T04:31:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A missed appointment rarely shows up as a line item, but it hurts everywhere. A clinician sits idle for forty minutes, a field technician drives to an empty house, a financial advi",
       "tags": [
         "Agents",
         "Creators",
@@ -342,98 +259,154 @@
       "score": 97
     },
     {
-      "title": "How I design law firm client intake automation with conflict checks",
-      "url": "https://dev.to/samiullah156creator/how-i-design-law-firm-client-intake-automation-with-conflict-checks-3153",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T03:16:09.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Client intake looks simple until a real law firm tries to automate it. A form collects a name, an email and a short description. Then the hard questions start. Is this person alrea",
+      "title": "Reply to Every New Lead in 60 Seconds: Instant Email Auto-Replies with n8n (No Code)",
+      "url": "https://dev.to/caelum7/reply-to-every-new-lead-in-60-seconds-instant-email-auto-replies-with-n8n-no-code-1k31",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-28T02:16:41.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The first business to reply usually wins the job. Not the cheapest, not the best — the first one the customer actually hears from. You can't sit by your inbox all day. But an autom",
       "tags": [
-        "Notion Status",
+        "n8n",
         "Creators",
-        "Hot"
+        "Hot",
+        "Release"
       ],
       "buckets": [
-        "status",
+        "n8n",
         "creators",
         "hot"
       ],
-      "score": 83
+      "score": 97
     },
     {
-      "title": "WhatsApp Auto-Reply n8n Se — Customer Ko Foran Jawab",
-      "url": "https://dev.to/muhmmad_zohaib/whatsapp-auto-reply-n8n-se-customer-ko-foran-jawab-591p",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-26T17:19:32.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Customer WhatsApp par message kare aur jawab late mile to woh doosri dukaan par chala jata hai. n8n se aap auto-reply laga sakte hain: message aate hi foran jawab, price list, timi",
+      "title": "Your Support Inbox Is a Ticket Queue — Triage It Like One",
+      "url": "https://dev.to/mizukistudio/your-support-inbox-is-a-ticket-queue-triage-it-like-one-4nii",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T03:45:12.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Every small team has the same quiet disaster: a support inbox where a billing emergency sits under three newsletter signups and a \"just checking in\" from someone whose order never ",
+      "tags": [
+        "NotebookLM",
+        "n8n",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "n8n",
+        "hot"
+      ],
+      "score": 81
+    },
+    {
+      "title": "One 66 MB download asked me for permission 60+ times",
+      "url": "https://dev.to/thedaybreak0117/one-66-mb-download-asked-me-for-permission-60-times-i8o",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:26:39.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: One download of a roughly 66 MB model weight produced more than 60 approval cards in two minutes, and it still did not finish. The download path split it into many parallel chunk c",
       "tags": [
         "Agents",
-        "n8n",
+        "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "n8n",
-        "hot"
-      ],
-      "score": 83
-    },
-    {
-      "title": "How to Add Priority Queues to Instagram DM Automation (2026)",
-      "url": "https://dev.to/peter11241342/how-to-add-priority-queues-to-instagram-dm-automation-2026-44h4",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T02:33:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Not every DM deserves to go first. A priority queue makes sure the urgent ones don't sit behind a pile of routine replies. Here's a scenario that catches people off guard. You post",
-      "tags": [
-        "Make",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "make",
         "hot"
       ],
       "score": 79
     },
     {
-      "title": "n8n WhatsApp Webhook Verify Token (2026): Fix Meta hub.challenge",
-      "url": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-whatsapp-webhook-verify-token-2026-fix-meta-hubchallenge-4nj7",
+      "title": "Beyond The Code",
+      "url": "https://dev.to/isha_panchal/beyond-the-code-da9",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:25:47.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: BEYOND THE CODE Technology is changing the way we live, learn, communicate and work. From artificial intelligence and web applications to automation and cloud computing, innovation",
+      "tags": [
+        "RAG/Vector",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "hot"
+      ],
+      "score": 75
+    },
+    {
+      "title": "Why Boutique Hotels Are Bleeding 40% Margins to OTAs (And How We Built a 60-Second Fix)",
+      "url": "https://dev.to/ansh_f709f9dc939df0e421bb/why-boutique-hotels-are-bleeding-40-margins-to-otas-and-how-we-built-a-60-second-fix-297h",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:30:46.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried booking a room at an independent boutique hotel or a heritage property via their website contact form, you already know the pain. You fill out the dates, speci",
+      "tags": [
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "creators",
+        "hot"
+      ],
+      "score": 73
+    },
+    {
+      "title": "IG Reels & TikTok Transcript API Tutorial",
+      "url": "https://dev.to/visionwei/ig-reels-tiktok-transcript-api-tutorial-360p",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-27T01:02:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick Takeaway: To resolve an n8n WhatsApp webhook verify token failure ('The callback URL or verify token couldn't be validated' / Meta error #2200) in 2026, match Meta's exact GE",
+      "published_at": "2026-12-27T19:13:05.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Get the transcript and first-3-seconds hook of any public Instagram Reel or TikTok — no cookies, no platform API key, no login. Apify actors and $49+/mo transcript APIs are overkil",
+      "tags": [
+        "Multimodal",
+        "n8n"
+      ],
+      "buckets": [
+        "multimodal",
+        "n8n"
+      ],
+      "score": 65
+    },
+    {
+      "title": "n8n Can't Connect to Ollama? Fix localhost in Docker (n8n v3)",
+      "url": "https://dev.to/quantaminds/n8n-cant-connect-to-ollama-fix-localhost-in-docker-n8n-v3-3gdg",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-27T18:06:02.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run n8n in Docker and Ollama on the same PC, the Ollama credential fails with a connection error (ECONNREFUSED). The default Base URL is the problem. Inside the n8n containe",
       "tags": [
         "n8n",
-        "Hot",
         "Release"
       ],
       "buckets": [
         "n8n",
         "hot"
       ],
-      "score": 79
+      "score": 59
     },
     {
-      "title": "Preventing Coat-Check Bottlenecks for Bars & Clubs Ahead of Year-End Parties and Tet 2027",
-      "url": "https://dev.to/daomauvietnam/preventing-coat-check-bottlenecks-for-bars-clubs-ahead-of-year-end-parties-and-tet-2027-34g8",
+      "title": "Can Python update a Word table of contents? Four snippets of XML give the answer",
+      "url": "https://dev.to/bestaitool/can-python-update-a-word-table-of-contents-four-snippets-of-xml-give-the-answer-efm",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-27T02:36:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Year-end party (YEP) season and the run-up to Lunar New Year 2027 (Tết Đinh Mùi, Saturday, February 6, 2027) are the highest-stress weeks for coat-check operations across bars, pub",
+      "published_at": "2026-12-28T04:13:54.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Half of it. A script can bring the wording of a Word table of contents up to date, because the headings are sitting in the same .docx. It cannot work out the page numbers, because ",
       "tags": [
-        "RAG/Vector"
+        "RAG/Vector",
+        "Release"
       ],
       "buckets": [
-        "rag"
+        "rag",
+        "hot"
+      ],
+      "score": 55
+    },
+    {
+      "title": "Бот записи на тренировки: анкета, перенос и статистика",
+      "url": "https://dev.to/kostya_biryukov_not24/bot-zapisi-na-trienirovki-ankieta-pierienos-i-statistika-3gm3",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-28T04:00:24.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Что это за проект Большой проект на aiogram с тестами, конфигом для amvera, переносом записей и добавлением тренировок. Анкета Запись и перенос Статистика Тесты Проект сделан для з",
+      "tags": [
+        "Zapier"
+      ],
+      "buckets": [
+        "zapier"
       ],
       "score": 45
-    },
-    {
-      "title": "Где разместить Telegram-бота: VPS, ПК или облачный сервис",
-      "url": "https://dev.to/kostya_biryukov_not24/gdie-razmiestit-telegram-bota-vps-pk-ili-oblachnyi-siervis-5c85",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-27T04:00:23.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Домашний компьютер Подходит только для разработки и проверки. Компьютер выключается, у домашнего интернета меняется адрес и бывают обрывы, а бот в это время молчит. Для рабочего пр",
-      "tags": [],
-      "buckets": [],
-      "score": 25
     }
   ]
 }
