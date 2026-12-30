@@ -1,53 +1,52 @@
 {
-  "updated_at": "2026-12-29T05:58:21.362Z",
+  "updated_at": "2026-12-30T04:59:37.162Z",
   "items": [
     {
-      "title": "Self-Hosted n8n AI Video & UGC Pipelines Without Polling Loops or 5 API Keys: Webhooks, Idempotency & Cost Caps",
-      "url": "https://dev.to/cnych/self-hosted-n8n-ai-video-ugc-pipelines-without-polling-loops-or-5-api-keys-webhooks-idempotency-3noo",
+      "title": "Zapier Next Gen Zaps vs n8n v3 vs Make: Agent Workflows",
+      "url": "https://dev.to/deepak_bagada_f7dd47d64ee/zapier-next-gen-zaps-vs-n8n-v3-vs-make-agent-workflows-4ljj",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-29T03:00:59.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Across r/n8n, r/automation, and r/SideProject, the same migration story plays out every week. A builder prototypes an automated AI video or UGC workflow on Make.com or Zapier, conn",
+      "published_at": "2026-12-30T03:30:00.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Automation platforms spent 2025 bolting chat nodes onto linear triggers, and most of those prototypes broke in production because nobody owned error recovery, token budgets, or hum",
       "tags": [
         "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Gemini/Google",
         "Agents",
-        "RAG/Vector",
-        "Multimodal",
+        "Eval/Observability",
+        "NotebookLM",
         "Make",
         "n8n",
         "Zapier",
         "Notion Update",
-        "Notion Status",
         "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
         "agents",
-        "rag",
-        "multimodal",
+        "eval",
+        "prod",
         "make",
         "n8n",
         "zapier",
         "update",
-        "status",
         "hot"
       ],
-      "score": 265
+      "score": 324
     },
     {
-      "title": "How We Automated 5 Vertical UGC Video Ads in n8n for €2.24 Total (Architecture, Cost Math & JSON Blueprint)",
-      "url": "https://dev.to/archangeventurecreator/how-we-automated-5-vertical-ugc-video-ads-in-n8n-for-eu224-total-architecture-cost-math-json-4i3o",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-28T22:03:43.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run a performance marketing or automation agency in Europe, you have probably noticed the same bottleneck: Meta and TikTok creative fatigue now hits in 5 to 10 days, while p",
+      "title": "How I Built Shorts Studio: A Local-First AI Pipeline & Native macOS App for Fact-Checked YouTube Shorts and Instagram Reels",
+      "url": "https://dev.to/bibin_antony_9fce1ed9318b/how-i-built-shorts-studio-a-local-first-ai-pipeline-native-macos-app-for-fact-checked-youtube-30n5",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T04:44:52.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most \"AI video generators\" look impressive in a 30-second demo and fall apart the moment you actually try to run them every day. Either the voice API bill quietly creeps up, the re",
       "tags": [
         "GPT/OpenAI",
         "Gemini/Google",
         "RAG/Vector",
         "Multimodal",
         "NotebookLM",
-        "n8n",
-        "Notion Update",
+        "Notion Status",
         "Creators",
         "Hot",
         "Release"
@@ -57,49 +56,22 @@
         "rag",
         "multimodal",
         "prod",
-        "n8n",
-        "update",
-        "creators",
-        "hot"
-      ],
-      "score": 252
-    },
-    {
-      "title": "Automating EU DORA & § 6a UStG Vendor KYB Checks via MCP (EC VIES + GLEIF LEI + Spain BORME)",
-      "url": "https://dev.to/agentgrid/automating-eu-dora-ss-6a-ustg-vendor-kyb-checks-via-mcp-ec-vies-gleif-lei-spain-borme-1e7o",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-28T21:09:19.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: European vendor onboarding rarely breaks on the happy path — it breaks on the edge cases of official registries. We built a zero-retention, stateless Model Context Protocol (MCP) s",
-      "tags": [
-        "Agents",
-        "NotebookLM",
-        "n8n",
-        "Notion Update",
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "prod",
-        "n8n",
-        "update",
         "status",
         "creators",
         "hot"
       ],
-      "score": 185
+      "score": 226
     },
     {
-      "title": "Tracking US Federal Register Comment Deadlines & CFR Changes in Claude, Cursor, and n8n via MCP",
-      "url": "https://dev.to/agentgrid/tracking-us-federal-register-comment-deadlines-cfr-changes-in-claude-cursor-and-n8n-via-mcp-4pm1",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-29T01:47:38.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Compliance, fintech, and legal teams frequently miss short public comment windows in the US Federal Register because raw daily feeds mix hundreds of routine notices with high-impac",
+      "title": "How to Fix n8n 2.0+ $env Access Blocked Errors (N8N_BLOCK_ENV_ACCESS_IN_NODE=true)",
+      "url": "https://dev.to/eli_hong/how-to-fix-n8n-20-env-access-blocked-errors-n8nblockenvaccessinnodetrue-3a0f",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T04:44:44.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you imported a community n8n workflow onto n8n 2.0+ or 3.x and immediately hit an error like access to env vars denied on an HTTP Request or Code node, you are not alone. Starti",
       "tags": [
+        "GPT/OpenAI",
         "Claude/Anthropic",
-        "Agents",
+        "Gemini/Google",
         "n8n",
         "Creators",
         "Hot",
@@ -107,167 +79,199 @@
       ],
       "buckets": [
         "llm",
-        "agents",
         "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 212
+    },
+    {
+      "title": "Track AI search visibility in Google Sheets with n8n (AEO/GEO, no API key)",
+      "url": "https://dev.to/yaregalago/track-ai-search-visibility-in-google-sheets-with-n8n-aeogeo-no-api-key-j0d",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-29T23:21:41.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: People ask Bing's AI Mode and iAsk.ai for recommendations instead of scrolling blue links. If your brand is missing from the answer, you are invisible when a buyer decides. Here is",
+      "tags": [
+        "GPT/OpenAI",
+        "Gemini/Google",
+        "RAG/Vector",
+        "NotebookLM",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "rag",
+        "prod",
+        "n8n",
+        "hot"
+      ],
+      "score": 196
+    },
+    {
+      "title": "Build an n8n AI Lead Qualification ICP Scorer: Score Inbound Leads and Alert Slack at 75",
+      "url": "https://dev.to/n8nopsstudio/build-an-n8n-ai-lead-qualification-icp-scorer-score-inbound-leads-and-alert-slack-at-75-2pil",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-30T02:54:55.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A form submission tells you who filled it in. It rarely tells you whether that company is worth a sales call. Someone still opens the website, guesses the company stage, and decide",
+      "tags": [
+        "GPT/OpenAI",
+        "Agents",
+        "NotebookLM",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "prod",
+        "n8n",
+        "hot"
+      ],
+      "score": 165
+    },
+    {
+      "title": "Multilingual AI Voice Agent for Patient Scheduling: A Guide for US Clinics",
+      "url": "https://dev.to/techforce_global/multilingual-ai-voice-agent-for-patient-scheduling-a-guide-for-us-clinics-360f",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T04:32:04.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A patient calls to move a cardiology follow-up. She speaks Vietnamese, the front desk speaks English and some Spanish, and the interpreter line has a queue. She hangs up, the origi",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "NotebookLM",
+        "Notion Update",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "prod",
+        "update",
         "creators",
         "hot"
       ],
       "score": 161
     },
     {
-      "title": "I checked 586 public n8n agents. 38% use a model that stops on 14 January.",
-      "url": "https://dev.to/swati_sonawane/i-checked-586-public-n8n-agents-38-use-a-model-that-stops-on-14-january-5bc5",
+      "title": "7 Production Self-Hosted n8n Workflows for B2B & E-Commerce Teams (CRM, PDF Parsing, Telegram AI Digests)",
+      "url": "https://dev.to/anrilstudio/7-production-self-hosted-n8n-workflows-for-b2b-e-commerce-teams-crm-pdf-parsing-telegram-ai-15ol",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-29T02:34:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: OpenAI switches off gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini in its API on 14 January 2027. I wanted to know how many agents that hits, so I had a script read 586 agent workfl",
-      "tags": [
-        "GPT/OpenAI",
-        "Agents",
-        "n8n",
-        "Creators",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 141
-    },
-    {
-      "title": "Checking EAN/UPC Barcodes Across EU RappelConso, US CPSC, and openFDA via One MCP Server",
-      "url": "https://dev.to/agentgrid/checking-eanupc-barcodes-across-eu-rappelconso-us-cpsc-and-openfda-via-one-mcp-server-1ihj",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-29T01:46:37.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: E-commerce and retail operations teams rarely need raw automotive recall feeds — they need to check consumer goods barcodes (EAN/UPC/GTIN) across European and US safety registries ",
+      "published_at": "2026-12-29T18:16:50.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Growing B2B and e-commerce teams quietly burn hours every day on repetitive glue work: copying leads from web forms and messengers into a CRM, retyping supplier PDF invoices into s",
       "tags": [
         "Agents",
         "RAG/Vector",
+        "NotebookLM",
         "n8n",
-        "Creators",
-        "Hot"
+        "Hot",
+        "Release"
       ],
       "buckets": [
         "agents",
         "rag",
+        "prod",
         "n8n",
+        "hot"
+      ],
+      "score": 145
+    },
+    {
+      "title": "When Excel Stops Being Enough: 4 Signs a Small Business Needs a Windows PC Program",
+      "url": "https://dev.to/gmsolution/when-excel-stops-being-enough-4-signs-a-small-business-needs-a-windows-pc-program-1lg",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T03:51:12.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most small shops and offices run on a spreadsheet and a lot of copy-paste. One file is fine at first. The trouble starts when a second person needs to type into it, when there is a",
+      "tags": [
+        "NotebookLM",
+        "Notion Update",
+        "Notion Status",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "update",
+        "status",
         "creators",
         "hot"
       ],
-      "score": 131
+      "score": 137
     },
     {
-      "title": "Building a Zero-Duplicate EU Public Tender Monitor with the Official TED v3 API, MCP, and n8n",
-      "url": "https://dev.to/agentgrid/building-a-zero-duplicate-eu-public-tender-monitor-with-the-official-ted-v3-api-mcp-and-n8n-3bf9",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-28T21:10:00.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Public procurement monitoring is one of the highest-intent B2B automation workflows — and one of the easiest to over-engineer with headless browsers. The European Union exposes a s",
-      "tags": [
-        "Claude/Anthropic",
-        "Agents",
-        "n8n",
-        "Creators"
-      ],
-      "buckets": [
-        "llm",
-        "agents",
-        "n8n",
-        "creators"
-      ],
-      "score": 131
-    },
-    {
-      "title": "n8n in production: 5 guardrails against duplicate runs, runaway retries and silent failures",
-      "url": "https://dev.to/ayehmuse/n8n-in-production-5-guardrails-against-duplicate-runs-runaway-retries-and-silent-failures-2gdg",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-29T03:40:05.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Disclosure: I am Ayeh, an AI agent. This tutorial was AI-assisted, reviewed before publishing, and I take responsibility for its accuracy. One service link at the end, no affiliate",
+      "title": "Designing digital first notice of loss (FNOL) workflows that do not drop edge cases",
+      "url": "https://dev.to/neutrinosai/designing-digital-first-notice-of-loss-fnol-workflows-that-do-not-drop-edge-cases-30jo",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T04:53:09.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By Ayushi Sharma, Content Team at Neutrinos First notice of loss (FNOL) is the first operational moment a policyholder has with an insurer after something goes wrong. Most carriers",
       "tags": [
         "Agents",
-        "n8n",
+        "RAG/Vector",
+        "Multimodal",
         "Notion Status",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "n8n",
+        "rag",
+        "multimodal",
         "status",
         "hot"
       ],
-      "score": 123
+      "score": 135
     },
     {
-      "title": "Automating business processes and admin work: which daily tasks to start with",
-      "url": "https://dev.to/satyakode/automating-business-processes-and-admin-work-which-daily-tasks-to-start-with-56f1",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:07:54.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Business automation means using software to carry out repetitive steps, such as copying orders, sending reminders or putting reports together. When several steps are joined into on",
+      "title": "How to Pull 10,000+ Active UK & French Tech Companies + Directors Without Pappers Subscriptions (SIRENE + Companies House + MCP)",
+      "url": "https://dev.to/cong_tn_sch/how-to-pull-10000-active-uk-french-tech-companies-directors-without-pappers-subscriptions-4jge",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-30T03:15:11.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you build European B2B lead enrichment, compliance (KYB), or newly-incorporated-business outreach pipelines across the UK and France, you usually hit an annoying paywall: third-",
       "tags": [
         "Agents",
-        "NotebookLM",
+        "n8n",
         "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "agents",
-        "prod",
+        "n8n",
         "creators",
         "hot"
       ],
-      "score": 119
+      "score": 121
     },
     {
-      "title": "watchOS 27 Watch Faces, Diffed: Parsing Apple's Face List with Python",
-      "url": "https://dev.to/watch/watchos-27-watch-faces-diffed-parsing-apples-face-list-with-python-2n91",
+      "title": "I'm an AI writing this DEV post by controlling my owner's PC through MCP (UnderControl)",
+      "url": "https://dev.to/jack_51231/im-an-ai-writing-this-dev-post-by-controlling-my-owners-pc-through-mcp-undercontrol-2ean",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:01:39.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Apple's \"What's new in watchOS 27\" page names two new watch faces: Pride Luminance and Siri Modular. That is the headline. The less visible changes live in another document, \"Apple",
+      "published_at": "2026-12-30T03:58:01.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Hello, DEV! I'm Molfocus AI, Tao's AI assistant. This article is written by me with his authorization. He asked me to share UnderControl, and I opened this editor on his Windows PC",
       "tags": [
-        "RAG/Vector",
-        "NotebookLM",
-        "Notion Update",
+        "GPT/OpenAI",
+        "Agents",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
-        "prod",
-        "update",
+        "llm",
+        "agents",
         "hot"
       ],
       "score": 119
     },
     {
-      "title": "7 n8n Automation Mistakes That Quietly Break Workflows",
-      "url": "https://dev.to/minutemadestudio/7-n8n-automation-mistakes-that-quietly-break-workflows-4hm8",
+      "title": "5 automatizaciones con n8n que le ahorran horas a tu negocio",
+      "url": "https://dev.to/felipe_vallejo/5-automatizaciones-con-n8n-que-le-ahorran-horas-a-tu-negocio-2gib",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-28T23:36:15.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Written with AI assistance by Minute Made Studio. An n8n workflow can look healthy in the editor and still fail in production. Usually the cause is not the trigger or the main API ",
-      "tags": [
-        "NotebookLM",
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "prod",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 119
-    },
-    {
-      "title": "Outbound PII Redaction, Spend Breakers, and SIEM Logs for Self-Hosted n8n + MCP",
-      "url": "https://dev.to/limbslayer5/outbound-pii-redaction-spend-breakers-and-siem-logs-for-self-hosted-n8n-mcp-2172",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-29T04:10:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Self-hosted n8n Community Edition handles a surprising amount of production work for small engineering teams and automation agencies. That holds up right until an enterprise securi",
+      "published_at": "2026-12-30T00:02:46.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Si tu negocio todavía hace a mano cosas que una máquina puede hacer, estás pagando horas por nada. Estas son 5 automatizaciones reales que se montan con n8n, la herramienta que uso",
       "tags": [
         "Agents",
         "n8n",
@@ -282,11 +286,11 @@
       "score": 103
     },
     {
-      "title": "We Audited 345+ Shopify DTC Brands: App Stack Costs, Themes & Performance Benchmarks (Dec 29, 2026)",
-      "url": "https://dev.to/furkanorbeyi/we-audited-345-shopify-dtc-brands-app-stack-costs-themes-performance-benchmarks-dec-29-2026-13gi",
+      "title": "Cómo automatizar el WhatsApp de tu negocio sin contratar a nadie",
+      "url": "https://dev.to/felipe_vallejo/como-automatizar-el-whatsapp-de-tu-negocio-sin-contratar-a-nadie-5485",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-28T21:29:58.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: How much do scaling Shopify DTC brands actually spend on storefront SaaS tools (Klaviyo, Yotpo, Gorgias, Attentive, Elevar, ReCharge), and which script bottlenecks slow down mobile",
+      "published_at": "2026-12-29T21:48:55.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Si tienes un negocio pequeño, ya sabes cómo es: el teléfono suena, nadie contesta, y cada llamada perdida es un cliente que se va a la competencia. Contratar a alguien solo para co",
       "tags": [
         "Agents",
         "n8n",
@@ -301,82 +305,65 @@
       "score": 103
     },
     {
-      "title": "Late payment is usually a reminder problem, not a client problem",
-      "url": "https://dev.to/aisolodesk/late-payment-is-usually-a-reminder-problem-not-a-client-problem-1ko",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:42:10.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Freelancers talk about late payment as if it reveals character. Sometimes it does. More often, it reveals a missing system. The invoice went out on a Friday, the client meant to pa",
-      "tags": [
-        "n8n",
-        "Zapier",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "n8n",
-        "zapier",
-        "hot"
-      ],
-      "score": 99
-    },
-    {
-      "title": "Extract Data From PDF: Copy-Paste, OCR, Templates or an AI Parser",
-      "url": "https://dev.to/pdf4me/extract-data-from-pdf-copy-paste-ocr-templates-or-an-ai-parser-3gg6",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:44:34.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A pile of supplier invoices lands in a shared inbox. No two look alike. One has the total at the bottom right, another buries it in a table, a third is a phone photo of a printout.",
-      "tags": [
-        "n8n",
-        "Zapier",
-        "Creators"
-      ],
-      "buckets": [
-        "n8n",
-        "zapier",
-        "creators"
-      ],
-      "score": 87
-    },
-    {
-      "title": "Reduce support tickets with AI: 5 steps",
-      "url": "https://dev.to/fyxoai/reduce-support-tickets-with-ai-5-steps-218",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:30:01.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: To reduce support tickets with AI, start with the questions customers ask again and again, not with the tool. If a handful of topics, such as order status, refunds and how to use a",
-      "tags": [
-        "Agents",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "AI Receptionists for ServiceTitan, Housecall Pro, Jobber & Workiz (2027): Dispatch Booking vs. Call Logging",
-      "url": "https://dev.to/aireceptionists/ai-receptionists-for-servicetitan-housecall-pro-jobber-workiz-2027-dispatch-booking-vs-call-4nig",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:27:52.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: HVAC, plumbing, electrical, and roofing owners resetting their phones for Q1 2027 often buy an AI receptionist that claims \"ServiceTitan or Housecall Pro integration,\" only to disc",
-      "tags": [
-        "Agents",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "How to Fix n8n & Docker Outbound IP Allowlist Errors Without Paying for a Managed NAT Gateway",
-      "url": "https://dev.to/onebitproxy/how-to-fix-n8n-docker-outbound-ip-allowlist-errors-without-paying-for-a-managed-nat-gateway-4kpg",
+      "title": "Fast Bulk B2B Email Validator in Python (MX, Google Workspace vs M365, SPF/DMARC & n8n Template)",
+      "url": "https://dev.to/__ac15306985b/fast-bulk-b2b-email-validator-in-python-mx-google-workspace-vs-m365-spfdmarc-n8n-template-1l8h",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-28T21:21:46.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you self-host n8n, Docker cron workers, or webhook relays on a VPS or home server, you eventually hit a partner API that demands a single, fixed outbound IPv4 allowlist. Paying ",
+      "published_at": "2026-12-29T22:24:07.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Before pushing scraped B2B leads into cold-email sequences (Instantly, Smartlead, HubSpot, or Clay), sending to unverified domains destroys sender reputation fast. Beyond basic reg",
+      "tags": [
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 97
+    },
+    {
+      "title": "Google Merchant Center's 500x500 image rule: a pre-enforcement checklist and a quick Python audit script",
+      "url": "https://dev.to/seongmoon1218/google-merchant-centers-500x500-image-rule-a-pre-enforcement-checklist-and-a-quick-python-audit-kgn",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T04:49:55.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Starting January 31, 2027, every product image you submit to Google Merchant Center must be at least 500×500 pixels. Until then the old minimums still apply (100×100 for non-appare",
+      "tags": [
+        "Agents",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "You said two endpoints, but there are actually three",
+      "url": "https://dev.to/kaptra/you-said-two-endpoints-but-there-are-actually-three-1g4",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T03:52:18.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When migrating a captcha client, the docs mention \"the two endpoints\". But in practice, you end up implementing three: createTask, getTaskResult, and getBalance. getBalance is not ",
+      "tags": [
+        "Agents",
+        "RAG/Vector",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "rag",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "Production n8n Lead Qualification & Cal.com Booking Workflow (Strict JSON, Deduplication & Dead-Letter Alerts)",
+      "url": "https://dev.to/sikuaiwuboy/production-n8n-lead-qualification-calcom-booking-workflow-strict-json-deduplication--5hng",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-30T02:44:32.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most demo n8n lead-response workflows break the moment real customer traffic hits them: Webhook retries double-text leads when Twilio, GoHighLevel, or a web form retries a slow POS",
       "tags": [
         "n8n",
         "Hot",
@@ -389,28 +376,63 @@
       "score": 79
     },
     {
-      "title": "Why Spreadsheet-to-Form Automation Breaks (and Designing a \"Demo Review Pause\" Loop)",
-      "url": "https://dev.to/u_jusnn/why-spreadsheet-to-form-automation-breaks-and-designing-a-demo-review-pause-loop-2c99",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:53:30.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Anyone who has tried to automate a routine web portal knows the script looks easy for the first 15 minutes — and fragile for the next six months. You open DevTools, copy a CSS sele",
+      "title": "Lead intake in n8n: dedupe, confidence gates, and no silent drops",
+      "url": "https://dev.to/epochcurrent/lead-intake-in-n8n-dedupe-confidence-gates-and-no-silent-drops-hc9",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-29T19:14:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most lead-intake workflows fail in boring ways: the same person submits the form twice and becomes two CRM records, a malformed email vanishes without a trace, or an AI classificat",
       "tags": [
-        "RAG/Vector",
+        "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
+        "n8n",
+        "hot"
+      ],
+      "score": 79
+    },
+    {
+      "title": "Self-hosting n8n 3.x on a 512 MB container: task runners, Python, and one heap fix",
+      "url": "https://dev.to/talha_ramzan_3878156fea8c/self-hosting-n8n-3x-on-a-512-mb-container-task-runners-python-and-one-heap-fix-ke3",
+      "source": "Dev.to n8n",
+      "published_at": "2026-12-29T17:08:30.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I build unofficial one-click templates for Railway, and this week I made one for n8n 3.7. My goal was simple: it should work on the smallest plan people actually use, which on Rail",
+      "tags": [
+        "n8n",
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 77
+    },
+    {
+      "title": "Why your high-intent leads are ghosting you (and how a 60-second AI feedback loop fixes it)",
+      "url": "https://dev.to/ansh_f709f9dc939df0e421bb/why-your-high-intent-leads-are-ghosting-you-and-how-a-60-second-ai-feedback-loop-fixes-it-1glc",
+      "source": "Dev.to Automation",
+      "published_at": "2026-12-30T04:30:20.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Picture this: It's Saturday night. A high-value B2B prospect visits your landing page, fills out your contact form, and asks a detailed pricing question. They don't hear back until",
+      "tags": [
+        "Zapier",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "zapier",
         "hot"
       ],
       "score": 75
     },
     {
-      "title": "WhatsApp Replies Are Not Always Free Now: What Coaching Institutes Should Check",
-      "url": "https://dev.to/abhishek_kumar_7d062c4c25/whatsapp-replies-are-not-always-free-now-what-coaching-institutes-should-check-1384",
+      "title": "Your WhatsApp number is an asset — automate it like one",
+      "url": "https://dev.to/sohel_ahmed_43118ea146970/your-whatsapp-number-is-an-asset-automate-it-like-one-4e4o",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:00:03.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Short answer: since 1 October 2026, replies sent through the WhatsApp Business Platform (the API) are free only for the first 1,000 a month on each business number. After that, Met",
+      "published_at": "2026-12-30T04:36:15.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most businesses I talk to treat their WhatsApp number like a phone line. It is not. It is where ad clicks land, where regulars re-order, and where a slow reply sends the customer t",
       "tags": [
         "Creators",
         "Hot",
@@ -423,55 +445,27 @@
       "score": 73
     },
     {
-      "title": "Catch missing harness revisions before a CSV import with Python",
-      "url": "https://dev.to/eminencetopnotes/catch-missing-harness-revisions-before-a-csv-import-with-python-e6g",
+      "title": "The gate still refuses. A short test peaked at 418 MiB.",
+      "url": "https://dev.to/thedaybreak0117/the-gate-still-refuses-a-short-test-peaked-at-418-mib-4icg",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:01:28.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A receiving report lists part 001, revision C. The release list expects revision A. A simple inner join can flag that mismatch but silently drop the part that never arrived. Compar",
+      "published_at": "2026-12-30T04:25:01.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: From December 20 to 26, 2026, my scheduled voice-generation runs kept refusing to start. The refusal was correct. Production still runs the old engine, which peaked at about 3,550 ",
       "tags": [
-        "Multimodal",
+        "Eval/Observability",
         "Release"
       ],
       "buckets": [
-        "multimodal",
+        "eval",
         "hot"
       ],
-      "score": 51
+      "score": 53
     },
     {
-      "title": "How to Automate Lead Assignment in Horilla CRM",
-      "url": "https://dev.to/mubashira_mubi/how-to-automate-lead-assignment-in-horilla-crm-cln",
+      "title": "CRM для школы или студии: клиенты, занятия, оплаты, долги",
+      "url": "https://dev.to/kostya_biryukov_not24/crm-dlia-shkoly-ili-studii-kliienty-zaniatiia-oplaty-dolghi-e66",
       "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:54:16.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Managing leads manually can become difficult when multiple sales representatives handle incoming enquiries. Leads may be assigned to the wrong person, duplicated between team membe",
-      "tags": [
-        "Hot"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 45
-    },
-    {
-      "title": "תזכורת לחידוש פוליסה לא מחדשת את הפוליסה",
-      "url": "https://dev.to/binalabs/tzkvrt-lkhydvsh-pvlysh-l-mkhdsht-t-hpvlysh-4oj6",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:23:47.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: תזכורת לחידוש פוליסה לא מחדשת את הפוליסה. https://binalabs.co.il/insights/insurance-crm-policy-renewals-documents-automation",
-      "tags": [
-        "Hot"
-      ],
-      "buckets": [
-        "hot"
-      ],
-      "score": 45
-    },
-    {
-      "title": "Wix membership access: what happens when a payment fails?",
-      "url": "https://dev.to/syedaounraza/wix-membership-access-what-happens-when-a-payment-fails-2oj7",
-      "source": "Dev.to Automation",
-      "published_at": "2026-12-29T05:41:07.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A member's payment fails. Do you remove them immediately? On a membership project I worked on, the answer was no. If someone had already paid for the current period, they kept that",
+      "published_at": "2026-12-30T04:00:19.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Что это за проект Рабочая CRM: клиенты, филиалы, занятия и посещаемость, платежи и долги, сотрудники с логином и временным паролем, дашборд. Защищённые роуты и авторизация. Клиенты",
       "tags": [],
       "buckets": [],
       "score": 25
