@@ -1,6 +1,33 @@
 {
-  "updated_at": "2027-01-01T05:26:48.157Z",
+  "updated_at": "2027-01-02T04:54:57.370Z",
   "items": [
+    {
+      "title": "Deterministic AST Migration for Notion Formula 1.0 to 2.0 (Plus Zero-Subscription Self-Hosted /embed Widgets)",
+      "url": "https://dev.to/1tan_any_105e1635c33bec6d/deterministic-ast-migration-for-notion-formula-10-to-20-plus-zero-subscription-self-hosted-1a0m",
+      "source": "Dev.to Notion",
+      "published_at": "2027-01-02T02:48:30.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When Notion upgraded database formulas from Formula 1.0 to Formula 2.0, older workspaces inherited hundreds of nested prefix expressions—concat(), equal(), slice(), unaryPlus(), an",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "Eval/Observability",
+        "NotebookLM",
+        "Notion Update",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
+        "eval",
+        "prod",
+        "update",
+        "hot"
+      ],
+      "score": 201
+    },
     {
       "title": "Notion Free Plan Limits in 2027: Blocks, Guests & Storage",
       "url": "https://dev.to/toolfixnotes/notion-free-plan-limits-in-2027-blocks-guests-storage-2ndd",
@@ -28,7 +55,7 @@
         "creators",
         "hot"
       ],
-      "score": 205
+      "score": 192
     },
     {
       "title": "I Kept Saving Notes I'd Never Find Again. Four Databases Fixed the Retrieval, Not the Capture.",
@@ -56,25 +83,25 @@
       "score": 130
     },
     {
-      "title": "Why Notion's Native PDF Export Breaks Timelines, Calendars & Code Blocks (and How I Built a 100% Local Browser Fix)",
-      "url": "https://dev.to/julystudio/why-notions-native-pdf-export-breaks-timelines-calendars-code-blocks-and-how-i-built-a-100-1d2o",
+      "title": "Google Sheets to Notion Sync Creates Duplicate Pages? Fix It with an Upsert Key (Free Apps Script)",
+      "url": "https://dev.to/kobatolab/google-sheets-to-notion-sync-creates-duplicate-pages-fix-it-with-an-upsert-key-free-apps-script-32p3",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-31T08:06:40.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever tried exporting a complex Notion page to PDF—especially one with a Timeline Gantt chart, a 7-column Calendar, a 12+ column database table, or Mermaid diagrams—you ",
+      "published_at": "2027-01-02T03:34:57.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Your Google Sheets → Notion sync worked yesterday. Today the database has two copies of every row — or a row you edited in the sheet turned into a brand-new page instead of updatin",
       "tags": [
         "RAG/Vector",
-        "NotebookLM",
-        "Creators",
+        "Zapier",
+        "Notion Update",
         "Hot",
         "Release"
       ],
       "buckets": [
         "rag",
-        "prod",
-        "creators",
+        "zapier",
+        "update",
         "hot"
       ],
-      "score": 115
+      "score": 117
     },
     {
       "title": "Notion to Obsidian Migration (2026): Costs, API Import & Fixes",
@@ -121,6 +148,46 @@
       "score": 106
     },
     {
+      "title": "Why Notion's Native PDF Export Breaks Timelines, Calendars & Code Blocks (and How I Built a 100% Local Browser Fix)",
+      "url": "https://dev.to/julystudio/why-notions-native-pdf-export-breaks-timelines-calendars-code-blocks-and-how-i-built-a-100-1d2o",
+      "source": "Dev.to Notion",
+      "published_at": "2026-12-31T08:06:40.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you have ever tried exporting a complex Notion page to PDF—especially one with a Timeline Gantt chart, a 7-column Calendar, a 12+ column database table, or Mermaid diagrams—you ",
+      "tags": [
+        "RAG/Vector",
+        "NotebookLM",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "rag",
+        "prod",
+        "creators",
+        "hot"
+      ],
+      "score": 102
+    },
+    {
+      "title": "I shipped 2 products and made $0. So I built the system I was missing.",
+      "url": "https://dev.to/coderules_studio/i-shipped-2-products-and-made-0-so-i-built-the-system-i-was-missing-4j8",
+      "source": "Dev.to Notion",
+      "published_at": "2027-01-02T01:28:14.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Two products live. Zero sales. Fourteen product-page views. That was my dashboard last week — except there was no dashboard. Products were on Gumroad and Creem, tasks were in my he",
+      "tags": [
+        "NotebookLM",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "prod",
+        "creators",
+        "hot"
+      ],
+      "score": 95
+    },
+    {
       "title": "Stop Filing Ideas in Random Folders: 6 Linked Notion Databases for Dev-Creators",
       "url": "https://dev.to/ajirichest/stop-filing-ideas-in-random-folders-6-linked-notion-databases-for-dev-creators-i3f",
       "source": "Dev.to Notion",
@@ -136,41 +203,7 @@
         "creators",
         "hot"
       ],
-      "score": 72
-    },
-    {
-      "title": "Best Productivity Apps 2026: One Main App, One Helper, and the Math Behind It",
-      "url": "https://dev.to/daylongs/best-productivity-apps-2026-one-main-app-one-helper-and-the-math-behind-it-263h",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-29T08:49:40.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The best productivity app is rarely a single app. In my testing, most people did better with one main tool plus one helper than with a stack of five, and the right pair depends mor",
-      "tags": [
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "creators",
-        "hot"
-      ],
       "score": 60
-    },
-    {
-      "title": "TikTok transcripts to Notion: catch duplicate video IDs before a CSV import with Python",
-      "url": "https://dev.to/david_ghetto_5e1274b3df0a/tiktok-transcripts-to-notion-catch-duplicate-video-ids-before-a-csv-import-with-python-20fk",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-27T17:27:53.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Two rows can have the same title and describe different recipes. Two links can look different and point to the same clip. Which pair should stop a CSV import? This is a small data-",
-      "tags": [
-        "Agents",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 54
     },
     {
       "title": "GPT-5.4 is now in Notion",
@@ -239,21 +272,21 @@
       "score": 50
     },
     {
-      "title": "Free Zapier Alternatives for Google Sheets in 2026: 2 Copy-Paste Apps Script Kits (No Monthly Fees)",
-      "url": "https://dev.to/kobatolab/free-zapier-alternatives-for-google-sheets-in-2026-2-copy-paste-apps-script-kits-no-monthly-fees-28ef",
+      "title": "Best Productivity Apps 2026: One Main App, One Helper, and the Math Behind It",
+      "url": "https://dev.to/daylongs/best-productivity-apps-2026-one-main-app-one-helper-and-the-math-behind-it-263h",
       "source": "Dev.to Notion",
-      "published_at": "2026-12-27T21:17:19.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Free starter kits (no signup needed): Google Sheets → Notion Auto-Sync — Free Starter Script ($0) · Google Sheets Duplicate Checker — Free Starter Script ($0) Zapier's free plan is",
+      "published_at": "2026-12-29T08:49:40.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The best productivity app is rarely a single app. In my testing, most people did better with one main tool plus one helper than with a stack of five, and the right pair depends mor",
       "tags": [
-        "Zapier",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "zapier",
+        "creators",
         "hot"
       ],
-      "score": 50
+      "score": 48
     },
     {
       "title": "Gumroad Fees Explained: What You Actually Keep on a $10 Sale",
@@ -287,22 +320,6 @@
         "hot"
       ],
       "score": 45
-    },
-    {
-      "title": "Notion AI Pricing 2027: Is Business Worth $20 a Seat?",
-      "url": "https://dev.to/neuraitool/notion-ai-pricing-2027-is-business-worth-20-a-seat-4n7f",
-      "source": "Dev.to Notion",
-      "published_at": "2026-12-27T02:31:14.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Notion AI is no longer a $10 add-on. Full AI now starts on Business at $20/seat/month billed yearly ($24 monthly), while Free and Plus get only a limited, uncounted trial — and upg",
-      "tags": [
-        "Agents",
-        "Hot"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 44
     },
     {
       "title": "Agents, rebuilt to do more for less",

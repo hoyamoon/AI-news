@@ -1,89 +1,139 @@
 {
-  "updated_at": "2027-01-01T05:26:29.831Z",
+  "updated_at": "2027-01-02T04:54:39.137Z",
   "items": [
     {
-      "title": "I Gave an AI 60 Bank Lines. It Guessed Until I Let It Ask",
-      "url": "https://dev.to/vladimir_beskorovainyi/i-gave-an-ai-60-bank-lines-it-guessed-until-i-let-it-ask-12nh",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T05:18:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I gave two models 60 bank lines from an invented design studio. With only a list of accounts and no option to ask, both booked every unclear line somewhere. With ten house rules on",
+      "title": "I Tested 4 Ways to Track AI Search Visibility in 2026 — What 1,000 Answers Really Cost",
+      "url": "https://dev.to/yaregalago/i-tested-4-ways-to-track-ai-search-visibility-in-2026-what-1000-answers-really-cost-52j0",
+      "source": "Dev.to n8n",
+      "published_at": "2027-01-02T01:20:33.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I priced four different AI-visibility setups — a pay-per-answer tracker, a single-engine scrape, a multi-engine rank tracker, and a full visibility dashboard — and converted every ",
       "tags": [
         "GPT/OpenAI",
-        "Claude/Anthropic",
+        "Gemini/Google",
         "RAG/Vector",
+        "Multimodal",
         "NotebookLM",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "rag",
-        "prod",
-        "hot"
-      ],
-      "score": 177
-    },
-    {
-      "title": "I Built a Free Local-Only n8n 2.0+ $env & Security JSON Auditor (Plus a Hardened Webhook Error Triager)",
-      "url": "https://dev.to/eli_hong/i-built-a-free-local-only-n8n-20-env-security-json-auditor-plus-a-hardened-webhook-error-446g",
-      "source": "Dev.to n8n",
-      "published_at": "2027-01-01T02:59:43.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you share n8n workflows on GitHub or import older templates onto n8n 2.0+ / 3.x, four annoying things keep happening: $env.* breaks on import because N8N_BLOCK_ENV_ACCESS_IN_NOD",
-      "tags": [
-        "Claude/Anthropic",
         "n8n",
         "Zapier",
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "llm",
-        "n8n",
-        "zapier",
-        "status",
-        "creators",
-        "hot"
-      ],
-      "score": 177
-    },
-    {
-      "title": "3 n8n workflows I packaged for small-shop ops: error branches, retries, and a Slack approval gate",
-      "url": "https://dev.to/bizmanager_ops/3-n8n-workflows-i-packaged-for-small-shop-ops-error-branches-retries-and-a-slack-approval-gate-3ne8",
-      "source": "Dev.to n8n",
-      "published_at": "2027-01-01T00:20:24.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most n8n templates you find online are a screenshot of ten happy-path nodes. They work until the first malformed webhook payload, the first rate-limited OpenAI call, or the first t",
-      "tags": [
-        "GPT/OpenAI",
-        "RAG/Vector",
-        "Eval/Observability",
-        "n8n",
-        "Creators",
+        "Notion Update",
         "Hot",
         "Release"
       ],
       "buckets": [
         "llm",
         "rag",
-        "eval",
+        "multimodal",
+        "prod",
+        "n8n",
+        "zapier",
+        "update",
+        "hot"
+      ],
+      "score": 254
+    },
+    {
+      "title": "3 Zero-LLM n8n Workflows That Cut Scraping & RAG Bills Below $0.005/Item",
+      "url": "https://dev.to/linhkinh4hub/3-zero-llm-n8n-workflows-that-cut-scraping-rag-bills-below-0005item-593f",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T03:54:59.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most automation workflows waste LLM tokens on jobs that should be 100% deterministic: checking robots.txt for AI crawlers, pulling open roles from Greenhouse/Ashby/Lever, and strip",
+      "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "Agents",
+        "RAG/Vector",
+        "n8n",
+        "Creators",
+        "Hot"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "rag",
         "n8n",
         "creators",
         "hot"
       ],
-      "score": 175
+      "score": 211
     },
     {
-      "title": "AI Training for Operations Teams: From Rough Notes to an SOP to an n8n Workflow",
-      "url": "https://dev.to/rushabh_3f5acfe17e0cb07b7/ai-training-for-operations-teams-from-rough-notes-to-an-sop-to-an-n8n-workflow-55k4",
+      "title": "64.4 MB RAM vs. Headless Chromium: Real 2027 Benchmark of Zero-Browser MCP & Apify PPE Workers",
+      "url": "https://dev.to/kestrel_data/644-mb-ram-vs-headless-chromium-real-2027-benchmark-of-zero-browser-mcp-apify-ppe-workers-129j",
+      "source": "Dev.to n8n",
+      "published_at": "2027-01-01T23:45:47.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Single-file headless browsers like blood-browser (6,332 GitHub stars in 7 days) and Playwright MCP have made browser-driven agents genuinely exciting. At the same time, most produc",
+      "tags": [
+        "Claude/Anthropic",
+        "Agents",
+        "NotebookLM",
+        "n8n",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "agents",
+        "prod",
+        "n8n",
+        "creators",
+        "hot"
+      ],
+      "score": 183
+    },
+    {
+      "title": "Automated B2B Lead Scanners & Enrichment Pipelines Without Spam or Domain Burn",
+      "url": "https://dev.to/holytraction/automated-b2b-lead-scanners-enrichment-pipelines-without-spam-or-domain-burn-1mlo",
+      "source": "Dev.to n8n",
+      "published_at": "2027-01-01T18:29:10.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most small-business \"AI lead generation\" setups fail for the same reason: someone buys a list of 10,000 scraped contacts, feeds them into an automated cold-email blaster with fake ",
+      "tags": [
+        "GPT/OpenAI",
+        "Claude/Anthropic",
+        "n8n",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "llm",
+        "n8n",
+        "hot"
+      ],
+      "score": 159
+    },
+    {
+      "title": "I built an n8n workflow that flags bad supplier CSV rows instead of silently importing them",
+      "url": "https://dev.to/asomusicz/i-built-an-n8n-workflow-that-flags-bad-supplier-csv-rows-instead-of-silently-importing-them-232e",
       "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:30:55.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By Rushabh Mehta, corporate AI trainer and coach, and founder of Special Forces of AI (Mumbai). Adapted from his guide on AI training for operations teams. Operations teams run on ",
+      "published_at": "2027-01-02T04:35:26.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: AI-assisted: drafted with an AI agent, reviewed and edited by me. Every e-commerce catalog problem I have seen started the same way: a supplier spreadsheet that looked fine in Exce",
+      "tags": [
+        "Agents",
+        "n8n",
+        "Notion Update",
+        "Creators",
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "n8n",
+        "update",
+        "creators",
+        "hot"
+      ],
+      "score": 143
+    },
+    {
+      "title": "How to Build a Zero-Proxy Multi-ATS Hiring Signal Pipeline with n8n & Clay (Ashby, Greenhouse, Lever, Personio, Recruitee, Pinpoint)",
+      "url": "https://dev.to/hong_th/how-to-build-a-zero-proxy-multi-ats-hiring-signal-pipeline-with-n8n-clay-ashby-greenhouse-53m5",
+      "source": "Dev.to n8n",
+      "published_at": "2027-01-02T02:15:24.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most B2B GTM teams overpay dramatically for hiring-intent data. They either buy $15k+/year intent subscriptions or fight brittle LinkedIn scrapers with rotating residential proxies",
       "tags": [
         "Claude/Anthropic",
         "Agents",
         "n8n",
-        "Creators",
         "Hot",
         "Release"
       ],
@@ -91,167 +141,98 @@
         "llm",
         "agents",
         "n8n",
-        "creators",
         "hot"
       ],
-      "score": 161
+      "score": 143
     },
     {
-      "title": "Perché l'Error Trigger di n8n non si attiva quando un webhook smette di funzionare in silenzio",
-      "url": "https://dev.to/pulseguard/perche-lerror-trigger-di-n8n-non-si-attiva-quando-un-webhook-smette-di-funzionare-in-silenzio-182i",
+      "title": "n8n MCP Server Trigger (2026 Setup): Claude, Cursor & SSE Fix",
+      "url": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-mcp-server-trigger-2026-setup-claude-cursor-sse-fix-32c9",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-31T19:01:10.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: L'errore che costa di più in un'automazione per un cliente quasi mai è quello che compare nei log. È quello che non compare. L'Error Trigger di n8n parte solo quando un workflow vi",
+      "published_at": "2027-01-02T01:02:05.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick Takeaway: The n8n MCP Server Trigger node turns any n8n workflow into a remote Model Context Protocol (MCP) server over Streamable HTTP or Server-Sent Events (SSE) so Claude ",
       "tags": [
-        "Make",
-        "n8n",
-        "Notion Status",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "make",
-        "n8n",
-        "status",
-        "creators",
-        "hot"
-      ],
-      "score": 141
-    },
-    {
-      "title": "Your Gumroad Buyers Never Leave Reviews? Automate the Ask (Without Annoying Refunded Buyers)",
-      "url": "https://dev.to/mizukistudio/your-gumroad-buyers-never-leave-reviews-automate-the-ask-without-annoying-refunded-buyers-35hj",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-31T20:22:06.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Your Gumroad Buyers Never Leave Reviews? Automate the Ask (Without Annoying Refunded Buyers) Most digital-product sellers I talk to have the same lopsided numbers: steady trickle o",
-      "tags": [
-        "RAG/Vector",
-        "NotebookLM",
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "prod",
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 139
-    },
-    {
-      "title": "How to Self-Host n8n v2 in 2027 Without Docker, Nginx, or Execution-Limit Headaches",
-      "url": "https://dev.to/gadohost/how-to-self-host-n8n-v2-in-2027-without-docker-nginx-or-execution-limit-headaches-2h0m",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-31T21:38:44.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you run AI agents, webhook pipelines, or lead-routing automations on n8n, you hit the same inflection point pretty quickly: On n8n Cloud, 2,500 executions/month starts at $24/mo",
-      "tags": [
+        "Claude/Anthropic",
         "Agents",
-        "NotebookLM",
         "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
+        "llm",
         "agents",
-        "prod",
         "n8n",
         "hot"
       ],
-      "score": 125
+      "score": 143
     },
     {
-      "title": "The policy, the hotline, the form",
-      "url": "https://dev.to/vanigamiqcoder/the-policy-the-hotline-the-form-c4h",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T05:00:18.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I spent this week reading the supplier pages of five large Japanese manufacturers — a soy-sauce and food-ingredients group, a beverage group, a confectionery group, another beverag",
+      "title": "15 Fresh Remote Software & AI Jobs Across 4 Boards (Jan 2, 2027 Live Deduplicated Report)",
+      "url": "https://dev.to/furkanorbeyi/15-fresh-remote-software-ai-jobs-across-4-boards-jan-2-2027-live-deduplicated-report-3gb",
+      "source": "Dev.to n8n",
+      "published_at": "2027-01-01T21:30:54.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Tracking remote engineering roles across multiple boards is noisy because companies repost across platforms with inconsistent salary strings. Here is today's (Jan 2, 2027) deduplic",
       "tags": [
+        "Claude/Anthropic",
         "Agents",
-        "RAG/Vector",
-        "Eval/Observability",
+        "n8n",
         "Hot",
         "Release"
       ],
       "buckets": [
+        "llm",
         "agents",
-        "rag",
-        "eval",
+        "n8n",
         "hot"
       ],
-      "score": 117
+      "score": 143
     },
     {
-      "title": "Como evitar leads perdidos por falha silenciosa no n8n e Make (com template MIT de 7 nós + Replay em 1 clique)",
-      "url": "https://dev.to/pulseguard/como-evitar-leads-perdidos-por-falha-silenciosa-no-n8n-e-make-com-template-mit-de-7-nos-replay-e5b",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-31T17:50:31.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: O erro que mais custa caro numa automação de cliente quase nunca é o que aparece no log. É o que não aparece. O Error Trigger do n8n só dispara quando um workflow executa e falha. ",
+      "title": "Task Attic for macOS: 9.5 MB Native launchd Automation With AI Script Review",
+      "url": "https://dev.to/ishank-dev/task-attic-for-macos-95-mb-native-launchd-automation-with-ai-script-review-b9m",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T04:44:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: I installed Task Attic 1.0 on my Mac mini M4, a 9.5 MB universal app with two XPC background helpers and a built-in AI Script Review. On the same machine, a bare launchd job needed",
       "tags": [
-        "n8n",
-        "Notion Status",
-        "Creators",
+        "GPT/OpenAI",
+        "Agents",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "n8n",
-        "status",
-        "creators",
+        "llm",
+        "agents",
         "hot"
       ],
-      "score": 117
+      "score": 119
     },
     {
-      "title": "Warum dein n8n Error Trigger nicht feuert, wenn ein Webhook still ausfällt",
-      "url": "https://dev.to/pulseguard/warum-dein-n8n-error-trigger-nicht-feuert-wenn-ein-webhook-still-ausfallt-2d1p",
+      "title": "Use n8n for the Glue, Python for the Logic",
+      "url": "https://dev.to/mikeliu/use-n8n-for-the-glue-python-for-the-logic-5ddh",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-31T17:02:44.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Wenn du n8n- oder Make-Workflows für Kunden betreibst, kennst du die Geschichte: Ein Meta-Token läuft ab, ein Webhook wird getrennt, ein Make-Szenario deaktiviert sich nach wiederh",
+      "published_at": "2027-01-02T04:48:34.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Last month I tried two things in n8n, and they went very differently. One was moving data from an API: manual trigger → HTTP Request to fetch a JSON → Edit Fields to keep two field",
       "tags": [
         "RAG/Vector",
+        "Multimodal",
         "n8n",
-        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
         "rag",
+        "multimodal",
         "n8n",
-        "creators",
         "hot"
       ],
-      "score": 117
+      "score": 115
     },
     {
-      "title": "How many patrol robots a site needs: route length, charging and coverage",
-      "url": "https://dev.to/yuanzhirobotics/how-many-patrol-robots-a-site-needs-route-length-charging-and-coverage-plh",
+      "title": "Building an underwriting workbench that shows what is missing from a submission",
+      "url": "https://dev.to/neutrinosai/building-an-underwriting-workbench-that-shows-what-is-missing-from-a-submission-3k29",
       "source": "Dev.to Automation",
-      "published_at": "2027-01-01T05:05:47.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By the engineering team at YUANZHI ROBOTICS. We design and build sensor payloads for robot dogs, UGVs and drones. Originally published on our site; drafted with AI assistance. Shor",
-      "tags": [
-        "RAG/Vector",
-        "Notion Update",
-        "Notion Status",
-        "Release"
-      ],
-      "buckets": [
-        "rag",
-        "update",
-        "status",
-        "hot"
-      ],
-      "score": 97
-    },
-    {
-      "title": "Why Boutique Hotels Are Losing Direct Bookings (And How We Built a 60-Second Fix)",
-      "url": "https://dev.to/ansh_f709f9dc939df0e421bb/why-boutique-hotels-are-losing-direct-bookings-and-how-we-built-a-60-second-fix-354d",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:30:48.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: If you've ever tried booking a room or planning a small event at an independent boutique hotel, you know the pain of the \"Inquiry Black Hole.\" You find a charming property, fill ou",
+      "published_at": "2027-01-02T04:40:42.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By Ayushi Sharma, Content Team at Neutrinos A commercial insurance submission rarely arrives as one tidy record. A broker sends an email with an application form, a spreadsheet of ",
       "tags": [
         "RAG/Vector",
         "NotebookLM",
@@ -266,49 +247,11 @@
       "score": 97
     },
     {
-      "title": "Pourquoi votre Error Trigger n8n ne se déclenche pas quand un webhook s'arrête en silence",
-      "url": "https://dev.to/pulseguard/pourquoi-votre-error-trigger-n8n-ne-se-declenche-pas-quand-un-webhook-sarrete-en-silence-4cge",
+      "title": "Automate Polite Invoice Reminders with n8n: Due-Soon, Day 1/7/14, and an Owner Digest",
+      "url": "https://dev.to/sohel_ahmed_43118ea146970/automate-polite-invoice-reminders-with-n8n-due-soon-day-1714-and-an-owner-digest-g5a",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-31T17:21:59.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Si vous gérez des workflows n8n ou Make pour des clients, vous connaissez le scénario : un token Meta expire, un webhook se déconnecte, un scénario Make se désactive tout seul aprè",
-      "tags": [
-        "n8n",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "n8n",
-        "creators",
-        "hot"
-      ],
-      "score": 97
-    },
-    {
-      "title": "Designing an Approval Queue for Local Outreach: Where the Human Gate Sits",
-      "url": "https://dev.to/smarttoolsradar/designing-an-approval-queue-for-local-outreach-where-the-human-gate-sits-1cij",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:39:33.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most outreach tools are sold on the first step: find prospects faster. The interesting engineering question sits later in the pipeline. Who approves a message before it leaves, fro",
-      "tags": [
-        "Eval/Observability",
-        "Creators",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "eval",
-        "creators",
-        "hot"
-      ],
-      "score": 91
-    },
-    {
-      "title": "Your client's invoices hit spam because SPF broke at 12/10 lookups",
-      "url": "https://dev.to/andrebuzz61/your-clients-invoices-hit-spam-because-spf-broke-at-1210-lookups-gmc",
-      "source": "Dev.to n8n",
-      "published_at": "2026-12-31T19:46:58.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Most agencies find out a client's DNS is broken when the client calls asking why quotes stopped landing in inboxes. I built three tiny, read-only tools (free tiers on all 3) to cat",
+      "published_at": "2027-01-01T16:48:24.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Chasing late invoice payments by hand is awkward, and it is easy to forget until cash flow hurts. A small n8n setup can handle the routine politely. Due-soon reminder — a daily sch",
       "tags": [
         "n8n",
         "Creators",
@@ -322,114 +265,141 @@
       "score": 87
     },
     {
-      "title": "Build Notes: Sales Intelligence Should Shorten the Morning, Not Lengthen the Dashboard",
-      "url": "https://dev.to/sohel_ahmed_43118ea146970/build-notes-sales-intelligence-should-shorten-the-morning-not-lengthen-the-dashboard-4fa0",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:33:41.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: A salesperson's morning rarely fails for lack of information. It fails because the information arrives as a pile: yesterday's replies, three changed company pages, a pricing update",
-      "tags": [
-        "Agents",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "Deploying Autonomous AI Agents in Enterprise Workflows Without Security Leaks",
-      "url": "https://dev.to/nikhilgaria/deploying-autonomous-ai-agents-in-enterprise-workflows-without-security-leaks-20pe",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:18:02.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Originally published at https://nexsphere.in/blog/ai-agents-workflow-automation-enterprise How fast-moving organizations use agentic AI tools and scheduled automations to eliminate",
-      "tags": [
-        "Agents",
-        "Hot",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "n8n Cloudflare Tunnel Webhook (2026 Setup & 502/403/524 Fix)",
-      "url": "https://dev.to/so_mo_912916eaad5389ead0a/n8n-cloudflare-tunnel-webhook-2026-setup-502403524-fix-4np5",
+      "title": "Your n8n Webhook Fired Twice: Idempotency in 10 Minutes",
+      "url": "https://dev.to/michelbenison/your-n8n-webhook-fired-twice-idempotency-in-10-minutes-1bpd",
       "source": "Dev.to n8n",
-      "published_at": "2027-01-01T01:01:50.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Quick Takeaway: To make n8n webhooks work reliably behind a Cloudflare Tunnel (cloudflared), configure four settings together: set N8N_WEBHOOK_URL=https://n8n.yourdomain.com/ (repl",
+      "published_at": "2027-01-01T20:24:12.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Webhook duplicates in n8n are usually not a bug in your flow. They are the result of at-least-once delivery: a provider sends an event, waits for a 200, and retries if the response",
       "tags": [
+        "RAG/Vector",
         "n8n",
-        "Hot",
         "Release"
       ],
       "buckets": [
+        "rag",
         "n8n",
         "hot"
       ],
       "score": 79
     },
     {
-      "title": "Monitor Greenhouse, Lever and Ashby job boards for new jobs with one API and n8n",
-      "url": "https://dev.to/signalforgehq1/monitor-greenhouse-lever-and-ashby-job-boards-for-new-jobs-with-one-api-and-n8n-15ki",
+      "title": "Validando CNPJ antes de chamar a API: um workflow n8n para CRM brasileiro",
+      "url": "https://dev.to/fluxopme/validando-cnpj-antes-de-chamar-a-api-um-workflow-n8n-para-crm-brasileiro-d3j",
       "source": "Dev.to n8n",
-      "published_at": "2026-12-31T18:22:35.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Companies publish openings on hosted career sites such as Greenhouse, Lever, and Ashby. Each platform has its own public job feed and its own JSON shape, so tracking a handful of c",
+      "published_at": "2027-01-01T22:22:48.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Lead B2B no Brasil chega sujo: CNPJ com máscara, dígito errado, CEP de outra cidade. Se você joga isso direto no CRM, o vendedor perde tempo descobrindo que a empresa nem existe. O",
       "tags": [
         "n8n",
-        "Hot",
+        "Creators",
         "Release"
       ],
       "buckets": [
         "n8n",
-        "hot"
-      ],
-      "score": 79
-    },
-    {
-      "title": "The University That Studies ERP and the Agent That Runs It",
-      "url": "https://dev.to/vanigamiqcoder/the-university-that-studies-erp-and-the-agent-that-runs-it-3l15",
-      "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:07:11.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: The University That Studies ERP and the Agent That Runs It A research unit at the University of Innsbruck runs ERP events, a project award, and a diploma thesis competition. Its na",
-      "tags": [
-        "Agents",
-        "Eval/Observability",
-        "Release"
-      ],
-      "buckets": [
-        "agents",
-        "eval",
+        "creators",
         "hot"
       ],
       "score": 77
     },
     {
-      "title": "Modernising insurance policy servicing without replacing the core system",
-      "url": "https://dev.to/neutrinosai/modernising-insurance-policy-servicing-without-replacing-the-core-system-1gii",
+      "title": "Making WhatsApp Follow-Up Automation Safe: Idempotency Keys, Retry Queues and Human Handoff",
+      "url": "https://dev.to/anirudh_saini/making-whatsapp-follow-up-automation-safe-idempotency-keys-retry-queues-and-human-handoff-3nmi",
       "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:48:06.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: By Sukanya Dey, Content Team at Neutrinos A customer who changes address expects to update their insurer once. Inside the insurer, that request may arrive through a web form, a cal",
+      "published_at": "2027-01-02T04:39:28.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: WhatsApp follow-ups look simple: a lead arrives, wait a bit, send a template if nobody replied. The hard parts appear in production. Webhook providers retry deliveries, workers res",
       "tags": [
-        "RAG/Vector",
+        "Creators",
         "Hot",
         "Release"
       ],
       "buckets": [
-        "rag",
+        "creators",
         "hot"
       ],
-      "score": 75
+      "score": 73
     },
     {
-      "title": "When the buyer changes its name, the portal stays",
-      "url": "https://dev.to/vanigamiqcoder/when-the-buyer-changes-its-name-the-portal-stays-4409",
+      "title": "Your Blog Archive Is Already a Podcast. It Just Needs a Voice.",
+      "url": "https://dev.to/sohel_ahmed_43118ea146970/your-blog-archive-is-already-a-podcast-it-just-needs-a-voice-3b9p",
       "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:11:08.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: When the buyer changes its name, the portal stays This week we hit a defunct buyer. One of the names in our seed list — a heavy-vehicle and construction-equipment major — stopped e",
+      "published_at": "2027-01-02T04:35:20.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Plenty of small businesses sit on years of useful blog posts that nobody reads anymore, because reading takes a desk and listening fits a commute. Turning an archive into audio is ",
+      "tags": [
+        "Agents",
+        "Hot"
+      ],
+      "buckets": [
+        "agents",
+        "hot"
+      ],
+      "score": 69
+    },
+    {
+      "title": "The \"Join the Conversation\" page is the first email",
+      "url": "https://dev.to/vanigamiqcoder/the-join-the-conversation-page-is-the-first-email-2ibn",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T04:11:07.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: We were verifying a free community channel yesterday — the kind of page where you click \"Join\" and a login screen appears. And it made us pause on something we keep coming back to ",
+      "tags": [
+        "Agents",
+        "Release"
+      ],
+      "buckets": [
+        "agents",
+        "hot"
+      ],
+      "score": 59
+    },
+    {
+      "title": "Your trade copier is a black box, and that is a design choice you should reject",
+      "url": "https://dev.to/desmath3/your-trade-copier-is-a-black-box-and-that-is-a-design-choice-you-should-reject-48j5",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T04:14:34.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Something strange happens one morning on your follower account. A position is half the size it should be. Another is missing entirely. A third closed twenty minutes late. You open ",
+      "tags": [
+        "Hot",
+        "Release"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 55
+    },
+    {
+      "title": "The Automation Stopped in October. Nobody Noticed.",
+      "url": "https://dev.to/vasptechsolutions/the-automation-stopped-in-october-nobody-noticed-12id",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T04:24:13.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Short answer: an automation that stops does not tell anyone. The work simply does not happen, and the first sign is usually a customer asking why they were never reminded. The fix ",
+      "tags": [
+        "Creators",
+        "Release"
+      ],
+      "buckets": [
+        "creators",
+        "hot"
+      ],
+      "score": 53
+    },
+    {
+      "title": "Why gym members actually quit (and how a basic QR system + automated WhatsApp flow fixes it)",
+      "url": "https://dev.to/ansh_f709f9dc939df0e421bb/why-gym-members-actually-quit-and-how-a-basic-qr-system-automated-whatsapp-flow-fixes-it-5hcf",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T04:31:04.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: We’ve all been there: you pay for an annual gym membership, go religiously for three weeks, miss a Tuesday because of work, miss Thursday because you're tired, and suddenly it's be",
+      "tags": [
+        "Hot"
+      ],
+      "buckets": [
+        "hot"
+      ],
+      "score": 45
+    },
+    {
+      "title": "AI 비서와 함께 쓰는 주간 업무 정리 템플릿 — 실전 가이드",
+      "url": "https://dev.to/pickleaiinfo/ai-biseowa-hamgge-sseuneun-jugan-eobmu-jeongri-tempeulris-siljeon-gaideu-3ddn",
+      "source": "Dev.to Automation",
+      "published_at": "2027-01-02T04:34:49.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: 주간 업무 정리는 \"이번 주에 한 일\"을 예쁘게 적는 일이 아니라, 다음 주 월요일 아침에 바로 손을 움직일 수 있게 첫 번째 행동을 정해 두는 일입니다. 문제는 정리 자체에 손이 많이 간다는 점입니다. 캘린더, 메일, 메신저, 메모를 뒤지고, 비슷한 일끼리 묶고, 우선순위를 매기다 보면 금요일 오후가 그대로 사라집니다.",
       "tags": [
         "Release"
       ],
@@ -439,11 +409,11 @@
       "score": 35
     },
     {
-      "title": "Бот розыгрышей с билетами и оплатой",
-      "url": "https://dev.to/kostya_biryukov_not24/bot-rozyghryshiei-s-bilietami-i-oplatoi-1ii0",
+      "title": "Your Python Automation Script Is Stuck. What Happens When a Command Never Returns?",
+      "url": "https://dev.to/yash_sonawane25/your-python-automation-script-is-stuck-what-happens-when-a-command-never-returns-57fo",
       "source": "Dev.to Automation",
-      "published_at": "2027-01-01T04:00:27.000Z",
-      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Что это за проект Бот розыгрышей: участие, покупка билетов через ЮKassa, раздел «Мои билеты», выбор даты через календарь, админ-панель, уведомления. Платежи на библиотеке yookassa.",
+      "published_at": "2027-01-02T04:34:40.000Z",
+      "summary_ko": "ìì½ ìì± ì¤í¨. ìë¬¸ ì¼ë¶: Your Python script starts a deployment check. The terminal stays open. No error. No result. The next step never runs. Before restarting the entire workflow, ask one question: what ",
       "tags": [],
       "buckets": [],
       "score": 25

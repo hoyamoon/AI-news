@@ -1,82 +1,75 @@
 {
-  "generated_at": "2027-01-01T05:26:48.158Z",
+  "generated_at": "2027-01-02T04:54:57.371Z",
   "sources": {
     "Google AI Blog": {
       "status": "ok",
       "url": "https://blog.google/technology/ai/rss/",
-      "fetchedAt": "2027-01-01T05:25:38.559Z"
+      "fetchedAt": "2027-01-02T04:53:38.187Z"
     },
     "Hacker News (LLM)": {
       "status": "fail",
       "url": "https://hnrss.org/frontpage",
       "statusCode": 0,
       "error": "fetch failed (UND_ERR_CONNECT_TIMEOUT)",
-      "checkedAt": "2027-01-01T05:25:50.054Z"
+      "checkedAt": "2027-01-02T04:53:50.684Z"
     },
     "Reddit r/MachineLearning": {
       "status": "fail",
       "url": "https://www.reddit.com/r/MachineLearning/top/.rss?t=week",
       "statusCode": 429,
       "error": "Status code 429",
-      "checkedAt": "2027-01-01T05:25:56.227Z"
+      "checkedAt": "2027-01-02T04:53:56.800Z"
     },
     "MIT News AI": {
       "status": "ok",
       "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml",
-      "fetchedAt": "2027-01-01T05:26:02.332Z"
+      "fetchedAt": "2027-01-02T04:54:02.896Z"
     },
     "The Verge AI": {
       "status": "ok",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "fetchedAt": "2027-01-01T05:26:03.394Z"
-    },
-    "Hacker News (Automation)": {
-      "status": "fail",
-      "url": "https://hnrss.org/newest?q=automation+workflow+no-code",
-      "statusCode": 502,
-      "error": "Status code 502",
-      "checkedAt": "2027-01-01T05:26:04.503Z"
+      "fetchedAt": "2027-01-02T04:54:03.986Z"
     },
     "Reddit r/n8n": {
       "status": "fail",
       "url": "https://www.reddit.com/r/n8n/top/.rss?t=week",
       "statusCode": 429,
       "error": "Status code 429",
-      "checkedAt": "2027-01-01T05:26:10.633Z"
+      "checkedAt": "2027-01-02T04:54:20.003Z"
     },
     "Reddit r/automation": {
       "status": "fail",
       "url": "https://www.reddit.com/r/automation/new/.rss",
       "statusCode": 429,
       "error": "Status code 429",
-      "checkedAt": "2027-01-01T05:26:21.710Z"
+      "checkedAt": "2027-01-02T04:54:31.051Z"
     },
     "Dev.to Automation": {
       "status": "ok",
       "url": "https://dev.to/feed/tag/automation",
-      "fetchedAt": "2027-01-01T05:26:27.755Z"
+      "fetchedAt": "2027-01-02T04:54:37.111Z"
     },
     "Dev.to n8n": {
       "status": "ok",
       "url": "https://dev.to/feed/tag/n8n",
-      "fetchedAt": "2027-01-01T05:26:28.824Z"
+      "fetchedAt": "2027-01-02T04:54:38.127Z"
     },
     "Notion Releases": {
       "status": "ok",
       "url": "https://www.notion.com/releases/rss.xml",
-      "fetchedAt": "2027-01-01T05:26:29.946Z"
+      "fetchedAt": "2027-01-02T04:54:39.198Z"
     },
     "Reddit r/Notion": {
       "status": "fail",
       "url": "https://www.reddit.com/r/Notion/top/.rss?t=week",
       "statusCode": 429,
       "error": "Status code 429",
-      "checkedAt": "2027-01-01T05:26:41.060Z"
+      "checkedAt": "2027-01-02T04:54:50.268Z"
     },
     "Dev.to Notion": {
       "status": "ok",
       "url": "https://dev.to/feed/tag/notion",
-      "fetchedAt": "2027-01-01T05:26:47.150Z"
+      "fetchedAt": "2027-01-02T04:54:56.360Z"
     }
   }
 }
